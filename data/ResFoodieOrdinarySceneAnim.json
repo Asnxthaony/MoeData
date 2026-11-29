@@ -1,0 +1,23 @@
+{
+  "name": "ResFoodieOrdinarySceneAnim",
+  "group": "business",
+  "header": {
+    "contentHash": "52eb743d75314b08ac42874811c3c051",
+    "rowCount": 1,
+    "bodyLength": 61
+  },
+  "rows": [
+    {
+      "id": 1,
+      "idle_anim": "idle",
+      "idle_play_rate": 1,
+      "eat_anim": "eat",
+      "eat_play_rate": 1,
+      "exit_anim": "out",
+      "exit_play_rate": 1,
+      "body_width": 100,
+      "body_height": 200,
+      "spine_path": "ordinary/1/foodie"
+    }
+  ]
+}

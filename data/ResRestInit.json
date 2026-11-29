@@ -1,0 +1,138 @@
+{
+  "name": "ResRestInit",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "f1d537c84df048c3501cbce6874dca8c",
+    "rowCount": 13,
+    "bodyLength": 482
+  },
+  "rows": [
+    {
+      "seq": 1,
+      "zone_id": 1,
+      "item_id": 1020001,
+      "x": 3,
+      "y": 1,
+      "name": "麦香原木炉灶"
+    },
+    {
+      "seq": 3,
+      "zone_id": 2,
+      "item_id": 1010001,
+      "x": 2,
+      "y": 1,
+      "dir": 2,
+      "name": "麦香原木桌椅"
+    },
+    {
+      "seq": 4,
+      "zone_id": 2,
+      "item_id": 1010001,
+      "x": 2,
+      "y": 3,
+      "dir": 2,
+      "name": "麦香原木桌椅"
+    },
+    {
+      "seq": 6,
+      "zone_id": 2,
+      "item_id": 1060002,
+      "x": 5,
+      "y": 4,
+      "name": "三脚落地灯"
+    },
+    {
+      "seq": 7,
+      "item_id": 1090001,
+      "y": 1,
+      "slot_id": 1,
+      "name": "门",
+      "client_room_id": "hall",
+      "client_y": 1,
+      "client_walk_y": 1,
+      "client_south_offset": 3
+    },
+    {
+      "seq": 8,
+      "item_id": 1080001,
+      "slot_id": 2,
+      "name": "学艺台",
+      "client_room_id": "kitchen",
+      "client_y": 1,
+      "client_walk_x": 5,
+      "client_direction": 1,
+      "client_catalog_show_owned": true
+    },
+    {
+      "seq": 9,
+      "item_id": 1070001,
+      "slot_id": 11,
+      "name": "出餐台1",
+      "client_room_id": "kitchen",
+      "client_x": 5,
+      "client_y": 3,
+      "client_walk_x": 5,
+      "client_catalog_show_owned": true
+    },
+    {
+      "seq": 10,
+      "item_id": 1070001,
+      "slot_id": 12,
+      "name": "出餐台2",
+      "client_room_id": "kitchen",
+      "client_x": 4,
+      "client_y": 3,
+      "client_walk_x": 4,
+      "client_catalog_show_owned": true
+    },
+    {
+      "seq": 11,
+      "item_id": 1070001,
+      "slot_id": 13,
+      "name": "出餐台3",
+      "client_room_id": "kitchen",
+      "client_x": 3,
+      "client_y": 3,
+      "client_walk_x": 3,
+      "client_catalog_show_owned": true
+    },
+    {
+      "seq": 12,
+      "item_id": 1070001,
+      "slot_id": 14,
+      "name": "出餐台4",
+      "client_room_id": "kitchen",
+      "client_x": 2,
+      "client_y": 3,
+      "client_walk_x": 2,
+      "client_catalog_show_owned": true
+    },
+    {
+      "seq": 13,
+      "item_id": 1070001,
+      "slot_id": 15,
+      "name": "出餐台5",
+      "client_room_id": "kitchen",
+      "client_x": 1,
+      "client_y": 3,
+      "client_walk_x": 1,
+      "client_catalog_show_owned": true
+    },
+    {
+      "seq": 14,
+      "item_id": 1070001,
+      "slot_id": 16,
+      "name": "出餐台6",
+      "client_room_id": "kitchen",
+      "client_y": 3,
+      "client_catalog_show_owned": true
+    },
+    {
+      "seq": 15,
+      "zone_id": 2,
+      "item_id": 1060003,
+      "x": 5,
+      "y": 1
+    }
+  ]
+}

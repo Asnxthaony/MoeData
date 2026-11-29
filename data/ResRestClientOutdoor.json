@@ -1,0 +1,273 @@
+{
+  "name": "ResRestClientOutdoor",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "8cceca11b588d8c658575a19203b0792",
+    "rowCount": 27,
+    "bodyLength": 1125
+  },
+  "rows": [
+    {
+      "outdoor_set_id": "1",
+      "part": "street",
+      "time_variant": "day",
+      "width": 1826,
+      "height": 1364
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "leftStrip",
+      "time_variant": "day",
+      "width": 477,
+      "height": 527,
+      "anchor_offset_x": -38.029998779296875,
+      "anchor_offset_y": -0.019999999552965164,
+      "cover_cells": 8
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "upStrip",
+      "time_variant": "day",
+      "width": 345,
+      "height": 433,
+      "anchor_offset_x": 11.239999771118164,
+      "anchor_offset_y": -3.9200000762939453,
+      "cover_cells": 8
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "grass",
+      "time_variant": "day",
+      "width": 187,
+      "height": 187
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "street",
+      "time_variant": "night",
+      "width": 1463,
+      "height": 1091
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "leftStrip",
+      "time_variant": "night",
+      "width": 483,
+      "height": 410,
+      "cover_cells": 8
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "upStrip",
+      "time_variant": "night",
+      "width": 480,
+      "height": 410,
+      "cover_cells": 8
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "grass",
+      "time_variant": "night",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "day",
+      "width": 32,
+      "height": 156,
+      "part_id": 1,
+      "pos_x": -473.8500061035156,
+      "pos_y": 19.959999084472656
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "day",
+      "width": 32,
+      "height": 155,
+      "part_id": 2,
+      "pos_x": -236,
+      "pos_y": -99.33000183105469
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "day",
+      "width": 32,
+      "height": 155,
+      "part_id": 3,
+      "pos_x": 2.569999933242798,
+      "pos_y": -218.61000061035156
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "day",
+      "width": 32,
+      "height": 155,
+      "part_id": 4,
+      "pos_x": 240.42999267578125,
+      "pos_y": -337.19000244140625
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "day",
+      "width": 31,
+      "height": 156,
+      "part_id": 5,
+      "pos_x": 477.92999267578125,
+      "pos_y": -456.4700012207031
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "night",
+      "width": 31,
+      "height": 154,
+      "part_id": 1,
+      "pos_x": -474.57000732421875,
+      "pos_y": 20.670000076293945
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "night",
+      "width": 31,
+      "height": 154,
+      "part_id": 2,
+      "pos_x": -236.7100067138672,
+      "pos_y": -98.61000061035156
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "night",
+      "width": 31,
+      "height": 154,
+      "part_id": 3,
+      "pos_x": 1.8600000143051147,
+      "pos_y": -217.89999389648438
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "night",
+      "width": 31,
+      "height": 154,
+      "part_id": 4,
+      "pos_x": 239.72000122070312,
+      "pos_y": -336.4700012207031
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "night",
+      "width": 31,
+      "height": 154,
+      "part_id": 5,
+      "pos_x": 477.57000732421875,
+      "pos_y": -455.760009765625
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "outdoorFloorObject",
+      "time_variant": "day",
+      "width": 86,
+      "height": 46,
+      "part_id": 1,
+      "pos_x": 160.7899932861328,
+      "pos_y": 24.239999771118164,
+      "follow_y": 1
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "day",
+      "resources_path": "outdoor/1/day/texture/outdoorFloorObject_2",
+      "width": 58,
+      "height": 56,
+      "part_id": 10,
+      "pos_x": 293.2900085449219,
+      "pos_y": 79.23999786376953,
+      "follow_y": 1
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "outdoorFloorObject",
+      "time_variant": "night",
+      "width": 106,
+      "height": 54,
+      "part_id": 2,
+      "pos_x": 233.64999389648438,
+      "pos_y": 45.66999816894531,
+      "follow_y": 1
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "outdoorFloorObject",
+      "time_variant": "day",
+      "width": 65,
+      "height": 42,
+      "part_id": 3,
+      "pos_x": 296.1499938964844,
+      "pos_y": 72.80999755859375,
+      "follow_y": 1
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "outdoorFloorObject",
+      "time_variant": "night",
+      "width": 65,
+      "height": 42,
+      "part_id": 4,
+      "pos_x": 323.2900085449219,
+      "pos_y": 88.52999877929688,
+      "follow_y": 1
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "day",
+      "width": 142,
+      "height": 81,
+      "part_id": 7,
+      "pos_x": 75.43000030517578,
+      "pos_y": -91.47000122070312
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "day",
+      "width": 441,
+      "height": 262,
+      "part_id": 8,
+      "pos_x": -471,
+      "pos_y": 144.24000549316406
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "day",
+      "width": 516,
+      "height": 714,
+      "part_id": 9,
+      "pos_x": 714.3599853515625,
+      "pos_y": -468.6099853515625
+    },
+    {
+      "outdoor_set_id": "1",
+      "part": "object",
+      "time_variant": "night",
+      "resources_path": "outdoor/1/day/texture/outdoorFloorObject_2",
+      "width": 58,
+      "height": 56,
+      "part_id": 10,
+      "pos_x": 293.2900085449219,
+      "pos_y": 79.23999786376953,
+      "follow_y": 1
+    }
+  ]
+}

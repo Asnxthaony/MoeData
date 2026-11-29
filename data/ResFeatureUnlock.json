@@ -1,0 +1,290 @@
+{
+  "name": "ResFeatureUnlock",
+  "group": "business",
+  "header": {
+    "contentHash": "af01829c72e9ee10c6efb1ba80fe3e9e",
+    "rowCount": 24,
+    "bodyLength": 691
+  },
+  "rows": [
+    {
+      "feature": 1,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "2"
+        }
+      ],
+      "enabled": true,
+      "name": "装修",
+      "preview_enabled": true
+    },
+    {
+      "feature": 2,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "7"
+        }
+      ],
+      "enabled": true,
+      "name": "装修档次",
+      "preview_enabled": true
+    },
+    {
+      "feature": 3,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "5"
+        }
+      ],
+      "enabled": true,
+      "name": "扩建",
+      "preview_enabled": true
+    },
+    {
+      "feature": 4,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "3"
+        }
+      ],
+      "enabled": true,
+      "name": "雇佣",
+      "preview_enabled": true
+    },
+    {
+      "feature": 5,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "7"
+        }
+      ],
+      "enabled": true,
+      "name": "吃货",
+      "preview_enabled": true
+    },
+    {
+      "feature": 6,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "6"
+        }
+      ],
+      "enabled": true,
+      "name": "吃货",
+      "preview_enabled": true
+    },
+    {
+      "feature": 7,
+      "unlock_conditions": [
+        {
+          "cond_type": 6,
+          "target": "1"
+        }
+      ],
+      "enabled": true,
+      "name": "图鉴",
+      "preview_enabled": true,
+      "unlock_type": "FEATURE_UNLOCK_WHITELIST"
+    },
+    {
+      "feature": 8,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "10"
+        }
+      ],
+      "enabled": true,
+      "name": "餐厅星级",
+      "preview_enabled": true
+    },
+    {
+      "feature": 9,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "4"
+        }
+      ],
+      "enabled": true,
+      "name": "蹭饭",
+      "preview_enabled": true
+    },
+    {
+      "feature": 10,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "4"
+        }
+      ],
+      "enabled": true,
+      "name": "宠物",
+      "preview_enabled": true
+    },
+    {
+      "feature": 11,
+      "unlock_conditions": [
+        {
+          "cond_type": 6,
+          "target": "2"
+        }
+      ],
+      "enabled": true,
+      "name": "偷师&装修学艺台",
+      "preview_enabled": true,
+      "unlock_type": "FEATURE_UNLOCK_WHITELIST"
+    },
+    {
+      "feature": 12,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "7"
+        }
+      ],
+      "enabled": true,
+      "name": "陌生人推荐",
+      "preview_enabled": true
+    },
+    {
+      "feature": 13,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "2"
+        }
+      ],
+      "enabled": true,
+      "name": "装修·桌椅"
+    },
+    {
+      "feature": 14,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "5"
+        }
+      ],
+      "enabled": true,
+      "name": "装修·地板"
+    },
+    {
+      "feature": 15,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "6"
+        }
+      ],
+      "enabled": true,
+      "name": "装修·墙纸"
+    },
+    {
+      "feature": 16,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "2"
+        }
+      ],
+      "name": "装修·门"
+    },
+    {
+      "feature": 17,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "2"
+        }
+      ],
+      "enabled": true,
+      "name": "装修·炉灶"
+    },
+    {
+      "feature": 18,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "8"
+        }
+      ],
+      "enabled": true,
+      "name": "装修·出餐台"
+    },
+    {
+      "feature": 19,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "7"
+        }
+      ],
+      "enabled": true,
+      "name": "装修·墙饰"
+    },
+    {
+      "feature": 21,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "2"
+        }
+      ],
+      "enabled": true,
+      "name": "装修·地面装饰"
+    },
+    {
+      "feature": 22,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "9"
+        }
+      ],
+      "enabled": true,
+      "name": "装修·地毯"
+    },
+    {
+      "feature": 23,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "8"
+        }
+      ],
+      "enabled": true,
+      "name": "加群频道",
+      "preview_enabled": true
+    },
+    {
+      "feature": 24,
+      "unlock_conditions": [
+        {
+          "cond_type": 1,
+          "target": "6"
+        }
+      ],
+      "enabled": true,
+      "name": "商城"
+    },
+    {
+      "feature": 25,
+      "unlock_conditions": [
+        {
+          "cond_type": 6,
+          "target": "4"
+        }
+      ],
+      "enabled": true,
+      "name": "装修档次直升",
+      "unlock_type": "FEATURE_UNLOCK_WHITELIST"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ResRestClientOutdoorTime",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "90a8c427c05cabf843e649d192b67817",
+    "rowCount": 1,
+    "bodyLength": 9
+  },
+  "rows": [
+    {
+      "time_variant": "day"
+    }
+  ]
+}

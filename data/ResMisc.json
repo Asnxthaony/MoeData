@@ -1,0 +1,356 @@
+{
+  "name": "ResMisc",
+  "group": "business",
+  "header": {
+    "contentHash": "c28db6dc3bb46e8d2dd9f93c79077095",
+    "rowCount": 69,
+    "bodyLength": 3015
+  },
+  "rows": [
+    {
+      "key": "dish_restock_consumed_bp",
+      "type": "float",
+      "value": "0.05"
+    },
+    {
+      "key": "staff_heat_per_hour",
+      "type": "int",
+      "value": "1"
+    },
+    {
+      "key": "staff_heat_decay_per_day",
+      "type": "int",
+      "value": "24"
+    },
+    {
+      "key": "staff_renew_reply_chance",
+      "type": "float",
+      "value": "0.3"
+    },
+    {
+      "key": "staff_hire_price",
+      "type": "int",
+      "value": "2000"
+    },
+    {
+      "key": "staff_max_employers",
+      "type": "int",
+      "value": "3"
+    },
+    {
+      "key": "staff_friend_hire_hours",
+      "type": "int",
+      "value": "24"
+    },
+    {
+      "key": "customer_street_approach",
+      "type": "string",
+      "value": "[{\"x\":-3,\"y\":-16},{\"x\":-3,\"y\":0},{\"x\":0,\"y\":0}]"
+    },
+    {
+      "key": "customer_street_depart",
+      "type": "string",
+      "value": "[{\"x\":0,\"y\":0},{\"x\":-3,\"y\":0},{\"x\":-3,\"y\":2},{\"x\":-9,\"y\":2},{\"x\":-9,\"y\":5},{\"x\":-30,\"y\":5}]"
+    },
+    {
+      "key": "customer_street_passby",
+      "type": "string",
+      "value": "[{\"x\":-3,\"y\":-16},{\"x\":-3,\"y\":2},{\"x\":-9,\"y\":2},{\"x\":-9,\"y\":5},{\"x\":-30,\"y\":5}]"
+    },
+    {
+      "key": "foodie_daily_item_id",
+      "type": "int",
+      "value": "990101"
+    },
+    {
+      "key": "foodie_non_daily_item_id",
+      "type": "int",
+      "value": "990102"
+    },
+    {
+      "key": "foodie_advanced_item_id",
+      "type": "int",
+      "value": "990103"
+    },
+    {
+      "key": "foodie_ordinary_limit",
+      "type": "int",
+      "value": "100"
+    },
+    {
+      "key": "foodie_first_unlock_count",
+      "type": "int",
+      "value": "1"
+    },
+    {
+      "key": "foodie_daily_refresh_count",
+      "type": "int",
+      "value": "1"
+    },
+    {
+      "key": "foodie_decor_upgrade_count",
+      "type": "int",
+      "value": "1"
+    },
+    {
+      "key": "friend.max_links",
+      "type": "int",
+      "value": "500"
+    },
+    {
+      "key": "friend.recommend_pool_size",
+      "type": "int",
+      "value": "20"
+    },
+    {
+      "key": "friend.recommend_page_size",
+      "type": "int",
+      "value": "5"
+    },
+    {
+      "key": "steal.evict_loss_percent",
+      "type": "int",
+      "value": "50"
+    },
+    {
+      "key": "table_plate_scale",
+      "type": "float",
+      "value": "0.834"
+    },
+    {
+      "key": "table_bowl_scale",
+      "type": "float",
+      "value": "0.808"
+    },
+    {
+      "key": "pet.food_gold_per_hour",
+      "type": "int",
+      "value": "5"
+    },
+    {
+      "key": "pet.record_keep",
+      "type": "int",
+      "value": "20"
+    },
+    {
+      "key": "pet.food_low_permille",
+      "type": "int",
+      "value": "200"
+    },
+    {
+      "key": "steal.daily_expose_limit",
+      "type": "int",
+      "value": "20"
+    },
+    {
+      "key": "settings_business_preview_countdown_minutes",
+      "type": "int",
+      "value": "200"
+    },
+    {
+      "key": "settings_business_preview_clock_minutes",
+      "type": "int",
+      "value": "1080"
+    },
+    {
+      "key": "friend.recommend_unlock_level",
+      "type": "int",
+      "value": "7"
+    },
+    {
+      "key": "dish.slot_two_buff_id",
+      "type": "int",
+      "value": "120001"
+    },
+    {
+      "key": "dish.slot_three_buff_id",
+      "type": "int",
+      "value": "120002"
+    },
+    {
+      "key": "actor_bubble_offset_y",
+      "type": "float",
+      "value": "-30"
+    },
+    {
+      "key": "offline_coin_collect_min_sec",
+      "type": "int",
+      "value": "600"
+    },
+    {
+      "key": "offline_earning_popup_min_sec",
+      "type": "int",
+      "value": "900"
+    },
+    {
+      "key": "restaurant.cook_ms",
+      "type": "int",
+      "value": "8000"
+    },
+    {
+      "key": "restaurant.eat_ms",
+      "type": "int",
+      "value": "15000"
+    },
+    {
+      "key": "restaurant.pay_ms",
+      "type": "int",
+      "value": "900"
+    },
+    {
+      "key": "reward_bubble_offset_y",
+      "type": "float",
+      "value": "10"
+    },
+    {
+      "key": "decoration.objectbar_center_offset_x",
+      "type": "float",
+      "value": "0"
+    },
+    {
+      "key": "decoration.objectbar_center_offset_y",
+      "type": "float",
+      "value": "150"
+    },
+    {
+      "key": "decoration.objectbar_radius",
+      "type": "float",
+      "value": "230"
+    },
+    {
+      "key": "decoration.objectbar_angle_step",
+      "type": "float",
+      "value": "25"
+    },
+    {
+      "key": "decoration.edit_ghost_opacity",
+      "type": "float",
+      "value": "0.8"
+    },
+    {
+      "key": "pet.food_one_key_permille",
+      "type": "int",
+      "value": "800"
+    },
+    {
+      "key": "pet.ui_idle_sfx_interval_ms",
+      "type": "int",
+      "value": "5000"
+    },
+    {
+      "key": "steal.expose_div",
+      "type": "int",
+      "value": "5"
+    },
+    {
+      "key": "rest.decor_sell_price_percent",
+      "type": "int",
+      "value": "70"
+    },
+    {
+      "key": "friend.platform_max",
+      "type": "int",
+      "value": "500"
+    },
+    {
+      "key": "friend.max_applies",
+      "type": "int",
+      "value": "50"
+    },
+    {
+      "key": "friend.apply_ttl_days",
+      "type": "int",
+      "value": "7"
+    },
+    {
+      "key": "friend.daily_apply_limit",
+      "type": "int",
+      "value": "20"
+    },
+    {
+      "key": "friend.platform_refresh_sec",
+      "type": "int",
+      "value": "300"
+    },
+    {
+      "key": "friend.block_cooldown_sec",
+      "type": "int",
+      "value": "259200"
+    },
+    {
+      "key": "dish_one_key_restock_remaining_ratio",
+      "type": "float",
+      "value": "0.8"
+    },
+    {
+      "key": "staff_role_tip_seconds",
+      "type": "float",
+      "value": "2"
+    },
+    {
+      "key": "actor_text_bubble_max_concurrent",
+      "type": "int",
+      "value": "5"
+    },
+    {
+      "key": "restaurant.customer_move_speed_min",
+      "type": "float",
+      "value": "0.8"
+    },
+    {
+      "key": "restaurant.customer_move_speed_max",
+      "type": "float",
+      "value": "1.2"
+    },
+    {
+      "key": "share_task_card_id",
+      "type": "int",
+      "value": "1"
+    },
+    {
+      "key": "invite_task_card_id",
+      "type": "int",
+      "value": "1"
+    },
+    {
+      "key": "friend_invite_card_id",
+      "type": "int",
+      "value": "1"
+    },
+    {
+      "key": "task_claim_card_id",
+      "type": "int",
+      "value": "1"
+    },
+    {
+      "key": "wx_play_together_card_id",
+      "type": "int",
+      "value": "1"
+    },
+    {
+      "key": "wx_menu_forward_card_id",
+      "type": "int",
+      "value": "1"
+    },
+    {
+      "key": "foodie_advanced_first_unlock_items",
+      "type": "string",
+      "value": "990103:20"
+    },
+    {
+      "key": "staff_renew_cooldown_seconds",
+      "type": "int",
+      "value": "300"
+    },
+    {
+      "key": "restaurant.dish_pickup_cd_ms",
+      "type": "int",
+      "value": "1000"
+    },
+    {
+      "key": "restaurantMaxLevel",
+      "type": "int",
+      "value": "50"
+    }
+  ]
+}

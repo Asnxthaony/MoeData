@@ -1,0 +1,94 @@
+{
+  "name": "ResRestCategory",
+  "group": "business",
+  "header": {
+    "contentHash": "6f1b9a26e90084c4fb5bd8f7841bed67",
+    "rowCount": 10,
+    "bodyLength": 1009
+  },
+  "rows": [
+    {
+      "category": "seat",
+      "sort": 1,
+      "caption": "桌椅",
+      "normal_icon": "T_DecorationRoom_Tog_Chair",
+      "selected_icon": "T_DecorationRoom_Tog_ChairSelect",
+      "category_id": 1
+    },
+    {
+      "category": "floor",
+      "sort": 4,
+      "caption": "地板",
+      "normal_icon": "T_DecorationRoom_Tog_Ground",
+      "selected_icon": "T_DecorationRoom_Tog_GroundSelect",
+      "category_id": 2
+    },
+    {
+      "category": "wall",
+      "sort": 5,
+      "caption": "墙纸",
+      "normal_icon": "T_DecorationRoom_Tog_WallPaper",
+      "selected_icon": "T_DecorationRoom_Tog_WallPaperSelect",
+      "category_id": 3
+    },
+    {
+      "category": "door",
+      "sort": 9,
+      "caption": "门",
+      "normal_icon": "decoration-room/texture/category-door-normal",
+      "selected_icon": "decoration-room/texture/category-door-pressed",
+      "category_id": 4
+    },
+    {
+      "category": "stove",
+      "sort": 2,
+      "caption": "炉灶",
+      "normal_icon": "T_DecorationRoom_Tog_Stove",
+      "selected_icon": "T_DecorationRoom_Tog_StoveSelect",
+      "focus_room_id": "kitchen",
+      "category_id": 5
+    },
+    {
+      "category": "hall-decoration",
+      "sort": 7,
+      "caption": "出餐台",
+      "normal_icon": "T_DecorationRoom_Tog_ServingCounter",
+      "selected_icon": "T_DecorationRoom_Tog_ServingCounterSelect",
+      "focus_room_id": "kitchen",
+      "category_id": 6
+    },
+    {
+      "category": "wall-decoration",
+      "sort": 6,
+      "caption": "壁挂",
+      "normal_icon": "T_DecorationRoom_Tog_WallDecor",
+      "selected_icon": "T_DecorationRoom_Tog_WallDecorSelect",
+      "category_id": 7
+    },
+    {
+      "category": "learning-place",
+      "sort": 10,
+      "caption": "学艺台",
+      "normal_icon": "T_DecorationRoom_Tog_LearningStudio",
+      "selected_icon": "T_DecorationRoom_Tog_LearningStudioSelect",
+      "focus_room_id": "kitchen",
+      "category_id": 8
+    },
+    {
+      "category": "hall-ornament",
+      "sort": 3,
+      "caption": "装饰",
+      "normal_icon": "T_DecorationRoom_Tog_Decoration",
+      "selected_icon": "T_DecorationRoom_Tog_DecorationSelect",
+      "category_id": 9
+    },
+    {
+      "category": "rug",
+      "sort": 8,
+      "caption": "地毯",
+      "normal_icon": "T_DecorationRoom_Tog_Carpet",
+      "selected_icon": "T_DecorationRoom_Tog_CarpetSelect",
+      "category_id": 10
+    }
+  ]
+}

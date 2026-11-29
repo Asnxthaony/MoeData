@@ -1,0 +1,36 @@
+{
+  "name": "ResClientSimIdentity",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "f844270636724a3b17df4b9791640cc4",
+    "rowCount": 4,
+    "bodyLength": 120
+  },
+  "rows": [
+    {
+      "id": "child-7",
+      "age_years": 7,
+      "nickname": "未满8岁"
+    },
+    {
+      "id": "teen-12",
+      "age_years": 12,
+      "nickname": "12至16岁",
+      "single_yuan_max": 50,
+      "month_yuan_max": 200
+    },
+    {
+      "id": "teen-16",
+      "age_years": 16,
+      "nickname": "16至18岁",
+      "single_yuan_max": 100,
+      "month_yuan_max": 400
+    },
+    {
+      "id": "adult-18",
+      "age_years": 18,
+      "nickname": "已成年",
+      "unlimited": true
+    }
+  ]
+}

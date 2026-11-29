@@ -1,0 +1,67 @@
+{
+  "name": "ResShareCardConfig",
+  "group": "business",
+  "header": {
+    "contentHash": "056a9d9d3792e7cd99f2ce51eefc9c37",
+    "rowCount": 2,
+    "bodyLength": 1054
+  },
+  "rows": [
+    {
+      "id": 1,
+      "preview_image_url": "share/texture/T_Share_Icon2",
+      "preview_image_urls": [
+        "share/texture/T_Share_Icon2",
+        "share/texture/T_Share_Icon2",
+        "share/texture/T_Share_Icon2",
+        "share/texture/T_Share_Icon2",
+        "share/texture/T_Share_Icon2",
+        "share/texture/T_Share_Icon2"
+      ],
+      "card_share_image_urls": [
+        "share/texture/T_Share_Theme1",
+        "share/texture/T_Share_Theme2",
+        "share/texture/T_Share_Theme3",
+        "share/texture/T_Share_Theme4_1",
+        "share/texture/T_Share_Theme4_2",
+        "share/texture/T_Share_Theme5"
+      ],
+      "card_title_keys": [
+        "Text_Share_Theme1",
+        "Text_Share_Theme2",
+        "Text_Share_Theme3",
+        "Text_Share_Theme4_1",
+        "Text_Share_Theme4_2",
+        "Text_Share_Theme5"
+      ]
+    },
+    {
+      "id": 2,
+      "preview_image_url": "share/texture/T_Share_Icon2",
+      "preview_image_urls": [
+        "share/texture/T_Share_Icon2",
+        "share/texture/T_Share_Icon2",
+        "share/texture/T_Share_Icon2",
+        "share/texture/T_Share_Icon2",
+        "share/texture/T_Share_Icon2",
+        "share/texture/T_Share_Icon2"
+      ],
+      "card_share_image_urls": [
+        "share/texture/T_Share_Texture4",
+        "share/texture/T_Share_Texture7",
+        "share/texture/T_Share_Texture11",
+        "share/texture/T_Share_Texture5",
+        "share/texture/T_Share_Texture8",
+        "share/texture/T_Share_Texture8"
+      ],
+      "card_title_keys": [
+        "shareCardTitleDecorate1",
+        "shareCardTitleInvite1",
+        "shareCardTitleMooch1",
+        "shareCardTitleDecorate2",
+        "shareCardTitleInvite2",
+        "shareCardTitleInvite2"
+      ]
+    }
+  ]
+}

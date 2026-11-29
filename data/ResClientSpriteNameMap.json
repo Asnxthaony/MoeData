@@ -1,0 +1,365 @@
+{
+  "name": "ResClientSpriteNameMap",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "b17a989363b8757916a5e2c764f3da16",
+    "rowCount": 64,
+    "bodyLength": 5321
+  },
+  "rows": [
+    {
+      "name": "tm-avatar-0",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-0"
+    },
+    {
+      "name": "tm-avatar-1",
+      "bundle": "ui",
+      "path": "talent-market/texture/talent-market",
+      "frame": "tm-avatar-1"
+    },
+    {
+      "name": "tm-avatar-2",
+      "bundle": "ui",
+      "path": "talent-market/texture/talent-market",
+      "frame": "tm-avatar-2"
+    },
+    {
+      "name": "tm-avatar-3",
+      "bundle": "ui",
+      "path": "talent-market/texture/talent-market",
+      "frame": "tm-avatar-3"
+    },
+    {
+      "name": "tm-avatar-4",
+      "bundle": "ui",
+      "path": "talent-market/texture/talent-market",
+      "frame": "tm-avatar-4"
+    },
+    {
+      "name": "tm-avatar-advanced",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-advanced"
+    },
+    {
+      "name": "tm-avatar-beginner",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-beginner"
+    },
+    {
+      "name": "tm-avatar-intermediate",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-intermediate"
+    },
+    {
+      "name": "tm-avatar-internship",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-internship"
+    },
+    {
+      "name": "tm-avatar-listbg",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-listbg"
+    },
+    {
+      "name": "tm-avatar-player-bg",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-player-bg"
+    },
+    {
+      "name": "tm-avatar-system-1",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-1"
+    },
+    {
+      "name": "tm-avatar-system-10",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-10"
+    },
+    {
+      "name": "tm-avatar-system-11",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-11"
+    },
+    {
+      "name": "tm-avatar-system-12",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-12"
+    },
+    {
+      "name": "tm-avatar-system-13",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-13"
+    },
+    {
+      "name": "tm-avatar-system-14",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-14"
+    },
+    {
+      "name": "tm-avatar-system-15",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-15"
+    },
+    {
+      "name": "tm-avatar-system-16",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-16"
+    },
+    {
+      "name": "tm-avatar-system-2",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-2"
+    },
+    {
+      "name": "tm-avatar-system-3",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-3"
+    },
+    {
+      "name": "tm-avatar-system-4",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-4"
+    },
+    {
+      "name": "tm-avatar-system-5",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-5"
+    },
+    {
+      "name": "tm-avatar-system-6",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-6"
+    },
+    {
+      "name": "tm-avatar-system-7",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-7"
+    },
+    {
+      "name": "tm-avatar-system-8",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-8"
+    },
+    {
+      "name": "tm-avatar-system-9",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-9"
+    },
+    {
+      "name": "tm-avatar-system-chef",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-chef"
+    },
+    {
+      "name": "tm-avatar-system-dual",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-dual"
+    },
+    {
+      "name": "tm-avatar-system-waiter",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-avatar-system-waiter"
+    },
+    {
+      "name": "tm-player-Advanced",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-player-Advanced"
+    },
+    {
+      "name": "tm-player-beginner",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-player-beginner"
+    },
+    {
+      "name": "tm-player-intermediate",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-player-intermediate"
+    },
+    {
+      "name": "tm-player-internship",
+      "bundle": "ui",
+      "path": "talent-market/texture/tm-player-internship"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_Carpet",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_Carpet"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_CarpetSelect",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_CarpetSelect"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_Chair",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_Chair"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_ChairSelect",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_ChairSelect"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_Ground",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_Ground"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_GroundSelect",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_GroundSelect"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_WallPaper",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_WallPaper"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_WallPaperSelect",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_WallPaperSelect"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_Decoration",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_Decoration"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_DecorationSelect",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_DecorationSelect"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_WallDecor",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_WallDecor"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_WallDecorSelect",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_WallDecorSelect"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_Stove",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_Stove"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_StoveSelect",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_StoveSelect"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_ServingCounter",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_ServingCounter"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_ServingCounterSelect",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_ServingCounterSelect"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_LearningStudio",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_LearningStudio"
+    },
+    {
+      "name": "T_DecorationRoom_Tog_LearningStudioSelect",
+      "bundle": "ui",
+      "path": "decoration-room/texture/T_Decorate",
+      "frame": "T_DecorationRoom_Tog_LearningStudioSelect"
+    },
+    {
+      "name": "star",
+      "bundle": "ui",
+      "path": "common/texture/T_Common",
+      "frame": "T_Common_Main_Level_Star"
+    },
+    {
+      "name": "moon",
+      "bundle": "ui",
+      "path": "common/texture/T_Common",
+      "frame": "T_Common_Main_Level_Moon"
+    },
+    {
+      "name": "sun",
+      "bundle": "ui",
+      "path": "common/texture/T_Common",
+      "frame": "T_Common_Main_Level_Sun"
+    },
+    {
+      "name": "crown",
+      "bundle": "ui",
+      "path": "common/texture/T_Common",
+      "frame": "T_Common_Main_Level_Crown"
+    },
+    {
+      "name": "upgrade_star",
+      "bundle": "ui",
+      "path": "level-up-ask/texture/T_Dishlevel",
+      "frame": "T_DishLevel_Level_Star"
+    },
+    {
+      "name": "upgrade_moon",
+      "bundle": "ui",
+      "path": "common/texture/T_Common",
+      "frame": "T_Common_Main_Level_Moon"
+    },
+    {
+      "name": "upgrade_sun",
+      "bundle": "ui",
+      "path": "common/texture/T_Common",
+      "frame": "T_Common_Main_Level_Sun"
+    },
+    {
+      "name": "upgrade_crown",
+      "bundle": "ui",
+      "path": "common/texture/T_Common",
+      "frame": "T_Common_Main_Level_Crown"
+    },
+    {
+      "name": "one-key-restock",
+      "bundle": "ui",
+      "path": "portrait-hud/texture/T_Main",
+      "frame": "T_Main_OneKey_Prepare"
+    },
+    {
+      "name": "one-key-pet",
+      "bundle": "ui",
+      "path": "portrait-hud/texture/T_Main",
+      "frame": "T_Main_OneKey_Feeding"
+    },
+    {
+      "name": "one-key-renew",
+      "bundle": "ui",
+      "path": "portrait-hud/texture/T_Main",
+      "frame": "T_Main_OneKey_Renew"
+    },
+    {
+      "name": "one-key-hire",
+      "bundle": "ui",
+      "path": "portrait-hud/texture/T_Main",
+      "frame": "T_Main_OneKey_Hire"
+    }
+  ]
+}

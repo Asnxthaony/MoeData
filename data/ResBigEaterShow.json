@@ -1,0 +1,44 @@
+{
+  "name": "ResBigEaterShow",
+  "group": "business",
+  "header": {
+    "contentHash": "c392ba8fbc56a7e5859363a68657e7b4",
+    "rowCount": 3,
+    "bodyLength": 142
+  },
+  "rows": [
+    {
+      "skin_id": 1,
+      "tier": "small",
+      "is_default": 1,
+      "duration_ms": 1400,
+      "scale": 850,
+      "visible_height": 2300,
+      "spine_path": "big_eater/1",
+      "animation_name": "loop",
+      "play_rate": 1
+    },
+    {
+      "skin_id": 2,
+      "tier": "mid",
+      "is_default": 1,
+      "duration_ms": 1400,
+      "scale": 1000,
+      "visible_height": 2300,
+      "spine_path": "big_eater/2",
+      "animation_name": "loop",
+      "play_rate": 1
+    },
+    {
+      "skin_id": 3,
+      "tier": "large",
+      "is_default": 1,
+      "duration_ms": 1400,
+      "scale": 1200,
+      "visible_height": 2300,
+      "spine_path": "big_eater/3",
+      "animation_name": "loop",
+      "play_rate": 1
+    }
+  ]
+}

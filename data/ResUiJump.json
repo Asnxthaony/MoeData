@@ -1,0 +1,135 @@
+{
+  "name": "ResUiJump",
+  "group": "business",
+  "header": {
+    "contentHash": "41d9e3aabb2b21b6f4be622d1d15056d",
+    "rowCount": 20,
+    "bodyLength": 1076
+  },
+  "rows": [
+    {
+      "jump_id": 1,
+      "type": "open",
+      "feature": 4,
+      "param": "{\"ui\":\"TalentMarket\",\"tab\":\"market\"}",
+      "desc": "去雇佣(人才市场)"
+    },
+    {
+      "jump_id": 2,
+      "type": "open",
+      "feature": 1,
+      "param": "{\"ui\":\"DecorationRoom\"}",
+      "desc": "去装修"
+    },
+    {
+      "jump_id": 3,
+      "type": "locate",
+      "param": "{\"ui\":\"DishMenu\",\"dishId\":1012}",
+      "desc": "去菜单并定位某菜"
+    },
+    {
+      "jump_id": 4,
+      "type": "scene",
+      "param": "{\"focus\":\"cook\"}",
+      "desc": "回场景高亮备菜台"
+    },
+    {
+      "jump_id": 5,
+      "type": "hall",
+      "desc": "回主菜单"
+    },
+    {
+      "jump_id": 6,
+      "type": "open",
+      "param": "{\"ui\":\"EmailMain\"}",
+      "desc": "邮件"
+    },
+    {
+      "jump_id": 7,
+      "type": "open",
+      "param": "{\"ui\":\"ShareMain\"}",
+      "desc": "分享主界面"
+    },
+    {
+      "jump_id": 8,
+      "type": "open",
+      "param": "{\"ui\":\"ShareInvite\"}",
+      "desc": "拉新主界面"
+    },
+    {
+      "jump_id": 9,
+      "type": "open",
+      "param": "{\"ui\":\"PetHome\"}",
+      "desc": "宠物"
+    },
+    {
+      "jump_id": 10,
+      "type": "open",
+      "param": "{\"ui\":\"FriendList\"}",
+      "desc": "好友列表"
+    },
+    {
+      "jump_id": 11,
+      "type": "open",
+      "param": "{\"ui\":\"Mall\"}",
+      "desc": "商城"
+    },
+    {
+      "jump_id": 12,
+      "type": "open",
+      "param": "{\"ui\":\"SettingsMenu\"}",
+      "desc": "设置页"
+    },
+    {
+      "jump_id": 13,
+      "type": "open",
+      "param": "{\"ui\":\"CurrencyOverview\"}",
+      "desc": "货币总览"
+    },
+    {
+      "jump_id": 14,
+      "type": "open",
+      "param": "{\"ui\":\"DishPrep\"}",
+      "desc": "今日菜单备菜"
+    },
+    {
+      "jump_id": 15,
+      "type": "open",
+      "param": "{\"ui\":\"Task\"}",
+      "desc": "任务面板"
+    },
+    {
+      "jump_id": 16,
+      "type": "open",
+      "param": "{\"ui\":\"LevelUpAsk\"}",
+      "desc": "餐厅升级"
+    },
+    {
+      "jump_id": 17,
+      "type": "open",
+      "param": "{\"ui\":\"SettingsMenu\",\"tab\":\"privacy\"}",
+      "desc": "个人信息（设置-权限页）"
+    },
+    {
+      "jump_id": 18,
+      "type": "open",
+      "param": "{\"ui\":\"DishPrep\"}",
+      "desc": "今日菜单（点亮菜谱按钮）",
+      "guide_id": 9101
+    },
+    {
+      "jump_id": 19,
+      "type": "open",
+      "feature": 1,
+      "param": "{\"ui\":\"DecorationRoom\"}",
+      "desc": "去装修（点亮扩建按钮）",
+      "guide_id": 9102
+    },
+    {
+      "jump_id": 20,
+      "type": "hall",
+      "desc": "回主界面（点亮高级吃货入口）",
+      "guide_id": 9103
+    }
+  ]
+}

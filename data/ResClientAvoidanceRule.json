@@ -1,0 +1,51 @@
+{
+  "name": "ResClientAvoidanceRule",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "4fc3de6df98416e2d3af4f28bd7b8340",
+    "rowCount": 8,
+    "bodyLength": 783
+  },
+  "rows": [
+    {
+      "key": "capsuleGapDesign",
+      "value": 8,
+      "desc": "右上角贴边按钮与胶囊之间留的空，设计像素"
+    },
+    {
+      "key": "capsuleInjectMargin",
+      "value": 16,
+      "desc": "假胶囊离顶右的空，只决定注入时药丸放哪，设计像素"
+    },
+    {
+      "key": "cornerProbe",
+      "value": 80,
+      "desc": "底部控件只锚一边时用贴边内容探测居中手势条，设计像素"
+    },
+    {
+      "key": "notchWidthRatio",
+      "value": 0.56,
+      "desc": "机型未填轮廓宽时刘海缺省占画布宽比例"
+    },
+    {
+      "key": "islandWidthRatio",
+      "value": 0.32,
+      "desc": "机型未填轮廓宽时灵动岛缺省占画布宽比例"
+    },
+    {
+      "key": "homePillWidthRatio",
+      "value": 0.36,
+      "desc": "机型未填轮廓宽时药丸手势条缺省占画布宽比例"
+    },
+    {
+      "key": "homeBarWidthRatio",
+      "value": 0.28,
+      "desc": "机型未填轮廓宽时细横线手势条缺省占画布宽比例"
+    },
+    {
+      "key": "homeIndicatorGap",
+      "value": 4,
+      "desc": "叠图底边手势指示条与安全区底部的间隙，设计像素"
+    }
+  ]
+}

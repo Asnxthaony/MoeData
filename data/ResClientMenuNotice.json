@@ -1,0 +1,16 @@
+{
+  "name": "ResClientMenuNotice",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "5d5475554c147050fcbfd91607a8458f",
+    "rowCount": 1,
+    "bodyLength": 252
+  },
+  "rows": [
+    {
+      "id": 1,
+      "url": "https://cache.wuji.qq.com/x/api/wuji_cache/object?appid=canting&schemaid=ct_notice&appkey=993b9c0f6f9b465c982ad799aba309d1",
+      "browser_url": "https://wujiapi.woa.com/x/api/wuji_cache/object?appid=canting&schemaid=ct_notice&appkey=993b9c0f6f9b465c982ad799aba309d1"
+    }
+  ]
+}

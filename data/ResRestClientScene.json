@@ -1,0 +1,140 @@
+{
+  "name": "ResRestClientScene",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "44f193d197ed18407d6299ef1b45075a",
+    "rowCount": 1,
+    "bodyLength": 447
+  },
+  "rows": [
+    {
+      "family_id": 1,
+      "layout_id": "layout-default-8x7",
+      "street_overlay_asset_id": "1",
+      "camera_pan": {
+        "center_x": -48,
+        "center_y": -152,
+        "left": 398,
+        "right": 370,
+        "top": 600,
+        "bottom": 600
+      },
+      "rooms": [
+        {
+          "id": "hall",
+          "local_offset": {
+            "x": 32,
+            "y": -144
+          },
+          "generated_walls": [
+            "westWall"
+          ]
+        },
+        {
+          "id": "kitchen",
+          "local_offset": {
+            "x": 160,
+            "y": -80
+          },
+          "origin_grid_in_parent": {},
+          "generated_walls": [
+            "westWall",
+            "northWall"
+          ]
+        }
+      ],
+      "waiter_wait_station": {
+        "room_id": "hall",
+        "grid_position": {}
+      },
+      "customer_wait_stations": [
+        {
+          "key": "customer-wait-1",
+          "room_id": "hall",
+          "grid_position": {
+            "y": 2
+          }
+        },
+        {
+          "key": "customer-wait-2",
+          "room_id": "hall",
+          "grid_position": {
+            "y": 3
+          }
+        },
+        {
+          "key": "customer-wait-3",
+          "room_id": "hall",
+          "grid_position": {
+            "y": 4
+          }
+        }
+      ],
+      "outlets": [
+        {
+          "key": "outlet-1",
+          "room_id": "hall",
+          "pickup": {
+            "x": 5
+          },
+          "slots": [
+            {
+              "key": "slot-1",
+              "room_id": "kitchen",
+              "grid_position": {
+                "x": 5,
+                "y": 3
+              },
+              "render_offset": {
+                "x": 12,
+                "y": 36
+              }
+            }
+          ]
+        },
+        {
+          "key": "outlet-2",
+          "room_id": "hall",
+          "pickup": {
+            "x": 4
+          },
+          "slots": [
+            {
+              "key": "slot-1",
+              "room_id": "kitchen",
+              "grid_position": {
+                "x": 4,
+                "y": 3
+              },
+              "render_offset": {
+                "x": 12,
+                "y": 36
+              }
+            }
+          ]
+        },
+        {
+          "key": "outlet-3",
+          "room_id": "hall",
+          "pickup": {
+            "x": 3
+          },
+          "slots": [
+            {
+              "key": "slot-1",
+              "room_id": "kitchen",
+              "grid_position": {
+                "x": 3,
+                "y": 3
+              },
+              "render_offset": {
+                "x": 12,
+                "y": 36
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

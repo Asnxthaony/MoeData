@@ -1,0 +1,86 @@
+{
+  "name": "ResClientUnlockOrder",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "27bd36530ce0a5a5faf0873b759d932e",
+    "rowCount": 15,
+    "bodyLength": 378
+  },
+  "rows": [
+    {
+      "type": "dish",
+      "order": 1,
+      "board_color": "#FCE38A"
+    },
+    {
+      "type": "seat",
+      "order": 2,
+      "board_color": "#BFDDF5"
+    },
+    {
+      "type": "wall",
+      "order": 3,
+      "board_color": "#BFDDF5"
+    },
+    {
+      "type": "floor",
+      "order": 4,
+      "board_color": "#BFDDF5"
+    },
+    {
+      "type": "feature",
+      "order": 5,
+      "board_color": "#C5E8A0"
+    },
+    {
+      "type": "buff",
+      "order": 6,
+      "board_color": "#F8C3D2"
+    },
+    {
+      "type": "door",
+      "order": 1000,
+      "board_color": "#BFDDF5"
+    },
+    {
+      "type": "stove",
+      "order": 1000,
+      "board_color": "#BFDDF5"
+    },
+    {
+      "type": "hall-decoration",
+      "order": 1000,
+      "board_color": "#BFDDF5"
+    },
+    {
+      "type": "learning-place",
+      "order": 1000,
+      "board_color": "#BFDDF5"
+    },
+    {
+      "type": "hall-ornament",
+      "order": 1000,
+      "board_color": "#BFDDF5"
+    },
+    {
+      "type": "rug",
+      "order": 1000,
+      "board_color": "#BFDDF5"
+    },
+    {
+      "type": "wall-decoration",
+      "order": 1000,
+      "board_color": "#BFDDF5"
+    },
+    {
+      "type": "counter",
+      "order": 1000,
+      "board_color": "#BFDDF5"
+    },
+    {
+      "type": "decoration",
+      "order": 1000,
+      "board_color": "#BFDDF5"
+    }
+  ]
+}

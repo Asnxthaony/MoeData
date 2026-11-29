@@ -1,0 +1,26 @@
+{
+  "name": "ResDirectBuy",
+  "group": "business",
+  "header": {
+    "contentHash": "25023b413e41160b1e6fd45ff56bc64a",
+    "rowCount": 3,
+    "bodyLength": 80
+  },
+  "rows": [
+    {
+      "plat_product_id": "ct_furniture_set",
+      "shop_item_id": 5002,
+      "expect_amount_cent": 1200
+    },
+    {
+      "plat_product_id": "ct_newbie_gift",
+      "shop_item_id": 5001,
+      "expect_amount_cent": 600
+    },
+    {
+      "plat_product_id": "ct_diamond_300",
+      "shop_item_id": 5003,
+      "expect_amount_cent": 3000
+    }
+  ]
+}

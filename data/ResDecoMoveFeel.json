@@ -1,0 +1,80 @@
+{
+  "name": "ResDecoMoveFeel",
+  "group": "business",
+  "header": {
+    "contentHash": "e6642d02ab7f9d65e465ecd85715ae3b",
+    "rowCount": 2,
+    "bodyLength": 286
+  },
+  "rows": [
+    {
+      "id": 1,
+      "lift": {
+        "height": 10,
+        "float_amplitude": 3,
+        "float_period": 0.8999999761581421
+      },
+      "range_grid": {
+        "color": "D3D3D3",
+        "range": 3,
+        "stroke_width": 2,
+        "stroke_alpha_far": 0.20000000298023224,
+        "fill_alpha_near": 0.25,
+        "fill_alpha_far": 0.05000000074505806,
+        "fade_ms": 200,
+        "stroke_alpha_near": 1
+      },
+      "landing": {
+        "fall_ms": 60,
+        "bulge_x": 0.07999999821186066,
+        "squash_y": 0.14000000059604645,
+        "sink_cells": 0.18000000715255737,
+        "frequency_hz": 9,
+        "cycles": 1.25,
+        "decay": 0.550000011920929
+      },
+      "frame": {
+        "stroke_color": "FFFFFF",
+        "stroke_alpha": 0.8999999761581421,
+        "fill_color": "9CEE91",
+        "fill_alpha": 0.6000000238418579,
+        "line_width": 2,
+        "shrink_fill_color": "FFB259",
+        "shrink_stroke_color": "FFFFFF",
+        "breath_frequency_hz": 1.100000023841858,
+        "breath_stroke_color": "FFFDF2",
+        "breath_stroke_alpha": 0.44999998807907104,
+        "breath_fill_color": "D8FFDE",
+        "breath_fill_alpha": 0.30000001192092896,
+        "shrink_breath_fill_color": "FFE3B8",
+        "shrink_breath_stroke_color": "FFF3DF"
+      }
+    },
+    {
+      "id": 2,
+      "lift": {
+        "float_amplitude": 3,
+        "float_period": 0.8999999761581421
+      },
+      "range_grid": {
+        "color": "D3D3D3",
+        "range": 3,
+        "stroke_width": 2,
+        "stroke_alpha_far": 0.20000000298023224,
+        "fill_alpha_near": 0.25,
+        "fill_alpha_far": 0.05000000074505806,
+        "fade_ms": 200,
+        "stroke_alpha_near": 1
+      },
+      "landing": {
+        "fall_ms": 60,
+        "bulge_x": 0.07999999821186066,
+        "squash_y": 0.14000000059604645,
+        "sink_cells": 0.18000000715255737,
+        "frequency_hz": 9,
+        "cycles": 1.25,
+        "decay": 0.550000011920929
+      }
+    }
+  ]
+}

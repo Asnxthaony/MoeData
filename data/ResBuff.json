@@ -1,0 +1,154 @@
+{
+  "name": "ResBuff",
+  "group": "business",
+  "header": {
+    "contentHash": "47804b570ebc09df12390d5fa9c0af93",
+    "rowCount": 14,
+    "bodyLength": 819
+  },
+  "rows": [
+    {
+      "buff_id": 100001,
+      "name": "测试员工售价加成5%",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "500"
+        }
+      ]
+    },
+    {
+      "buff_id": 100002,
+      "name": "测试宠物售价加成10%",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "1000"
+        }
+      ]
+    },
+    {
+      "buff_id": 100003,
+      "name": "测试零值加成",
+      "effects": [
+        {
+          "effect_id": 1
+        }
+      ]
+    },
+    {
+      "buff_id": 100004,
+      "name": "测试装饰售价加成2.5%",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "250"
+        }
+      ]
+    },
+    {
+      "buff_id": 100005,
+      "name": "测试员工售价加成20%",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "2000"
+        }
+      ]
+    },
+    {
+      "buff_id": 100006,
+      "name": "金币加成1%",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "100"
+        }
+      ],
+      "rich_text_content": "<color=#947046>金币加成</color><color=#48BE00>1%</color>"
+    },
+    {
+      "buff_id": 100007,
+      "name": "金币加成2%",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "200"
+        }
+      ],
+      "rich_text_content": "<color=#947046>金币加成</color><color=#48BE00>2%</color>"
+    },
+    {
+      "buff_id": 100008,
+      "name": "金币加成3%",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "300"
+        }
+      ],
+      "rich_text_content": "<color=#947046>金币加成</color><color=#48BE00>3%</color>"
+    },
+    {
+      "buff_id": 100009,
+      "name": "金币加成4%",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "400"
+        }
+      ],
+      "rich_text_content": "<color=#947046>金币加成</color><color=#48BE00>4%</color>"
+    },
+    {
+      "buff_id": 100010,
+      "name": "金币加成5%",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "500"
+        }
+      ],
+      "rich_text_content": "<color=#947046>金币加成</color><color=#48BE00>5%</color>"
+    },
+    {
+      "buff_id": 100011,
+      "name": "金币加成(预留)",
+      "effects": [
+        {
+          "effect_id": 1
+        }
+      ]
+    },
+    {
+      "buff_id": 120001,
+      "name": "上架2个菜槽加成",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "200"
+        }
+      ]
+    },
+    {
+      "buff_id": 120002,
+      "name": "上架3个菜槽加成",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "500"
+        }
+      ]
+    },
+    {
+      "buff_id": 120003,
+      "name": "图鉴收集奖励",
+      "effects": [
+        {
+          "effect_id": 1,
+          "value": "300"
+        }
+      ]
+    }
+  ]
+}

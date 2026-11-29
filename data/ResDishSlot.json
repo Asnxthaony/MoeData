@@ -1,0 +1,23 @@
+{
+  "name": "ResDishSlot",
+  "group": "business",
+  "header": {
+    "contentHash": "3d61b5a106ee7f2855e7145db9304b99",
+    "rowCount": 3,
+    "bodyLength": 24
+  },
+  "rows": [
+    {
+      "slot_id": 1,
+      "unlock_level": 1
+    },
+    {
+      "slot_id": 2,
+      "unlock_level": 1
+    },
+    {
+      "slot_id": 3,
+      "unlock_level": 2
+    }
+  ]
+}

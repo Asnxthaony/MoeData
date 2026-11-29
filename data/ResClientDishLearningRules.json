@@ -1,0 +1,17 @@
+{
+  "name": "ResClientDishLearningRules",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "650d0dc9e1bb5369cb5ba71a9edcd28f",
+    "rowCount": 1,
+    "bodyLength": 13
+  },
+  "rows": [
+    {
+      "id": 1,
+      "buy_min": 1,
+      "buy_step": 1,
+      "stock_cap": 1000
+    }
+  ]
+}

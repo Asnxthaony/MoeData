@@ -1,0 +1,1480 @@
+{
+  "name": "ResPlayerGuideStep",
+  "group": "business",
+  "header": {
+    "contentHash": "25706276665c5c43497279f29b679309",
+    "rowCount": 75,
+    "bodyLength": 29457
+  },
+  "rows": [
+    {
+      "step_id": 900101,
+      "guide_id": 9001,
+      "comment": "Excel第3行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 1,
+      "step_type": 1,
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r3"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 900102,
+      "guide_id": 9001,
+      "comment": "Excel第4行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 2,
+      "step_type": 1,
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r4"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 900103,
+      "guide_id": 9001,
+      "comment": "Excel第5行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"dish-prep\"}}}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "portrait-hud",
+      "widget_name": "menu",
+      "button_name": "menu",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r5"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":180,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900104,
+      "guide_id": 9001,
+      "comment": "Excel第6行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 4,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"dish-menu\"}},\"resumeStepId\":900103}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "dish-prep",
+      "widget_name": "menu",
+      "button_name": "menu",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r6"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":252,\"Y\":-10},\"arrowOffset\":{\"X\":-48,\"Y\":-10},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":80.64,\"offset\":{\"X\":-4,\"Y\":9.50775193798449}},\"tipsOffset\":{\"X\":-4,\"Y\":8.50775193798449}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900105,
+      "guide_id": 9001,
+      "comment": "Excel第7行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 5,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"dish-restock\"}},\"resumeStepId\":900104}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "dish-menu",
+      "widget_name": "selected-dish",
+      "button_name": "selected-dish",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r7"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":130,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":166.4,\"offset\":{\"X\":0,\"Y\":2.66279069767444}},\"tipsOffset\":{\"X\":0,\"Y\":1.66279069767444}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900106,
+      "guide_id": 9001,
+      "comment": "Excel第8行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 6,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"dish-stocked\",\"params\":{\"dishId\":{\"context\":\"selectedDishId\"}}},\"resumeStepId\":900105}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "dish-restock",
+      "widget_name": "confirm",
+      "button_name": "confirm",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r8"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":102.4,\"offset\":{\"X\":0,\"Y\":-0.236434108527135}},\"tipsOffset\":{\"X\":0,\"Y\":-1.23643410852713}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100,\"holeAnchor\":\"confirm-visual\"}"
+    },
+    {
+      "step_id": 900107,
+      "guide_id": 9001,
+      "comment": "Excel第9行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 7,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":900103}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "dish-prep",
+      "widget_name": "close",
+      "button_name": "close",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r9"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":-340,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900108,
+      "guide_id": 9001,
+      "comment": "Excel第10行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 8,
+      "step_type": 1,
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r10"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef02"
+    },
+    {
+      "step_id": 900109,
+      "guide_id": 9001,
+      "comment": "Excel第11行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 9,
+      "step_type": 1,
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "portrait-hud",
+      "widget_name": "task",
+      "button_name": "task",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r11"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":88,\"Y\":-10},\"arrowOffset\":{\"X\":28,\"Y\":-10},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":153.6,\"offset\":{\"X\":-28,\"Y\":10.6425}},\"tipsOffset\":{\"X\":-28,\"Y\":9.64249999999998}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900201,
+      "guide_id": 9002,
+      "comment": "Excel第12行",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "portrait-hud",
+      "widget_name": "task",
+      "button_name": "task",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":false,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 900301,
+      "guide_id": 9003,
+      "comment": "Excel第13行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"dish-restocked\"}}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "portrait-hud",
+      "widget_name": "one-key-operate",
+      "button_name": "one-key-operate",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r13"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":-70,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":193.5,\"height\":193.5},\"effect\":{\"radius\":192,\"offset\":{\"X\":0,\"Y\":3.75}},\"tipsOffset\":{\"X\":0,\"Y\":2.75}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900401,
+      "guide_id": 9004,
+      "comment": "Excel第14行",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "portrait-hud",
+      "widget_name": "one-key-operate",
+      "button_name": "one-key-operate",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 900501,
+      "guide_id": 9005,
+      "comment": "Excel第15行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"any\":[{\"check\":\"window-ready\",\"params\":{\"windowName\":\"level-up-ask\"}},{\"check\":\"restaurant-level-at-least\",\"params\":{\"targetLevel\":2}}]},\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"level-up-ask\"}}}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "portrait-hud",
+      "widget_name": "upgrade",
+      "button_name": "upgrade",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r15"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":180,\"Y\":-580},\"arrowOffset\":{\"X\":0,\"Y\":-300},\"arrowAngleOffset\":180,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":192}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100,\"holeAnchor\":\"profile-card\"}"
+    },
+    {
+      "step_id": 900502,
+      "guide_id": 9005,
+      "comment": "Excel第16行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"restaurant-level-at-least\",\"params\":{\"targetLevel\":2}},\"resumeStepId\":900501}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "level-up-ask",
+      "widget_name": "confirm",
+      "button_name": "confirm",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r16"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900601,
+      "guide_id": 9006,
+      "comment": "Excel第17行",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "portrait-hud",
+      "widget_name": "upgrade",
+      "button_name": "upgrade",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":false,\"hole\":{\"shape\":\"ellipse\",\"width\":193.5,\"height\":193.5},\"effect\":{\"radius\":71.68,\"offset\":{\"X\":0,\"Y\":3.75}},\"tipsOffset\":{\"X\":0,\"Y\":2.75}}}"
+      ]
+    },
+    {
+      "step_id": 900701,
+      "guide_id": 9007,
+      "comment": "Excel第18行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"quick-change-confirm\"}}}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "quick-change",
+      "widget_name": "change",
+      "button_name": "change",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r18"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900702,
+      "guide_id": 9007,
+      "comment": "Excel第19行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"dish-stocked\",\"params\":{\"dishId\":{\"context\":\"selectedDishId\"}}},\"resumeStepId\":900701}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "quick-change-confirm",
+      "widget_name": "confirm",
+      "button_name": "confirm",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r19"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":153.6,\"offset\":{\"X\":0,\"Y\":7.05000000000001}},\"tipsOffset\":{\"X\":0,\"Y\":6.05000000000001}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900703,
+      "guide_id": 9007,
+      "comment": "Excel第20行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 3,
+      "step_type": 1,
+      "window_name": "portrait-hud",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r20"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef02"
+    },
+    {
+      "step_id": 900801,
+      "guide_id": 9008,
+      "comment": "Excel第21行",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "quick-change",
+      "widget_name": "change",
+      "button_name": "change",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 900901,
+      "guide_id": 9009,
+      "comment": "Excel第22行",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"any\":[{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-room\"}},{\"check\":\"decor-placed-above-initial\",\"params\":{\"furnitureId\":{\"context\":\"furnitureId\"},\"roomId\":{\"context\":\"roomId\"},\"count\":{\"context\":\"additionalFurnitureCount\"}}}]},\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-room\"}}}",
+      "window_name": "portrait-hud",
+      "widget_name": "decoration",
+      "button_name": "decoration",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 900902,
+      "guide_id": 9009,
+      "comment": "Excel第23行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":900901,\"skipConditions\":{\"check\":\"decor-placed-above-initial\",\"params\":{\"furnitureId\":{\"context\":\"furnitureId\"},\"roomId\":{\"context\":\"roomId\"},\"count\":{\"context\":\"additionalFurnitureCount\"}}}}",
+      "window_name": "decoration-room",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r23"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 900903,
+      "guide_id": 9009,
+      "comment": "Excel第24行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":900901,\"skipConditions\":{\"check\":\"decor-placed-above-initial\",\"params\":{\"furnitureId\":{\"context\":\"furnitureId\"},\"roomId\":{\"context\":\"roomId\"},\"count\":{\"context\":\"additionalFurnitureCount\"}}}}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "decoration-room",
+      "widget_name": "tutorial-furniture",
+      "button_name": "tutorial-furniture",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r24"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":120,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":3.60077519379843}},\"tipsOffset\":{\"X\":0,\"Y\":2.60077519379843}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900904,
+      "guide_id": 9009,
+      "comment": "Excel第25行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校；【策划配置】总表roomId/gridX/gridY/rotation，当前可自由摆放",
+      "sub_step": 4,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":900901,\"skipConditions\":{\"check\":\"decor-placed-above-initial\",\"params\":{\"furnitureId\":{\"context\":\"furnitureId\"},\"roomId\":{\"context\":\"roomId\"},\"count\":{\"context\":\"additionalFurnitureCount\"}}}}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "decoration-room",
+      "widget_name": "place-confirm",
+      "button_name": "place-confirm",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r25"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900905,
+      "guide_id": 9009,
+      "comment": "Excel第26行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 5,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"decor-placed-above-initial\",\"params\":{\"furnitureId\":{\"context\":\"furnitureId\"},\"roomId\":{\"context\":\"roomId\"},\"count\":{\"context\":\"additionalFurnitureCount\"}}},\"resumeStepId\":900901}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "decoration-room",
+      "widget_name": "save",
+      "button_name": "save",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r26"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":-520},\"arrowOffset\":{\"X\":0,\"Y\":-280},\"arrowAngleOffset\":180,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":71.68,\"offset\":{\"X\":0,\"Y\":-1.25968992248062}},\"tipsOffset\":{\"X\":0,\"Y\":-2.25968992248062}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 900906,
+      "guide_id": 9009,
+      "comment": "装修保存成功后展示新桌子完成对话",
+      "sub_step": 6,
+      "step_type": 1,
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r27"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 901001,
+      "guide_id": 9010,
+      "comment": "Excel第27行",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"talent-market\"}}}",
+      "window_name": "portrait-hud",
+      "widget_name": "staff",
+      "button_name": "staff",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901002,
+      "guide_id": 9010,
+      "comment": "Excel第28行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901001}",
+      "window_name": "talent-market",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r28"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 901003,
+      "guide_id": 9010,
+      "comment": "Excel第29行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901001}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "talent-market",
+      "widget_name": "guide-candidate",
+      "button_name": "guide-candidate",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r29"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":-220,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"textParams\":[\"staffName\"],\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 901004,
+      "guide_id": 9010,
+      "comment": "Excel第30行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 4,
+      "step_type": 5,
+      "type_params": "{\"completeConditions\":{\"check\":\"always\"}}",
+      "is_key_step": true,
+      "window_name": "talent-market",
+      "ui_style": [
+        0
+      ]
+    },
+    {
+      "step_id": 901005,
+      "guide_id": 9010,
+      "comment": "Excel第31行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 5,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901001}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "talent-market",
+      "widget_name": "hire",
+      "button_name": "hire",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r31"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":128}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100,\"textParams\":[\"contractHours\"]}"
+    },
+    {
+      "step_id": 901006,
+      "guide_id": 9010,
+      "comment": "第31行后真实业务导航；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 6,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"staff-hired\",\"params\":{\"staffTemplateId\":{\"context\":\"staffTemplateId\"},\"role\":\"waiter\"}},\"resumeStepId\":901001}",
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "talent-market-hire-confirm",
+      "widget_name": "confirm",
+      "button_name": "confirm",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r31.confirm"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 901007,
+      "guide_id": 9010,
+      "comment": "Excel第32行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 7,
+      "step_type": 1,
+      "window_name": "portrait-hud",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r32"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03",
+      "presentation_params": "{\"textParams\":[\"staffName\"]}"
+    },
+    {
+      "step_id": 901008,
+      "guide_id": 9010,
+      "comment": "Excel第33行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 8,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"talent-market-detail\"}},\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"talent-market-detail\"}}}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "restaurant-scene",
+      "widget_name": "guide-staff",
+      "button_name": "guide-staff",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r33"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"textParams\":[\"staffName\"],\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 901009,
+      "guide_id": 9010,
+      "comment": "Excel第34行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 9,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901008}",
+      "window_name": "talent-market-detail",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r34"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 901010,
+      "guide_id": 9010,
+      "comment": "Excel第35行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 10,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901008}",
+      "window_name": "talent-market-detail",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r35"
+      ],
+      "b_any_where_next": true,
+      "presentation_params": "{\"textParams\":[\"contractHours\"]}"
+    },
+    {
+      "step_id": 901011,
+      "guide_id": 9010,
+      "comment": "Excel第36行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 11,
+      "step_type": 5,
+      "type_params": "{\"completeConditions\":{\"check\":\"always\"}}",
+      "is_key_step": true,
+      "window_name": "talent-market-detail",
+      "ui_style": [
+        0
+      ]
+    },
+    {
+      "step_id": 901101,
+      "guide_id": 9011,
+      "comment": "Excel第37行",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "portrait-hud",
+      "widget_name": "one-key-operate",
+      "button_name": "one-key-operate",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901201,
+      "guide_id": 9012,
+      "comment": "Excel第38行",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"visiting-hall\",\"params\":{\"hostUid\":{\"context\":\"hostUid\"}}},\"skipConditions\":{\"check\":\"visiting-hall\",\"params\":{\"hostUid\":{\"context\":\"hostUid\"}}}}",
+      "window_name": "portrait-hud",
+      "widget_name": "assistant-bubble",
+      "button_name": "assistant-bubble",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901203,
+      "guide_id": 9012,
+      "comment": "Excel第40行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 4,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"assistant-mooched\"},\"resumeStepId\":901201}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "portrait-hud",
+      "widget_name": "mooch",
+      "button_name": "mooch",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r40"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":156.09,\"height\":156.09},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 901205,
+      "guide_id": 9012,
+      "comment": "Excel第42行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 5,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"own-hall\"}}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "portrait-hud",
+      "widget_name": "back-home",
+      "button_name": "back-home",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r42"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 901206,
+      "guide_id": 9012,
+      "comment": "Excel第43行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 6,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"pet-home\"}}}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "portrait-hud",
+      "widget_name": "pet",
+      "button_name": "pet",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r43"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 901207,
+      "guide_id": 9012,
+      "comment": "Excel第44行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 7,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"share-invite\"}},\"resumeStepId\":901206}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "pet-home",
+      "widget_name": "get-pet",
+      "button_name": "get-pet",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r44"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":0.104651162790674}},\"tipsOffset\":{\"X\":0,\"Y\":-0.895348837209326}}}"
+      ],
+      "presentation_params": "{\"textParams\":[\"inviteCount\"],\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 901301,
+      "guide_id": 9013,
+      "comment": "Excel第45行",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "portrait-hud",
+      "widget_name": "one-key-operate",
+      "button_name": "one-key-operate",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901401,
+      "guide_id": 9014,
+      "comment": "Excel第46行",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "portrait-hud",
+      "widget_name": "mooch",
+      "button_name": "mooch",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901501,
+      "guide_id": 9015,
+      "comment": "Excel第47行",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-room\"}}}",
+      "window_name": "portrait-hud",
+      "widget_name": "decoration",
+      "button_name": "decoration",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901502,
+      "guide_id": 9015,
+      "comment": "Excel第48行",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"expansion-choice\"}},\"resumeStepId\":901501}",
+      "window_name": "decoration-room",
+      "widget_name": "expand",
+      "button_name": "expand",
+      "button_mode": "clicked",
+      "ui_style": [
+        4
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":false,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901503,
+      "guide_id": 9015,
+      "comment": "Excel第49行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901502}",
+      "is_key_step": true,
+      "window_name": "decoration-room",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r49"
+      ],
+      "b_any_where_next": true,
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 901504,
+      "guide_id": 9015,
+      "comment": "Excel第50行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 4,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"expansion-previewed\"},\"resumeStepId\":901502}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "expansion-choice",
+      "widget_name": "root",
+      "button_name": "root",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r50"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":-45,\"Y\":-215},\"arrowAngleOffset\":0,\"holeScale\":{\"X\":1,\"Y\":1},\"holeOffset\":{\"X\":0,\"Y\":0},\"fitTarget\":true,\"holeShape\":\"ellipse\",\"holeSource\":\"ring\",\"holeCornerRatio\":0,\"holeSizeScale\":{\"X\":1,\"Y\":1},\"holeCenterOffset\":{\"X\":0,\"Y\":0},\"effectScale\":{\"X\":1,\"Y\":1},\"showArrow\":true,\"effect\":{\"radius\":205}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 901505,
+      "guide_id": 9015,
+      "comment": "Excel第51行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校；【策划配置】优惠费用在对应扩建/星级表维护",
+      "sub_step": 5,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"expansion-saved\"},\"resumeStepId\":901502}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "decoration-room",
+      "widget_name": "save",
+      "button_name": "save",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r51"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":-520},\"arrowOffset\":{\"X\":0,\"Y\":-280},\"arrowAngleOffset\":180,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":74.24,\"offset\":{\"X\":0,\"Y\":-0.748062015503876}},\"tipsOffset\":{\"X\":0,\"Y\":-1.74806201550388}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 901601,
+      "guide_id": 9016,
+      "comment": "Excel第52行；【策划配置】赠1张券的任务/奖励时机",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"high-foodie-panel\"}},\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"high-foodie-panel\"}}}",
+      "window_name": "high-foodie",
+      "widget_name": "entry",
+      "button_name": "entry",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901602,
+      "guide_id": 9016,
+      "comment": "Excel第53行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901601}",
+      "window_name": "high-foodie-panel",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r53"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 901603,
+      "guide_id": 9016,
+      "comment": "Excel第54行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"advanced-foodie-used\",\"params\":{\"ticketItemId\":{\"context\":\"ticketItemId\"}}},\"resumeStepId\":901601}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "high-foodie",
+      "widget_name": "guide-item",
+      "button_name": "guide-item",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r54"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"textParams\":[\"foodieName\"],\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 901701,
+      "guide_id": 9017,
+      "comment": "Excel第55行",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-room\"}}}",
+      "window_name": "portrait-hud",
+      "widget_name": "decoration",
+      "button_name": "decoration",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901702,
+      "guide_id": 9017,
+      "comment": "第55行后真实业务导航",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-level\"}},\"resumeStepId\":901701,\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-level\"}}}",
+      "window_name": "decoration-room",
+      "widget_name": "grade",
+      "button_name": "grade",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901703,
+      "guide_id": 9017,
+      "comment": "Excel第56行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901702}",
+      "window_name": "decoration-level",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r56"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
+    },
+    {
+      "step_id": 901704,
+      "guide_id": 9017,
+      "comment": "Excel第57行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 4,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901702}",
+      "window_name": "decoration-level",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r57"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
+    },
+    {
+      "step_id": 901801,
+      "guide_id": 9018,
+      "comment": "Excel第58行",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "scene-foodie",
+      "widget_name": "foodie",
+      "button_name": "foodie",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":-320},\"arrowAngleOffset\":180,\"showArrow\":false,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901901,
+      "guide_id": 9019,
+      "comment": "Excel第59行",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"level-up-ask\"}}}",
+      "window_name": "portrait-hud",
+      "widget_name": "rating",
+      "button_name": "rating",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901902,
+      "guide_id": 9019,
+      "comment": "Excel第60行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901901}",
+      "window_name": "level-up-ask",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r60"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef02"
+    },
+    {
+      "step_id": 901903,
+      "guide_id": 9019,
+      "comment": "Excel第61行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901901}",
+      "window_name": "level-up-ask",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r61"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 901904,
+      "guide_id": 9019,
+      "comment": "Excel第62行；【策划配置】expression_key（当前默认表情）",
+      "sub_step": 4,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901901}",
+      "window_name": "level-up-ask",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.r62"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
+    },
+    {
+      "step_id": 901905,
+      "guide_id": 9019,
+      "comment": "Excel第63行；【策划配置】expression_key（当前默认表情）；表现参数按截图调校；【策划配置】优惠费用在对应扩建/星级表维护",
+      "sub_step": 5,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"restaurant-star-at-least\",\"params\":{\"targetStar\":1}},\"resumeStepId\":901901}",
+      "is_key_step": true,
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "level-up-ask",
+      "widget_name": "confirm-star",
+      "button_name": "confirm-star",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r63"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":-0.0658914728682021}},\"tipsOffset\":{\"X\":0,\"Y\":-1.0658914728682}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 902001,
+      "guide_id": 9020,
+      "comment": "Excel第64行",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"dish-prep\"}}}",
+      "window_name": "portrait-hud",
+      "widget_name": "empty-dish-slot",
+      "button_name": "empty-dish-slot",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 902003,
+      "guide_id": 9020,
+      "comment": "Excel第66行",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"dish-menu-populated\"},\"resumeStepId\":902001}",
+      "window_name": "dish-prep",
+      "widget_name": "auto-add",
+      "button_name": "auto-add",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 902101,
+      "guide_id": 9021,
+      "comment": "Excel第60行（新版）",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{}",
+      "window_name": "portrait-hud",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.friend.intro"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 902102,
+      "guide_id": 9021,
+      "comment": "Excel第61行（新版）",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"friend-list\"}}}",
+      "window_name": "portrait-hud",
+      "widget_name": "friend",
+      "button_name": "friend",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 902103,
+      "guide_id": 9021,
+      "comment": "Excel第62行（新版）",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"friend-add\"}},\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"friend-add\"}},\"resumeStepId\":902102}",
+      "window_name": "friend-list",
+      "widget_name": "add-tab",
+      "button_name": "add-tab",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 902201,
+      "guide_id": 9022,
+      "comment": "Excel第63行（新版）",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{}",
+      "window_name": "portrait-hud",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.group.intro"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 902202,
+      "guide_id": 9022,
+      "comment": "Excel第64行（新版）",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"hud-settings\"}}}",
+      "window_name": "portrait-hud",
+      "widget_name": "gear",
+      "button_name": "gear",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 902203,
+      "guide_id": 9022,
+      "comment": "Excel第65行（新版）",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"join-chat\"}},\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"join-chat\"}},\"resumeStepId\":902202}",
+      "window_name": "hud-settings",
+      "widget_name": "join-chat",
+      "button_name": "join-chat",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 910101,
+      "guide_id": 9101,
+      "comment": "跳转光圈-今日菜单菜谱按钮",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "dish-prep",
+      "widget_name": "menu",
+      "button_name": "menu",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":false,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 910201,
+      "guide_id": 9102,
+      "comment": "跳转光圈-装修间扩建按钮",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "decoration-room",
+      "widget_name": "expand",
+      "button_name": "expand",
+      "button_mode": "clicked",
+      "ui_style": [
+        4
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":false,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 910301,
+      "guide_id": 9103,
+      "comment": "跳转光圈-高级吃货入口",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "high-foodie",
+      "widget_name": "entry",
+      "button_name": "entry",
+      "button_mode": "clicked",
+      "ui_style": [
+        4
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ]
+    },
+    {
+      "step_id": 901208,
+      "guide_id": 9012,
+      "comment": "蹭饭新增对话；点屏继续",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901201}",
+      "window_name": "portrait-hud",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.mooch.welcome"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
+    },
+    {
+      "step_id": 901209,
+      "guide_id": 9012,
+      "comment": "蹭饭新增对话；点屏继续",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":901201}",
+      "window_name": "portrait-hud",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.mooch.rules"
+      ],
+      "b_any_where_next": true
+    }
+  ]
+}

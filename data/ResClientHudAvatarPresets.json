@@ -1,0 +1,46 @@
+{
+  "name": "ResClientHudAvatarPresets",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "e1818b978b9637379fc248d4657b45a0",
+    "rowCount": 6,
+    "bodyLength": 515
+  },
+  "rows": [
+    {
+      "id": "restore",
+      "label": "恢复登录头"
+    },
+    {
+      "id": "local",
+      "label": "本地测试头像10002",
+      "source_kind": "bundle",
+      "source": "friend-list-horizontal/texture/friend-list-horizontal-avatar-10002",
+      "is_default": true
+    },
+    {
+      "id": "jpg",
+      "label": "远程 JPG",
+      "source_kind": "url",
+      "source": "https://www.w3.org/Graphics/JPEG/testimg.jpg"
+    },
+    {
+      "id": "png",
+      "label": "远程 PNG",
+      "source_kind": "url",
+      "source": "https://www.w3.org/People/mimasa/test/imgformat/img/w3c_home.png"
+    },
+    {
+      "id": "gif",
+      "label": "QQ系统默认GIF",
+      "source_kind": "url",
+      "source": "http://thirdqq.qlogo.cn/ek_qqapp/AQV5dQZMm22CsFbe8Bcg0g8Pr6twVVs8H1YakAQHELJnwD4NAu4xOuxCNnA4qg/100"
+    },
+    {
+      "id": "webp",
+      "label": "远程 WebP",
+      "source_kind": "url",
+      "source": "https://www.gstatic.com/webp/gallery/1.webp"
+    }
+  ]
+}

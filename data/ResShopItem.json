@@ -1,0 +1,254 @@
+{
+  "name": "ResShopItem",
+  "group": "business",
+  "header": {
+    "contentHash": "41b7558f62f99f2930f5ba72feafa039",
+    "rowCount": 13,
+    "bodyLength": 647
+  },
+  "rows": [
+    {
+      "shop_item_id": 3001,
+      "shelf": 3,
+      "currency": 1,
+      "price": "200",
+      "limit_period": 1,
+      "limit_num": "5",
+      "payload": [
+        {
+          "kind": 2,
+          "asset_id": 3001,
+          "count": "10"
+        }
+      ],
+      "name": "番茄十连",
+      "end_time": {
+        "seconds": "1767196800"
+      },
+      "buy_max": 999
+    },
+    {
+      "shop_item_id": 3002,
+      "shelf": 3,
+      "currency": 1,
+      "price": "30",
+      "payload": [
+        {
+          "kind": 2,
+          "asset_id": 3001,
+          "count": "1"
+        }
+      ],
+      "name": "番茄",
+      "end_time": {
+        "seconds": "1767196800"
+      },
+      "buy_max": 999
+    },
+    {
+      "shop_item_id": 3003,
+      "shelf": 3,
+      "currency": 2,
+      "price": "5",
+      "payload": [
+        {
+          "kind": 2,
+          "asset_id": 3001,
+          "count": "1"
+        }
+      ],
+      "name": "番茄(钻石)",
+      "end_time": {
+        "seconds": "1767196800"
+      },
+      "buy_max": 999
+    },
+    {
+      "shop_item_id": 5001,
+      "shelf": 5,
+      "limit_period": 2,
+      "limit_num": "1",
+      "payload": [
+        {
+          "kind": 1,
+          "asset_id": 2,
+          "count": "60"
+        },
+        {
+          "kind": 2,
+          "asset_id": 1010001,
+          "count": "1"
+        },
+        {
+          "kind": 2,
+          "asset_id": 1090002,
+          "count": "1"
+        }
+      ],
+      "name": "新手特惠礼包",
+      "end_time": {
+        "seconds": "1767196800"
+      }
+    },
+    {
+      "shop_item_id": 5002,
+      "shelf": 5,
+      "limit_period": 2,
+      "limit_num": "1",
+      "payload": [
+        {
+          "kind": 2,
+          "asset_id": 1010001,
+          "count": "3"
+        },
+        {
+          "kind": 2,
+          "asset_id": 1090002,
+          "count": "1"
+        }
+      ],
+      "name": "家具三件套",
+      "end_time": {
+        "seconds": "1767196800"
+      }
+    },
+    {
+      "shop_item_id": 5003,
+      "shelf": 5,
+      "limit_period": 2,
+      "limit_num": "1",
+      "payload": [
+        {
+          "kind": 1,
+          "asset_id": 2,
+          "count": "300"
+        }
+      ],
+      "name": "钻石大礼包",
+      "end_time": {
+        "seconds": "1767196800"
+      }
+    },
+    {
+      "shop_item_id": 6001,
+      "shelf": 6,
+      "currency": 1,
+      "price": "200",
+      "limit_period": 2,
+      "limit_num": "1",
+      "payload": [
+        {
+          "kind": 2,
+          "asset_id": 6001,
+          "count": "1"
+        }
+      ],
+      "name": "商业化猫A1",
+      "end_time": {
+        "seconds": "1767196800"
+      },
+      "buy_max": 999
+    },
+    {
+      "shop_item_id": 6002,
+      "shelf": 6,
+      "currency": 1,
+      "price": "100",
+      "limit_period": 2,
+      "limit_num": "1",
+      "payload": [
+        {
+          "kind": 2,
+          "asset_id": 6002,
+          "count": "1"
+        }
+      ],
+      "name": "商业化猫B1",
+      "end_time": {
+        "seconds": "1767196800"
+      },
+      "buy_max": 999
+    },
+    {
+      "shop_item_id": 3004,
+      "shelf": 3,
+      "currency": 3,
+      "limit_period": 1,
+      "limit_num": "1",
+      "payload": [
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "萌新大胃王",
+      "end_time": {
+        "seconds": "1767196800"
+      }
+    },
+    {
+      "shop_item_id": 3005,
+      "shelf": 3,
+      "currency": 3,
+      "price": "20",
+      "payload": [
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "萌新大胃王",
+      "required_restaurant_level": 6
+    },
+    {
+      "shop_item_id": 3006,
+      "shelf": 3,
+      "currency": 3,
+      "price": "120",
+      "payload": [
+        {
+          "kind": 2,
+          "asset_id": 990104,
+          "count": "1"
+        }
+      ],
+      "name": "精英大胃王",
+      "required_restaurant_level": 10
+    },
+    {
+      "shop_item_id": 3007,
+      "shelf": 3,
+      "currency": 3,
+      "price": "720",
+      "payload": [
+        {
+          "kind": 2,
+          "asset_id": 990105,
+          "count": "1"
+        }
+      ],
+      "name": "王牌大胃王",
+      "required_restaurant_level": 20
+    },
+    {
+      "shop_item_id": 3008,
+      "shelf": 3,
+      "currency": 1,
+      "price": "50",
+      "payload": [
+        {
+          "kind": 2,
+          "asset_id": 990102,
+          "count": "1"
+        }
+      ],
+      "name": "米多多",
+      "end_time": {
+        "seconds": "1767196800"
+      },
+      "buy_max": 100
+    }
+  ]
+}

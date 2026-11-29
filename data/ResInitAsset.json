@@ -1,0 +1,47 @@
+{
+  "name": "ResInitAsset",
+  "group": "business",
+  "header": {
+    "contentHash": "addc76ca68e0c25f68031bbba791664e",
+    "rowCount": 6,
+    "bodyLength": 84
+  },
+  "rows": [
+    {
+      "seq": 6,
+      "kind": 2,
+      "asset_id": 1010001,
+      "count": "3"
+    },
+    {
+      "seq": 7,
+      "kind": 2,
+      "asset_id": 1020001,
+      "count": "1"
+    },
+    {
+      "seq": 9,
+      "kind": 2,
+      "asset_id": 1060001,
+      "count": "1"
+    },
+    {
+      "seq": 10,
+      "kind": 2,
+      "asset_id": 1060002,
+      "count": "1"
+    },
+    {
+      "seq": 11,
+      "kind": 2,
+      "asset_id": 1060003,
+      "count": "1"
+    },
+    {
+      "seq": 12,
+      "kind": 2,
+      "asset_id": 1060004,
+      "count": "1"
+    }
+  ]
+}

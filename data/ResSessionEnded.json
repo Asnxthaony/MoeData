@@ -1,0 +1,29 @@
+{
+  "name": "ResSessionEnded",
+  "group": "business",
+  "header": {
+    "contentHash": "47b951933f0afa1d72e18cfbd2e97cf8",
+    "rowCount": 3,
+    "bodyLength": 66
+  },
+  "rows": [
+    {
+      "id": 1,
+      "type": "NETWORK",
+      "env": "*",
+      "plat": "*"
+    },
+    {
+      "id": 2,
+      "type": "MAINTENANCE",
+      "env": "*",
+      "plat": "*"
+    },
+    {
+      "id": 3,
+      "type": "BANNED",
+      "env": "*",
+      "plat": "*"
+    }
+  ]
+}

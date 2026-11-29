@@ -1,0 +1,49 @@
+{
+  "name": "ResClientCameraFeel",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "0388f59ee118e71b06767889229e8497",
+    "rowCount": 1,
+    "bodyLength": 245
+  },
+  "rows": [
+    {
+      "id": 1,
+      "wheel_notch_percent": 5,
+      "wheel_max_step_percent": 6,
+      "pinch_deadzone_percent": 1.5,
+      "zoom_far": 0.6,
+      "zoom_near": 2.4,
+      "decoration_pan_slack": 200,
+      "decor_focus_duration_ms": 320,
+      "zoom_bounce_enabled": true,
+      "zoom_bounce_damping": 0.3,
+      "zoom_bounce_limit_percent": 6,
+      "zoom_bounce_duration_ms": 200,
+      "zoom_bounce_wheel_delay_ms": 120,
+      "inertia_strength": 1,
+      "inertia_decay": 1,
+      "initial_region_left": -352,
+      "initial_region_right": 256,
+      "initial_region_bottom": -304,
+      "touch_ripple_enabled": true,
+      "touch_ripple_scene": true,
+      "touch_ripple_furniture": true,
+      "touch_ripple_customer": true,
+      "touch_ripple_door": true,
+      "touch_ripple_other": true,
+      "touch_ripple_hall": true,
+      "touch_ripple_decoration": true,
+      "touch_ripple_paint": true,
+      "touch_ripple_furniture_move": true,
+      "touch_ripple_visit": true,
+      "touch_ripple_tutorial": true,
+      "touch_ripple_duration_ms": 320,
+      "touch_ripple_start_diameter": 96,
+      "touch_ripple_end_diameter": 160,
+      "touch_ripple_start_opacity_percent": 55,
+      "touch_ripple_interval_ms": 60,
+      "touch_ripple_max_concurrent": 3
+    }
+  ]
+}

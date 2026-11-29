@@ -1,0 +1,99 @@
+{
+  "name": "ResDishFamily",
+  "group": "business",
+  "header": {
+    "contentHash": "1b755241b88e22a0aad4410b76767b75",
+    "rowCount": 8,
+    "bodyLength": 666
+  },
+  "rows": [
+    {
+      "family_id": 1,
+      "name": "川湘",
+      "kind": "地域",
+      "preview_dish_ids": [
+        101001,
+        101019,
+        101020
+      ],
+      "icon_path": "ui/cuisine-select/texture/T_DishSelect#T_Dish_CX"
+    },
+    {
+      "family_id": 2,
+      "name": "粤闽",
+      "kind": "地域",
+      "preview_dish_ids": [
+        102001,
+        102017,
+        102023
+      ],
+      "icon_path": "ui/cuisine-select/texture/T_DishSelect#T_Dish_YM"
+    },
+    {
+      "family_id": 3,
+      "name": "江浙",
+      "kind": "地域",
+      "preview_dish_ids": [
+        103001,
+        103009,
+        103022
+      ],
+      "icon_path": "ui/cuisine-select/texture/T_DishSelect#T_Dish_JZ"
+    },
+    {
+      "family_id": 4,
+      "name": "东北",
+      "kind": "地域",
+      "preview_dish_ids": [
+        104017,
+        104009,
+        104020
+      ],
+      "icon_path": "ui/cuisine-select/texture/T_DishSelect#T_Dish_Dong"
+    },
+    {
+      "family_id": 5,
+      "name": "西北",
+      "kind": "地域",
+      "preview_dish_ids": [
+        105009,
+        105002,
+        105027
+      ],
+      "icon_path": "ui/cuisine-select/texture/T_DishSelect#T_Dish_XB"
+    },
+    {
+      "family_id": 6,
+      "name": "西式",
+      "kind": "业态",
+      "preview_dish_ids": [
+        106012,
+        106003,
+        106040
+      ],
+      "icon_path": "ui/cuisine-select/texture/T_DishSelect#T_Dish_XS"
+    },
+    {
+      "family_id": 7,
+      "name": "烧烤",
+      "kind": "业态",
+      "preview_dish_ids": [
+        107001,
+        107002,
+        107031
+      ],
+      "icon_path": "ui/cuisine-select/texture/T_DishSelect#T_Dish_SK"
+    },
+    {
+      "family_id": 8,
+      "name": "甜品",
+      "kind": "业态",
+      "preview_dish_ids": [
+        108004,
+        108042,
+        108016
+      ],
+      "icon_path": "ui/cuisine-select/texture/T_DishSelect#T_Dish_TP"
+    }
+  ]
+}

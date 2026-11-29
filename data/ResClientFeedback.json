@@ -1,0 +1,15 @@
+{
+  "name": "ResClientFeedback",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "74be4670defbb877927f44f32ffdc14d",
+    "rowCount": 1,
+    "bodyLength": 29
+  },
+  "rows": [
+    {
+      "id": 1,
+      "url": "https://h5.dcl.qq.com"
+    }
+  ]
+}

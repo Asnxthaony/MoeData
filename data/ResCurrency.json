@@ -1,0 +1,23 @@
+{
+  "name": "ResCurrency",
+  "group": "business",
+  "header": {
+    "contentHash": "6822f62f7d0cce344d71719f8188bb54",
+    "rowCount": 3,
+    "bodyLength": 157
+  },
+  "rows": [
+    {
+      "id": 1,
+      "icon": "common/texture/T_Common#T_Common_Icon_Gold"
+    },
+    {
+      "id": 2,
+      "icon": "common/texture/T_Common#T_Common_Icon_Diamond"
+    },
+    {
+      "id": 3,
+      "icon": "common/texture/T_Common#T_Common_Icon_Vouchers"
+    }
+  ]
+}

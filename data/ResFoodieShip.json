@@ -1,0 +1,31 @@
+{
+  "name": "ResFoodieShip",
+  "group": "business",
+  "header": {
+    "contentHash": "9c8c5eab0e8b84745ef72f541dd8c67c",
+    "rowCount": 2,
+    "bodyLength": 268
+  },
+  "rows": [
+    {
+      "skin_id": 1,
+      "kind": "ordinary",
+      "duration_ms": 1400,
+      "inhale_frame": 9,
+      "scale": 1100,
+      "sfx_enter": "CT_UI_InGame_Foodie_Queue_Click_01",
+      "sfx_inhale": "CT_UI_InGame_Foodie_Feast_Inhale_01",
+      "sfx_settle": "CT_UI_InGame_Foodie_Settle_Pop_01"
+    },
+    {
+      "skin_id": 2,
+      "kind": "advanced",
+      "duration_ms": 1400,
+      "inhale_frame": 9,
+      "scale": 1500,
+      "sfx_enter": "CT_UI_InGame_Foodie_Queue_Click_01",
+      "sfx_inhale": "CT_UI_InGame_Foodie_Feast_Inhale_01",
+      "sfx_settle": "CT_UI_InGame_Foodie_SettleHigh_Pop_01"
+    }
+  ]
+}

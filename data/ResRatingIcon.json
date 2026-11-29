@@ -1,0 +1,31 @@
+{
+  "name": "ResRatingIcon",
+  "group": "business",
+  "header": {
+    "contentHash": "67001c20bbab909991079d3d02ead3cb",
+    "rowCount": 4,
+    "bodyLength": 120
+  },
+  "rows": [
+    {
+      "kind": "star",
+      "main_sprite": "star",
+      "upgrade_sprite": "upgrade_star"
+    },
+    {
+      "kind": "moon",
+      "main_sprite": "moon",
+      "upgrade_sprite": "upgrade_moon"
+    },
+    {
+      "kind": "sun",
+      "main_sprite": "sun",
+      "upgrade_sprite": "upgrade_sun"
+    },
+    {
+      "kind": "crown",
+      "main_sprite": "crown",
+      "upgrade_sprite": "upgrade_crown"
+    }
+  ]
+}

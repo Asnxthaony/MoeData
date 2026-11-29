@@ -1,0 +1,248 @@
+{
+  "name": "ResPetAnim",
+  "group": "business",
+  "header": {
+    "contentHash": "29b8fbf91139542a5caa14199593669a",
+    "rowCount": 24,
+    "bodyLength": 1305
+  },
+  "rows": [
+    {
+      "id": 1001,
+      "pet_id": 1,
+      "state": "ui_normal",
+      "path": "1/anim/ui_normal/ui_normal",
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SPINE",
+      "animation_name": "ui_normal",
+      "time_scale": 1,
+      "weight": 1
+    },
+    {
+      "id": 1002,
+      "pet_id": 1,
+      "state": "ui_hungry",
+      "path": "1/spine/rig",
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SPINE",
+      "animation_name": "ui_hungry",
+      "time_scale": 1,
+      "weight": 1
+    },
+    {
+      "id": 1003,
+      "pet_id": 1,
+      "state": "scene_normal",
+      "path": "1/anim/scene_normal",
+      "interval_ms": 100,
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE"
+    },
+    {
+      "id": 1004,
+      "pet_id": 1,
+      "state": "scene_hungry",
+      "path": "1/anim/scene_hungry",
+      "interval_ms": 100,
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE"
+    },
+    {
+      "id": 1005,
+      "pet_id": 1,
+      "state": "acquire",
+      "path": "1/spine/rig",
+      "anim_type": "PET_ANIM_TYPE_SPINE",
+      "animation_name": "acquire",
+      "time_scale": 1,
+      "weight": 1
+    },
+    {
+      "id": 1006,
+      "pet_id": 1,
+      "state": "scene_resist",
+      "path": "1/anim/scene_resist",
+      "interval_ms": 100,
+      "priority": 10,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE"
+    },
+    {
+      "id": 1008,
+      "pet_id": 1,
+      "state": "scene_touch",
+      "path": "1/anim/scene_touch1",
+      "interval_ms": 100,
+      "priority": 20,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE"
+    },
+    {
+      "id": 2001,
+      "pet_id": 2,
+      "state": "ui_normal",
+      "path": "2/spine/rig",
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SPINE",
+      "animation_name": "ui_normal",
+      "time_scale": 1,
+      "weight": 1
+    },
+    {
+      "id": 3001,
+      "pet_id": 3,
+      "state": "ui_normal",
+      "path": "1/anim/ui_normal/ui_normal",
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SPINE",
+      "animation_name": "ui_normal",
+      "time_scale": 1,
+      "weight": 1
+    },
+    {
+      "id": 3002,
+      "pet_id": 3,
+      "state": "ui_hungry",
+      "path": "1/anim/ui_hungry/ui_hungry",
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SPINE",
+      "animation_name": "ui_hungry",
+      "time_scale": 1,
+      "weight": 1
+    },
+    {
+      "id": 3003,
+      "pet_id": 3,
+      "state": "scene_normal",
+      "path": "1/anim/scene_normal",
+      "interval_ms": 100,
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE"
+    },
+    {
+      "id": 3004,
+      "pet_id": 3,
+      "state": "scene_hungry",
+      "path": "1/anim/scene_hungry",
+      "interval_ms": 100,
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE"
+    },
+    {
+      "id": 3005,
+      "pet_id": 3,
+      "state": "acquire",
+      "path": "1/anim/acquire/acquire",
+      "anim_type": "PET_ANIM_TYPE_SPINE",
+      "animation_name": "acquire",
+      "time_scale": 1,
+      "weight": 1
+    },
+    {
+      "id": 3006,
+      "pet_id": 3,
+      "state": "scene_resist",
+      "path": "1/anim/scene_resist",
+      "interval_ms": 100,
+      "priority": 10,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE"
+    },
+    {
+      "id": 3007,
+      "pet_id": 3,
+      "state": "ui_lie",
+      "path": "1/anim/ui_normal/ui_normal",
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SPINE",
+      "animation_name": "ui_normal",
+      "time_scale": 1,
+      "weight": 1
+    },
+    {
+      "id": 3008,
+      "pet_id": 3,
+      "state": "scene_touch",
+      "path": "1/anim/scene_touch1",
+      "interval_ms": 100,
+      "priority": 20,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE",
+      "weight": 1
+    },
+    {
+      "id": 3009,
+      "pet_id": 3,
+      "state": "scene_touch",
+      "path": "1/anim/scene_touch2",
+      "interval_ms": 100,
+      "priority": 20,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE",
+      "weight": 1
+    },
+    {
+      "id": 4001,
+      "pet_id": 4,
+      "state": "ui_normal",
+      "path": "1/spine/rig",
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SPINE",
+      "animation_name": "ui_normal",
+      "time_scale": 1,
+      "weight": 1
+    },
+    {
+      "id": 4002,
+      "pet_id": 4,
+      "state": "ui_hungry",
+      "path": "1/spine/rig",
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SPINE",
+      "animation_name": "ui_hungry",
+      "time_scale": 1,
+      "weight": 1
+    },
+    {
+      "id": 4003,
+      "pet_id": 4,
+      "state": "scene_normal",
+      "path": "1/anim/scene_normal",
+      "interval_ms": 100,
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE"
+    },
+    {
+      "id": 4004,
+      "pet_id": 4,
+      "state": "scene_hungry",
+      "path": "1/anim/scene_hungry",
+      "interval_ms": 100,
+      "loop": true,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE"
+    },
+    {
+      "id": 4005,
+      "pet_id": 4,
+      "state": "acquire",
+      "path": "1/spine/rig",
+      "anim_type": "PET_ANIM_TYPE_SPINE",
+      "animation_name": "acquire",
+      "time_scale": 1,
+      "weight": 1
+    },
+    {
+      "id": 4006,
+      "pet_id": 4,
+      "state": "scene_resist",
+      "path": "1/anim/scene_resist",
+      "interval_ms": 100,
+      "priority": 10,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE"
+    },
+    {
+      "id": 4008,
+      "pet_id": 4,
+      "state": "scene_touch",
+      "path": "1/anim/scene_touch1",
+      "interval_ms": 100,
+      "priority": 20,
+      "anim_type": "PET_ANIM_TYPE_SEQUENCE"
+    }
+  ]
+}

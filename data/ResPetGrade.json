@@ -1,0 +1,35 @@
+{
+  "name": "ResPetGrade",
+  "group": "business",
+  "header": {
+    "contentHash": "a82952e5c6c807cf331d7c309afc79e2",
+    "rowCount": 5,
+    "bodyLength": 57
+  },
+  "rows": [
+    {
+      "grade": 1,
+      "max_rate": 999
+    },
+    {
+      "grade": 2,
+      "min_rate": 1000,
+      "max_rate": 2499
+    },
+    {
+      "grade": 3,
+      "min_rate": 2500,
+      "max_rate": 4999
+    },
+    {
+      "grade": 4,
+      "min_rate": 5000,
+      "max_rate": 7499
+    },
+    {
+      "grade": 5,
+      "min_rate": 7500,
+      "max_rate": 10000
+    }
+  ]
+}

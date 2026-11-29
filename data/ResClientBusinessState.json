@@ -1,0 +1,349 @@
+{
+  "name": "ResClientBusinessState",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "d723c0d7ce6cd2d411a84851e19c0f28",
+    "rowCount": 50,
+    "bodyLength": 1566
+  },
+  "rows": [
+    {
+      "id": 1,
+      "kind": "object"
+    },
+    {
+      "id": 2,
+      "parent": 1,
+      "key": "schemaVersion",
+      "kind": "number",
+      "value": "1"
+    },
+    {
+      "id": 3,
+      "parent": 1,
+      "key": "employees",
+      "kind": "array",
+      "value": "2"
+    },
+    {
+      "id": 4,
+      "parent": 3,
+      "key": "0",
+      "kind": "object"
+    },
+    {
+      "id": 5,
+      "parent": 4,
+      "key": "key",
+      "kind": "string",
+      "value": "chef-1"
+    },
+    {
+      "id": 6,
+      "parent": 4,
+      "key": "role",
+      "kind": "string",
+      "value": "chef"
+    },
+    {
+      "id": 7,
+      "parent": 4,
+      "key": "employee",
+      "kind": "boolean",
+      "value": "true"
+    },
+    {
+      "id": 8,
+      "parent": 4,
+      "key": "characterAssetId",
+      "kind": "string",
+      "value": "chef"
+    },
+    {
+      "id": 9,
+      "parent": 4,
+      "key": "state",
+      "kind": "string",
+      "value": "cooking"
+    },
+    {
+      "id": 10,
+      "parent": 4,
+      "key": "assignment",
+      "kind": "object"
+    },
+    {
+      "id": 11,
+      "parent": 10,
+      "key": "kind",
+      "kind": "string",
+      "value": "objectWorkPoint"
+    },
+    {
+      "id": 12,
+      "parent": 10,
+      "key": "objectKey",
+      "kind": "string",
+      "value": "stove-1"
+    },
+    {
+      "id": 13,
+      "parent": 10,
+      "key": "mount",
+      "kind": "string",
+      "value": "workNode"
+    },
+    {
+      "id": 14,
+      "parent": 3,
+      "key": "1",
+      "kind": "object"
+    },
+    {
+      "id": 15,
+      "parent": 14,
+      "key": "key",
+      "kind": "string",
+      "value": "waiter-1"
+    },
+    {
+      "id": 16,
+      "parent": 14,
+      "key": "role",
+      "kind": "string",
+      "value": "waiter"
+    },
+    {
+      "id": 17,
+      "parent": 14,
+      "key": "employee",
+      "kind": "boolean",
+      "value": "true"
+    },
+    {
+      "id": 18,
+      "parent": 14,
+      "key": "characterAssetId",
+      "kind": "string",
+      "value": "waiter"
+    },
+    {
+      "id": 19,
+      "parent": 14,
+      "key": "state",
+      "kind": "string",
+      "value": "waiting"
+    },
+    {
+      "id": 20,
+      "parent": 14,
+      "key": "assignment",
+      "kind": "object"
+    },
+    {
+      "id": 21,
+      "parent": 20,
+      "key": "kind",
+      "kind": "string",
+      "value": "roomGridPosition"
+    },
+    {
+      "id": 22,
+      "parent": 20,
+      "key": "roomId",
+      "kind": "string",
+      "value": "hall"
+    },
+    {
+      "id": 23,
+      "parent": 20,
+      "key": "gridPosition",
+      "kind": "object"
+    },
+    {
+      "id": 24,
+      "parent": 23,
+      "key": "x",
+      "kind": "number",
+      "value": "7"
+    },
+    {
+      "id": 25,
+      "parent": 23,
+      "key": "y",
+      "kind": "number",
+      "value": "6"
+    },
+    {
+      "id": 26,
+      "parent": 1,
+      "key": "customers",
+      "kind": "array",
+      "value": "1"
+    },
+    {
+      "id": 27,
+      "parent": 26,
+      "key": "0",
+      "kind": "object"
+    },
+    {
+      "id": 28,
+      "parent": 27,
+      "key": "key",
+      "kind": "string",
+      "value": "customer-1"
+    },
+    {
+      "id": 29,
+      "parent": 27,
+      "key": "employee",
+      "kind": "boolean",
+      "value": "false"
+    },
+    {
+      "id": 30,
+      "parent": 27,
+      "key": "characterAssetId",
+      "kind": "string",
+      "value": "customer"
+    },
+    {
+      "id": 31,
+      "parent": 27,
+      "key": "state",
+      "kind": "string",
+      "value": "sitdown"
+    },
+    {
+      "id": 32,
+      "parent": 27,
+      "key": "seating",
+      "kind": "object"
+    },
+    {
+      "id": 33,
+      "parent": 32,
+      "key": "kind",
+      "kind": "string",
+      "value": "objectWorkPoint"
+    },
+    {
+      "id": 34,
+      "parent": 32,
+      "key": "objectKey",
+      "kind": "string",
+      "value": "table-1"
+    },
+    {
+      "id": 35,
+      "parent": 32,
+      "key": "mount",
+      "kind": "string",
+      "value": "seatNode"
+    },
+    {
+      "id": 36,
+      "parent": 1,
+      "key": "pendingDishes",
+      "kind": "array",
+      "value": "1"
+    },
+    {
+      "id": 37,
+      "parent": 36,
+      "key": "0",
+      "kind": "object"
+    },
+    {
+      "id": 38,
+      "parent": 37,
+      "key": "key",
+      "kind": "string",
+      "value": "dish-1"
+    },
+    {
+      "id": 39,
+      "parent": 37,
+      "key": "dishAssetId",
+      "kind": "string",
+      "value": "dish1"
+    },
+    {
+      "id": 40,
+      "parent": 37,
+      "key": "outletKey",
+      "kind": "string",
+      "value": "outlet-1"
+    },
+    {
+      "id": 41,
+      "parent": 37,
+      "key": "slotKey",
+      "kind": "string",
+      "value": "slot-1"
+    },
+    {
+      "id": 42,
+      "parent": 37,
+      "key": "tableKey",
+      "kind": "string",
+      "value": "table-1"
+    },
+    {
+      "id": 43,
+      "parent": 37,
+      "key": "customerKey",
+      "kind": "string",
+      "value": "customer-1"
+    },
+    {
+      "id": 44,
+      "parent": 1,
+      "key": "deliveryTasks",
+      "kind": "array",
+      "value": "1"
+    },
+    {
+      "id": 45,
+      "parent": 44,
+      "key": "0",
+      "kind": "object"
+    },
+    {
+      "id": 46,
+      "parent": 45,
+      "key": "key",
+      "kind": "string",
+      "value": "delivery-1"
+    },
+    {
+      "id": 47,
+      "parent": 45,
+      "key": "waiterKey",
+      "kind": "string",
+      "value": "waiter-1"
+    },
+    {
+      "id": 48,
+      "parent": 45,
+      "key": "pendingDishKey",
+      "kind": "string",
+      "value": "dish-1"
+    },
+    {
+      "id": 49,
+      "parent": 45,
+      "key": "phase",
+      "kind": "string",
+      "value": "toPickup"
+    },
+    {
+      "id": 50,
+      "parent": 1,
+      "key": "tableDishes",
+      "kind": "array",
+      "value": "0"
+    }
+  ]
+}

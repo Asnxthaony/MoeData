@@ -1,0 +1,53 @@
+{
+  "name": "ResClientPresentationPool",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "58b6e85f3e812e0835bab7c2a4880403",
+    "rowCount": 6,
+    "bodyLength": 235
+  },
+  "rows": [
+    {
+      "id": 1,
+      "pool": "needStove",
+      "content_id": "needStove",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "pool": "needSeat",
+      "content_id": "needSeat",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "pool": "needCheckout",
+      "content_id": "needCheckout",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "pool": "negative",
+      "content_id": "impatient",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 5,
+      "pool": "positive",
+      "content_id": "positive",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 6,
+      "pool": "reward",
+      "content_id": "checkoutCoin",
+      "weight": 1,
+      "enabled": true
+    }
+  ]
+}

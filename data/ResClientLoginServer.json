@@ -1,0 +1,92 @@
+{
+  "name": "ResClientLoginServer",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "e129859734e3d370d4970e1faec85dfc",
+    "rowCount": 16,
+    "bodyLength": 1009
+  },
+  "rows": [
+    {
+      "id": "ct-dev",
+      "label": "开发环境",
+      "host": "wss://test.moe.qq.com:18803"
+    },
+    {
+      "id": "ct-stable",
+      "label": "稳定环境",
+      "host": "wss://test.moe.qq.com:18804"
+    },
+    {
+      "id": "ct-qa",
+      "label": "QA环境",
+      "host": "wss://test.moe.qq.com:18805"
+    },
+    {
+      "id": "ct-qa-time1",
+      "label": "QA改时间1",
+      "host": "wss://test.moe.qq.com:18806"
+    },
+    {
+      "id": "ct-qa-time2",
+      "label": "QA改时间2",
+      "host": "wss://test.moe.qq.com:18807"
+    },
+    {
+      "id": "ct-preqq-time",
+      "label": "QQ预发布改时间",
+      "host": "wss://test.moe.qq.com:18809"
+    },
+    {
+      "id": "ct-preqq",
+      "label": "QQ预发布环境",
+      "host": "wss://test.moe.qq.com:18808"
+    },
+    {
+      "id": "ct-releaseqq",
+      "label": "QQ正式环境",
+      "host": "wss://release.moe.qq.com:18812"
+    },
+    {
+      "id": "ct-prewx-time",
+      "label": "微信预发布改时间",
+      "host": "wss://test.moe.qq.com:18811"
+    },
+    {
+      "id": "ct-prewx",
+      "label": "微信预发布环境",
+      "host": "wss://test.moe.qq.com:18810"
+    },
+    {
+      "id": "ct-releasewx",
+      "label": "微信正式环境",
+      "host": "wss://release.moe.qq.com:18813"
+    },
+    {
+      "id": "halleychen",
+      "label": "halleychen开发环境",
+      "host": "ws://9.134.147.128:18801"
+    },
+    {
+      "id": "marvinfang",
+      "label": "marvinfang开发环境",
+      "host": "ws://9.134.148.61:18801"
+    },
+    {
+      "id": "ct-beta",
+      "label": "内测环境",
+      "host": "wss://release.moe.qq.com:18815"
+    },
+    {
+      "id": "ct-stablepre",
+      "label": "体验预发布环境",
+      "host": "wss://test.moe.qq.com:18817"
+    },
+    {
+      "id": "local",
+      "label": "本地服（本机）",
+      "host": "ws://127.0.0.1:18801",
+      "is_local": true
+    }
+  ]
+}

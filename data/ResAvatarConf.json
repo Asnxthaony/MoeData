@@ -1,0 +1,16 @@
+{
+  "name": "ResAvatarConf",
+  "group": "business",
+  "header": {
+    "contentHash": "281967a766ba589f9e8c20cf8706e13e",
+    "rowCount": 1,
+    "bodyLength": 10
+  },
+  "rows": [
+    {
+      "id": 1,
+      "door_cap": 30,
+      "watcher_cap": 30
+    }
+  ]
+}

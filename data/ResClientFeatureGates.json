@@ -1,0 +1,104 @@
+{
+  "name": "ResClientFeatureGates",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "8872923e28600e366a35ef33bfce7b9a",
+    "rowCount": 21,
+    "bodyLength": 1379
+  },
+  "rows": [
+    {
+      "key": "cuisineSelect",
+      "description": "菜系选择界面"
+    },
+    {
+      "key": "earningScreen",
+      "enabled": true,
+      "description": "进店时的离线收益结算界面"
+    },
+    {
+      "key": "hudRating",
+      "enabled": true,
+      "description": "HUD 评分"
+    },
+    {
+      "key": "hudDishPanel",
+      "enabled": true,
+      "description": "HUD 菜盘"
+    },
+    {
+      "key": "hudOneKeyOperate",
+      "enabled": true,
+      "description": "HUD 一键经营入口"
+    },
+    {
+      "key": "hudSettings",
+      "enabled": true,
+      "description": "HUD 设置列"
+    },
+    {
+      "key": "hudLearn",
+      "description": "底栏学艺入口；关掉后点击也不开窗"
+    },
+    {
+      "key": "hudChest",
+      "description": "底栏宝箱入口"
+    },
+    {
+      "key": "hudBag",
+      "description": "底栏背包入口"
+    },
+    {
+      "key": "hudMall",
+      "enabled": true,
+      "description": "屏幕右侧商城入口，只在自己店显示；GM 可临时覆盖"
+    },
+    {
+      "key": "staffStamina",
+      "description": "员工体力；当前没有代码读取"
+    },
+    {
+      "key": "noDishCloseShop",
+      "description": "自己店没有可做的菜时自动打烊"
+    },
+    {
+      "key": "hudEmailVisibleInGuestHall",
+      "description": "做客时显示邮件入口；关闭＝做客隐藏"
+    },
+    {
+      "key": "hudShare",
+      "enabled": true,
+      "description": "分享入口，做客时始终隐藏"
+    },
+    {
+      "key": "hudPhoto",
+      "description": "拍照入口"
+    },
+    {
+      "key": "characterClipPilot",
+      "enabled": true,
+      "description": "角色改用 Clip 动画资源；旧散图已不进包，必须保持打开"
+    },
+    {
+      "key": "hudLike",
+      "description": "左上角赞数和做客点赞按钮"
+    },
+    {
+      "key": "frameTierCap",
+      "enabled": true,
+      "description": "设备帧率档位：低档有操作时上限 30，中档跑不满降 30；关闭＝全 60"
+    },
+    {
+      "key": "framePacingHost",
+      "description": "回滚开关：打开＝安卓手Q 的 30 帧交回手Q 自己限速；关闭＝游戏自己限速"
+    },
+    {
+      "key": "fullload60Off",
+      "description": "回滚开关：打开＝满载 60 帧这一组修复全部关；关闭＝修复开着"
+    },
+    {
+      "key": "clickFeedbackOff",
+      "description": "回滚开关：打开＝点击等待反馈回到旧行为（挡屏立即出转圈）；关闭＝延迟揭示开着"
+    }
+  ]
+}

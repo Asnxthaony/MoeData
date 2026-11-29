@@ -1,0 +1,55 @@
+{
+  "name": "ResClientRichTextStyle",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "327427461e0974e75377d61bcd2c1bdb",
+    "rowCount": 7,
+    "bodyLength": 240
+  },
+  "rows": [
+    {
+      "id": 1,
+      "group": "common",
+      "name": "body",
+      "color": "#ffffff"
+    },
+    {
+      "id": 2,
+      "group": "common",
+      "name": "em",
+      "color": "#ffe08a"
+    },
+    {
+      "id": 3,
+      "group": "common",
+      "name": "hl",
+      "color": "#ffe08a"
+    },
+    {
+      "id": 4,
+      "group": "common",
+      "name": "link",
+      "color": "#c45c00"
+    },
+    {
+      "id": 5,
+      "group": "dishMenu",
+      "name": "dishStatsCaption",
+      "color": "#4A3E37",
+      "size": 32
+    },
+    {
+      "id": 6,
+      "group": "dishMenu",
+      "name": "dishStatsValue",
+      "color": "#FF7E00",
+      "size": 32
+    },
+    {
+      "id": 7,
+      "group": "levelUp",
+      "name": "levelHighlight",
+      "color": "#e94f37"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ResClientLoginServerApi",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "80b4009fdf46709ee17d01535b044261",
+    "rowCount": 1,
+    "bodyLength": 254
+  },
+  "rows": [
+    {
+      "id": 1,
+      "url": "https://cache.wuji.qq.com/x/api/wuji_cache/object?appid=canting&schemaid=ct_envs&schemakey=df9b7968a28142a99f74f97081abce5c",
+      "browser_url": "https://wujiapi.woa.com/x/api/wuji_cache/object?appid=canting&schemaid=ct_envs&schemakey=df9b7968a28142a99f74f97081abce5c"
+    }
+  ]
+}

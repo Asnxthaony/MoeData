@@ -1,0 +1,81 @@
+{
+  "name": "ResNotifyTemplate",
+  "group": "business",
+  "header": {
+    "contentHash": "57b6c01f391e7722ddf40a321a1b5d2b",
+    "rowCount": 4,
+    "bodyLength": 430
+  },
+  "rows": [
+    {
+      "platform": 1,
+      "event": 1,
+      "template_id": "被蹭饭模板ID",
+      "page": "pages/restaurant/main",
+      "fields": [
+        {
+          "name": "thing1",
+          "variable": "actor_name",
+          "max_runes": 20
+        },
+        {
+          "name": "thing2",
+          "variable": "occurred_at",
+          "max_runes": 20
+        }
+      ],
+      "subscribe_mode": 1
+    },
+    {
+      "platform": 1,
+      "event": 4,
+      "template_id": "派驻被驱逐模板ID",
+      "page": "pages/restaurant/main",
+      "fields": [
+        {
+          "name": "thing1",
+          "variable": "actor_name",
+          "max_runes": 20
+        },
+        {
+          "name": "thing2",
+          "variable": "occurred_at",
+          "max_runes": 20
+        }
+      ],
+      "subscribe_mode": 1
+    },
+    {
+      "platform": 1,
+      "event": 6,
+      "template_id": "AwHn2wjSUVksszKOAXnhpScU2wdJ9xfKlFDGaJMkvqY",
+      "page": "pages/restaurant/main",
+      "fields": [
+        {
+          "name": "更新内容",
+          "variable": "occurred_at",
+          "max_runes": 20
+        },
+        {
+          "max_runes": 20
+        }
+      ]
+    },
+    {
+      "platform": 1,
+      "event": 7,
+      "template_id": "0joU_ds7DuT2USESXr1pjXmM7siJmrT5mv3h-dx624I",
+      "page": "pages/restaurant/main",
+      "fields": [
+        {
+          "name": "跟新内容",
+          "variable": "occurred_at",
+          "max_runes": 20
+        },
+        {
+          "max_runes": 20
+        }
+      ]
+    }
+  ]
+}

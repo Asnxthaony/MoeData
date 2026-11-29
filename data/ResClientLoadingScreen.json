@@ -1,0 +1,21 @@
+{
+  "name": "ResClientLoadingScreen",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "e041befab771e9de299b5d75875f1320",
+    "rowCount": 1,
+    "bodyLength": 70
+  },
+  "rows": [
+    {
+      "id": 1,
+      "width": 720,
+      "height": 1280,
+      "bar_width_fraction": 0.7222222222222222,
+      "bar_center_y": 0.87040625,
+      "bar_height_fraction": 0.021875,
+      "bar_color": "248,179,98,255",
+      "bar_background": "132,74,34,255"
+    }
+  ]
+}

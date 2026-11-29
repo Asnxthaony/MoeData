@@ -1,0 +1,23 @@
+{
+  "name": "ResBuffEffect",
+  "group": "business",
+  "header": {
+    "contentHash": "026cd01dd9c0bc0a31d191ba38721123",
+    "rowCount": 2,
+    "bodyLength": 60
+  },
+  "rows": [
+    {
+      "effect_id": 1,
+      "effect_type": "BUFF_EFFECT_DISH_PRICE_PERCENT",
+      "name": "菜品售价加成",
+      "value_type": "BUFF_VALUE_PERCENT"
+    },
+    {
+      "effect_id": 2,
+      "effect_type": "BUFF_EFFECT_DISH_EXP_PERCENT",
+      "name": "菜品经验加成",
+      "value_type": "BUFF_VALUE_PERCENT"
+    }
+  ]
+}

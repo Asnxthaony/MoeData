@@ -1,0 +1,36 @@
+{
+  "name": "ResClientCustomerBubble",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "d27ab00b9a5cce7de71262c565dabe68",
+    "rowCount": 5,
+    "bodyLength": 176
+  },
+  "rows": [
+    {
+      "bubble": "needSeat",
+      "duration_ms": 3000,
+      "effects": "needSeat"
+    },
+    {
+      "bubble": "needCheckout",
+      "duration_ms": 3000,
+      "effects": "needCheckout"
+    },
+    {
+      "bubble": "negative",
+      "duration_ms": 2000,
+      "effects": "impatient"
+    },
+    {
+      "bubble": "positive",
+      "duration_ms": 2000,
+      "effects": "positive"
+    },
+    {
+      "bubble": "reward",
+      "duration_ms": 1500,
+      "effects": "checkoutCoin"
+    }
+  ]
+}

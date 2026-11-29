@@ -1,0 +1,43 @@
+{
+  "name": "ResOneKeyHud",
+  "group": "business",
+  "header": {
+    "contentHash": "672ff13acba463e766cb53dda12eef2c",
+    "rowCount": 4,
+    "bodyLength": 257
+  },
+  "rows": [
+    {
+      "id": 101,
+      "type": "restock",
+      "remark": "一键备菜",
+      "order": 10,
+      "text_key": "hud.oneKeyCardRestock",
+      "sprite": "one-key-restock"
+    },
+    {
+      "id": 102,
+      "type": "pet",
+      "remark": "一键喂宠",
+      "order": 20,
+      "text_key": "hud.oneKeyCardPet",
+      "sprite": "one-key-pet"
+    },
+    {
+      "id": 103,
+      "type": "renew",
+      "remark": "一键续约",
+      "order": 30,
+      "text_key": "hud.oneKeyCardRenew",
+      "sprite": "one-key-renew"
+    },
+    {
+      "id": 104,
+      "type": "hire",
+      "remark": "一键招聘",
+      "order": 40,
+      "text_key": "hud.oneKeyCardHire",
+      "sprite": "one-key-hire"
+    }
+  ]
+}

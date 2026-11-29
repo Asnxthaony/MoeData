@@ -1,0 +1,39 @@
+{
+  "name": "ResClientNetText",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "5d236c33a17d34ab06f830dea70039d6",
+    "rowCount": 7,
+    "bodyLength": 361
+  },
+  "rows": [
+    {
+      "key": "reconnectingHint",
+      "value": "重连中，{0}/{1}..."
+    },
+    {
+      "key": "reconnectSuccess",
+      "value": "重连成功"
+    },
+    {
+      "key": "reconnectFailed",
+      "value": "重连失败，请稍后再试"
+    },
+    {
+      "key": "reconnectFailedConfirm",
+      "value": "确定"
+    },
+    {
+      "key": "kickDuplicateLogin",
+      "value": "你的账号已在其他设备登录，请重新登录。"
+    },
+    {
+      "key": "kickBanned",
+      "value": "你的账号已被封禁，暂时无法登录。"
+    },
+    {
+      "key": "kickErrorCode",
+      "value": "错误码：KICK-{0}"
+    }
+  ]
+}

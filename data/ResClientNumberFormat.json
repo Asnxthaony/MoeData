@@ -1,0 +1,44 @@
+{
+  "name": "ResClientNumberFormat",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "86259d743f1cac06e7b5046736b5f0cd",
+    "rowCount": 4,
+    "bodyLength": 175
+  },
+  "rows": [
+    {
+      "id": 1,
+      "preset": "default",
+      "split": 1000000000000,
+      "base": 1000000000000,
+      "decimals": 1,
+      "method": "floor",
+      "unit": "万亿"
+    },
+    {
+      "id": 2,
+      "preset": "default",
+      "split": 100000000,
+      "base": 100000000,
+      "decimals": 1,
+      "method": "floor",
+      "unit": "亿"
+    },
+    {
+      "id": 3,
+      "preset": "default",
+      "split": 10000,
+      "base": 10000,
+      "decimals": 1,
+      "method": "floor",
+      "unit": "万"
+    },
+    {
+      "id": 4,
+      "preset": "default",
+      "base": 1,
+      "method": "floor"
+    }
+  ]
+}

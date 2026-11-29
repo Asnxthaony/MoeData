@@ -1,0 +1,18 @@
+{
+  "name": "ResClientLegalUrls",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "4598cc2aa31ac87e4ddcb53dca535ac0",
+    "rowCount": 1,
+    "bodyLength": 182
+  },
+  "rows": [
+    {
+      "id": 1,
+      "user": "https://game.qq.com/contract.shtml",
+      "privacy": "https://game.qq.com/privacy_guide.shtml",
+      "children": "https://game.qq.com/privacy_guide_children.shtml",
+      "share": "https://game.qq.com/zlkdatasys/privacy_SDK.html"
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "name": "ResServerErrorText",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "82dd7ae82d2568f63066d0b392a76842",
+    "rowCount": 80,
+    "bodyLength": 5265
+  },
+  "rows": [
+    {
+      "domain": "retcode",
+      "code": -10000,
+      "text": "操作失败，请稍后重试。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10001,
+      "text": "当前操作条件不满足，请刷新后重试。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10002,
+      "text": "登录验证失败，请重新登录。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10003,
+      "text": "登录已失效，请重新登录。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10004,
+      "text": "服务器暂时繁忙，请稍后重试。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10005,
+      "text": "数据暂时无法保存，请稍后重试。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10006,
+      "text": "登录连接失败，请重新登录。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10007,
+      "text": "资产变更未成功，请检查余额或持有上限。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10008,
+      "text": "服务暂时不可用，请稍后重试。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10009,
+      "text": "当前为内测阶段，您的账号暂未获得体验资格。请确认体验资格，或联系游戏工作人员。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10010,
+      "text": "该岗位员工人数已满。请调整员工后重试。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10011,
+      "text": "初始员工不可解雇。请选择其他员工。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10012,
+      "text": "该员工当前不可雇佣，请刷新列表。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10013,
+      "text": "该菜品暂不可用，请刷新菜单。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10014,
+      "text": "餐厅等级不足，暂时无法学习该菜品。请先提升餐厅等级。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10015,
+      "text": "您已经学会这道菜了。请返回菜单查看。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10016,
+      "text": "请先学习这道菜。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10017,
+      "text": "金币不足，无法完成本次菜品操作。请获得更多金币后重试。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10018,
+      "text": "没有空余的菜品栏位。请腾出栏位后重试。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10019,
+      "text": "菜品库存已达到上限。请消耗部分库存后重试。"
+    },
+    {
+      "domain": "shop",
+      "code": -10000,
+      "text": "购买失败，请刷新商城后重试。"
+    },
+    {
+      "domain": "shop",
+      "code": 1,
+      "text": "商品不存在，请刷新商城。"
+    },
+    {
+      "domain": "shop",
+      "code": 2,
+      "text": "该商品当前未上架。"
+    },
+    {
+      "domain": "shop",
+      "code": 3,
+      "text": "该商品需要通过平台支付购买。"
+    },
+    {
+      "domain": "shop",
+      "code": 4,
+      "text": "该商品已达到限购次数。"
+    },
+    {
+      "domain": "shop",
+      "code": 5,
+      "text": "余额不足，无法购买该商品。"
+    },
+    {
+      "domain": "shop",
+      "code": 6,
+      "text": "购买失败，请检查物品持有上限。"
+    },
+    {
+      "domain": "shop",
+      "code": 7,
+      "text": "平台支付未成功，请稍后重试。"
+    },
+    {
+      "domain": "shop",
+      "code": 8,
+      "text": "支付结果确认中，请勿重复购买。"
+    },
+    {
+      "domain": "decor",
+      "code": -10000,
+      "text": "装修未成功，请刷新后重试。"
+    },
+    {
+      "domain": "decor",
+      "code": 1,
+      "text": "装修布局缺少区域，请重新进入装修。"
+    },
+    {
+      "domain": "decor",
+      "code": 3,
+      "text": "装修布局存在重复区域，请重新进入装修。"
+    },
+    {
+      "domain": "decor",
+      "code": 5,
+      "text": "该区域尚未扩建开放。"
+    },
+    {
+      "domain": "decor",
+      "code": 6,
+      "text": "该物品无法摆放，请刷新家具列表。"
+    },
+    {
+      "domain": "decor",
+      "code": 7,
+      "text": "该家具不能摆放在此区域。"
+    },
+    {
+      "domain": "decor",
+      "code": 8,
+      "text": "家具超出可摆放范围。"
+    },
+    {
+      "domain": "decor",
+      "code": 9,
+      "text": "家具或铺装位置重叠，请调整位置。"
+    },
+    {
+      "domain": "decor",
+      "code": 10,
+      "text": "家具或铺装的持有数量不足。"
+    },
+    {
+      "domain": "decor",
+      "code": 14,
+      "text": "请选择需要铺装的位置。"
+    },
+    {
+      "domain": "decor",
+      "code": 15,
+      "text": "同一区域的铺装重复，请重新调整。"
+    },
+    {
+      "domain": "decor",
+      "code": 16,
+      "text": "装修区域无效，请重新进入装修。"
+    },
+    {
+      "domain": "decor",
+      "code": 17,
+      "text": "请先到商城购买所需家具。"
+    },
+    {
+      "domain": "decor",
+      "code": 18,
+      "text": "该物品不可出售。"
+    },
+    {
+      "domain": "decor",
+      "code": 19,
+      "text": "固定家具位置不完整，请重新进入装修。"
+    },
+    {
+      "domain": "decor",
+      "code": 20,
+      "text": "该款式不能用于此固定家具。"
+    },
+    {
+      "domain": "decor",
+      "code": 21,
+      "text": "该物品暂无有效价格，请刷新列表。"
+    },
+    {
+      "domain": "decor",
+      "code": 22,
+      "text": "可出售的闲置数量不足，请先保存装修。"
+    },
+    {
+      "domain": "decor",
+      "code": 23,
+      "text": "装修服务暂时不可用，请稍后重试。"
+    },
+    {
+      "domain": "like",
+      "code": -10000,
+      "text": "点赞未成功，请稍后重试。"
+    },
+    {
+      "domain": "like",
+      "code": 5,
+      "text": "不能给自己点赞。"
+    },
+    {
+      "domain": "like",
+      "code": 6,
+      "text": "只能给好友点赞。"
+    },
+    {
+      "domain": "gm",
+      "code": -10000,
+      "text": "指令执行失败。"
+    },
+    {
+      "domain": "gm",
+      "code": -1,
+      "text": "当前环境未开放 GM 指令。"
+    },
+    {
+      "domain": "gm",
+      "code": -2,
+      "text": "该 GM 指令不存在。"
+    },
+    {
+      "domain": "gm",
+      "code": -3,
+      "text": "GM 指令参数不正确。"
+    },
+    {
+      "domain": "gm",
+      "code": -4,
+      "text": "GM 指令执行失败。"
+    },
+    {
+      "domain": "decor",
+      "code": 24,
+      "text": "该装修尚未解锁，请先提升餐厅等级或完成解锁条件。"
+    },
+    {
+      "domain": "decor",
+      "code": 25,
+      "text": "该家具不支持这个朝向，请旋转后重新放置。"
+    },
+    {
+      "domain": "decor",
+      "code": 26,
+      "text": "炉灶背面需要紧贴墙壁。"
+    },
+    {
+      "domain": "decor",
+      "code": 27,
+      "text": "炉灶操作位置被占用，请留出操作空间。"
+    },
+    {
+      "domain": "decor",
+      "code": 28,
+      "text": "数量已达上限。"
+    },
+    {
+      "domain": "decor",
+      "code": 31,
+      "text": "当前扩建方案不可用，请检查星级及扩建范围。"
+    },
+    {
+      "domain": "decor",
+      "code": 32,
+      "text": "该装修已下架或不在销售时间内。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10043,
+      "text": "对方餐厅当前无法进入。请稍后重试或选择其他餐厅。"
+    },
+    {
+      "domain": "decor",
+      "code": 33,
+      "text": "餐厅布局已更新，已同步最新布局，请重新装修后保存。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10044,
+      "text": "对方还不是你的好友。请先添加好友。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10045,
+      "text": "该好友已被多人雇佣。请换一位好友或稍后重试。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10046,
+      "text": "该员工已被雇佣，请刷新列表。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10047,
+      "text": "正在处理，请稍候。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10048,
+      "text": "暂时没有可雇佣的员工。请稍后刷新列表。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10049,
+      "text": "雇佣暂不可用，请稍后重试。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10050,
+      "text": "金币不足，无法完成本次雇佣。请获得更多金币后重试。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10056,
+      "text": "该功能尚未解锁或暂未开放。请满足解锁条件或等待功能开放。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10026,
+      "text": "账号已被封禁，暂时无法登录。如有疑问，请联系客服。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10027,
+      "text": "当前游戏版本不符合服务器要求。请退出游戏，更新到最新版本后重新进入。若仍提示，请截图并联系客服。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10061,
+      "text": "账号正在切换登录或恢复连接，暂时无法进入游戏。请稍等片刻后重试，避免在多台设备上反复登录。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10073,
+      "text": "邮件附件配置异常，请联系工作人员处理。"
+    },
+    {
+      "domain": "retcode",
+      "code": 10074,
+      "text": "当前版本过低，请重启游戏更新后再拜访。"
+    },
+    {
+      "domain": "decor",
+      "code": 34,
+      "text": "请至少摆放一个炉灶。"
+    },
+    {
+      "domain": "decor",
+      "code": 35,
+      "text": "炉灶数量不能超过可雇佣厨师人数"
+    }
+  ]
+}

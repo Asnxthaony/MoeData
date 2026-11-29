@@ -1,0 +1,81 @@
+{
+  "name": "ResRestZone",
+  "group": "bootstrap",
+  "header": {
+    "contentHash": "d4f04e115180c1d89a1fc11c05d9ee21",
+    "rowCount": 5,
+    "bodyLength": 244
+  },
+  "rows": [
+    {
+      "zone_id": 1,
+      "allow": [
+        1,
+        5
+      ],
+      "name": "厨师区",
+      "client_room_id": "kitchen",
+      "default_cover_id": 1040002,
+      "w": 6,
+      "h": 4,
+      "project": 1,
+      "client_catalog_show_owned": true
+    },
+    {
+      "zone_id": 2,
+      "allow": [
+        2,
+        5
+      ],
+      "name": "用餐区",
+      "client_room_id": "hall",
+      "default_cover_id": 1040001,
+      "w": 6,
+      "h": 5,
+      "project": 1,
+      "client_catalog_show_owned": true
+    },
+    {
+      "zone_id": 3,
+      "allow": [
+        4
+      ],
+      "name": "厨房墙",
+      "client_room_id": "kitchen",
+      "client_wall_side": "northWall",
+      "default_cover_id": 1030001,
+      "w": 6,
+      "h": 1,
+      "project": 2,
+      "client_catalog_show_owned": true
+    },
+    {
+      "zone_id": 4,
+      "allow": [
+        4
+      ],
+      "name": "用餐区侧墙",
+      "client_room_id": "hall",
+      "client_wall_side": "westWall",
+      "default_cover_id": 1030001,
+      "w": 5,
+      "h": 1,
+      "project": 3,
+      "client_catalog_show_owned": true
+    },
+    {
+      "zone_id": 5,
+      "allow": [
+        4
+      ],
+      "name": "厨师区侧墙",
+      "client_room_id": "kitchen",
+      "client_wall_side": "westWall",
+      "default_cover_id": 1030001,
+      "w": 4,
+      "h": 1,
+      "project": 3,
+      "client_catalog_show_owned": true
+    }
+  ]
+}

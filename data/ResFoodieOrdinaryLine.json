@@ -1,0 +1,298 @@
+{
+  "name": "ResFoodieOrdinaryLine",
+  "group": "business",
+  "header": {
+    "contentHash": "4d51df8addf20db106100cd6958d3b85",
+    "rowCount": 41,
+    "bodyLength": 1978
+  },
+  "rows": [
+    {
+      "id": 1,
+      "state": "intro",
+      "text": "我是饭团星的米多多，专程来研究贵餐厅的装修！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "state": "arrive",
+      "text": "这还是上回那家店？",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "state": "arrive",
+      "text": "我是不是走错店了？",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "state": "arrive",
+      "text": "才几天就变这样了？",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 5,
+      "state": "arrive",
+      "text": "我都快认不出来了",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 6,
+      "state": "arrive",
+      "text": "这装修，老板大手笔！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 7,
+      "state": "arrive",
+      "text": "先记布局，再开饭！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 8,
+      "state": "arrive",
+      "text": "这门面，配饭更香了！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 9,
+      "state": "arrive",
+      "text": "这采光，值得记一笔~",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 10,
+      "state": "arrive",
+      "text": "新装饰，我要记下来",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 11,
+      "state": "arrive",
+      "text": "上回还没这么气派",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 12,
+      "state": "arrive",
+      "text": "这几天又变样了",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 13,
+      "state": "arrive",
+      "text": "好漂亮的装修，老板太会了",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 14,
+      "state": "arrive",
+      "text": "老板，你这是憋大招呢",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 15,
+      "state": "arrive",
+      "text": "这里连空气都更香了",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 16,
+      "state": "arrive",
+      "text": "装修越来越有档次了~",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 17,
+      "state": "arrive",
+      "text": "这也太气派了吧",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 18,
+      "state": "arrive",
+      "text": "新装修有得研究了",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 19,
+      "state": "arrive",
+      "text": "餐厅焕然一新了！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 20,
+      "state": "arrive",
+      "text": "这种装修风格我得研究一下",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 21,
+      "state": "arrive",
+      "text": "这里的变化简直看不完",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 22,
+      "state": "arrive",
+      "text": "吃货米多多来啦~",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 23,
+      "state": "arrive",
+      "text": "我是米多多，超级吃货",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 24,
+      "state": "arrive",
+      "text": "吃货大人驾到！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 25,
+      "state": "arrive",
+      "text": "米多多可是干饭专业户",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 26,
+      "state": "arrive",
+      "text": "吃货米多多，名副其实",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 27,
+      "state": "arrive",
+      "text": "吃货的快乐就是吃",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 28,
+      "state": "arrive",
+      "text": "米多多的胃口可不小~",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 29,
+      "state": "arrive",
+      "text": "米多多最爱干饭啦",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 30,
+      "state": "arrive",
+      "text": "吃货就要大口吃饭！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 31,
+      "state": "arrive",
+      "text": "米多多天生爱美食~",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 32,
+      "state": "continue",
+      "text": "太好吃了，再来一顿！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 33,
+      "state": "continue",
+      "text": "再让我吃一顿",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 34,
+      "state": "continue",
+      "text": "扶我起来，我还要吃一顿！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 35,
+      "state": "continue",
+      "text": "再来一顿，真香！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 36,
+      "state": "continue",
+      "text": "我要再吃十顿！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 37,
+      "state": "continue",
+      "text": "刚吃完，又想下一顿！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 38,
+      "state": "continue",
+      "text": "老板，再来一份！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 39,
+      "state": "continue",
+      "text": "再来一口，就一口",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 40,
+      "state": "continue",
+      "text": "我的胃还能装几顿！",
+      "weight": 1,
+      "enabled": true
+    },
+    {
+      "id": 41,
+      "state": "continue",
+      "text": "我还没吃饱，再来一顿",
+      "weight": 1,
+      "enabled": true
+    }
+  ]
+}

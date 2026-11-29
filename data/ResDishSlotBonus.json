@@ -1,0 +1,21 @@
+{
+  "name": "ResDishSlotBonus",
+  "group": "business",
+  "header": {
+    "contentHash": "b8ffe7112512dcaa627ba885fe99b6b5",
+    "rowCount": 2,
+    "bodyLength": 24
+  },
+  "rows": [
+    {
+      "listed_slots": 2,
+      "coin_bp": 10000,
+      "exp_bp": 10000
+    },
+    {
+      "listed_slots": 3,
+      "coin_bp": 10000,
+      "exp_bp": 10000
+    }
+  ]
+}

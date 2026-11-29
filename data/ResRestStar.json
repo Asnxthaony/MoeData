@@ -1,0 +1,368 @@
+{
+  "name": "ResRestStar",
+  "group": "business",
+  "header": {
+    "contentHash": "d5f858b41028e4f52112b686fdcb9d25",
+    "rowCount": 6,
+    "bodyLength": 4327
+  },
+  "rows": [
+    {
+      "hud_icons": [
+        {}
+      ],
+      "hire_price": "300",
+      "hire_price_bp": 10000
+    },
+    {
+      "star": 1,
+      "required_rest_level": 10,
+      "required_decor_level": 1,
+      "upgrade_cost_coin": "6800",
+      "hud_icons": [
+        {
+          "kind": "star",
+          "count": 1
+        }
+      ],
+      "hire_price": "800",
+      "effects": [
+        {
+          "text": "星级提升",
+          "params": [
+            0,
+            1
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        },
+        {
+          "type": "decoration",
+          "ids": [
+            "style01_seat",
+            "style01_stove",
+            "style01_wall",
+            "style02_wall",
+            "style03_wall",
+            "style01_floor_lobby",
+            "style15_floor_kitchen",
+            "style06_floor_lobby",
+            "style01_wall_decoration_01",
+            "style01_wall_decoration_02",
+            "style01_hall_decoration_01",
+            "style01_hall_decoration_02",
+            "style01_hall_decoration_03",
+            "style01_hall_decoration_04",
+            "style02_serving_counter",
+            "style03_serving_counter",
+            "style01_learning_place"
+          ]
+        }
+      ],
+      "hire_buff_id": 100006,
+      "hire_price_bp": 10000,
+      "unlock_image_path": "ui/level-up-ask/texture/T_DishHandBook_Icon"
+    },
+    {
+      "star": 2,
+      "required_rest_level": 20,
+      "required_decor_level": 4,
+      "upgrade_cost_coin": "87000",
+      "hud_icons": [
+        {
+          "kind": "star",
+          "count": 2
+        }
+      ],
+      "hire_price": "1000",
+      "effects": [
+        {
+          "text": "解锁偷师功能",
+          "params": [
+            0,
+            0
+          ],
+          "icon_path": "ui/dish-menu/texture/companion-slot-dish-empty",
+          "type": "effect"
+        },
+        {
+          "text": "星级提升",
+          "params": [
+            1,
+            2
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        },
+        {
+          "text": "雇佣价格系数",
+          "params": [
+            2000,
+            4000
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect",
+          "tip_text": "好友雇佣价格系数 {before} → {after}"
+        },
+        {
+          "type": "decoration",
+          "ids": [
+            "style02_seat",
+            "style03_seat",
+            "style02_stove",
+            "style03_stove",
+            "style04_wall",
+            "style05_wall",
+            "style06_wall",
+            "style07_wall",
+            "style08_wall",
+            "style02_floor_lobby",
+            "style03_floor_lobby",
+            "style04_floor_lobby",
+            "style05_floor_lobby",
+            "style02_wall_decoration_01",
+            "style02_wall_decoration_02",
+            "style03_wall_decoration_01",
+            "style03_wall_decoration_02",
+            "style02_hall_decoration_01",
+            "style02_hall_decoration_02",
+            "style02_hall_decoration_03",
+            "style02_hall_decoration_04",
+            "style03_hall_decoration_01",
+            "style03_hall_decoration_02",
+            "style03_hall_decoration_03",
+            "style04_serving_counter",
+            "style05_serving_counter",
+            "style02_learning_place",
+            "style03_learning_place"
+          ]
+        }
+      ],
+      "hire_buff_id": 100007,
+      "hire_price_bp": 10000,
+      "unlock_image_path": "ui/level-up-ask/texture/T_DishLevel_StarUp_Icon"
+    },
+    {
+      "star": 3,
+      "required_rest_level": 30,
+      "required_decor_level": 7,
+      "upgrade_cost_coin": "660000",
+      "hud_icons": [
+        {
+          "kind": "star",
+          "count": 3
+        }
+      ],
+      "hire_price": "1500",
+      "effects": [
+        {
+          "text": "星级提升",
+          "params": [
+            2,
+            3
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        },
+        {
+          "text": "蹭饭",
+          "params": [
+            0,
+            0
+          ],
+          "icon_path": "ui/dish-menu/texture/companion-slot-dish-empty",
+          "type": "effect"
+        },
+        {
+          "text": "好友雇佣价格系数提升",
+          "params": [
+            4000,
+            6000
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        },
+        {
+          "type": "decoration",
+          "ids": [
+            "style04_seat",
+            "style05_seat",
+            "style04_stove",
+            "style05_stove",
+            "style09_wall",
+            "style10_wall",
+            "style11_wall",
+            "style12_wall",
+            "style13_wall",
+            "style07_floor_lobby",
+            "style08_floor_lobby",
+            "style09_floor_lobby",
+            "style10_floor_lobby",
+            "style04_wall_decoration_01",
+            "style04_wall_decoration_02",
+            "style05_wall_decoration_01",
+            "style05_wall_decoration_02",
+            "style04_hall_decoration_01",
+            "style04_hall_decoration_02",
+            "style04_hall_decoration_03",
+            "style04_hall_decoration_04",
+            "style05_hall_decoration_01",
+            "style05_hall_decoration_02",
+            "style05_hall_decoration_03",
+            "style05_hall_decoration_04",
+            "style06_serving_counter",
+            "style07_serving_counter",
+            "style04_learning_place",
+            "style05_learning_place"
+          ]
+        }
+      ],
+      "hire_buff_id": 100008,
+      "hire_price_bp": 10000,
+      "unlock_image_path": "ui/level-up-ask/texture/T_DishFurniture_Icon"
+    },
+    {
+      "star": 4,
+      "required_rest_level": 40,
+      "required_decor_level": 10,
+      "upgrade_cost_coin": "2200000",
+      "hud_icons": [
+        {
+          "kind": "star",
+          "count": 4
+        }
+      ],
+      "hire_price": "2000",
+      "effects": [
+        {
+          "text": "星级提升",
+          "params": [
+            3,
+            4
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        },
+        {
+          "text": "好友雇佣价格系数提升",
+          "params": [
+            6000,
+            8000
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        },
+        {
+          "type": "decoration",
+          "ids": [
+            "style06_seat",
+            "style07_seat",
+            "style06_stove",
+            "style07_stove",
+            "style14_wall",
+            "style15_wall",
+            "style16_wall",
+            "style17_wall",
+            "style18_wall",
+            "style11_floor_lobby",
+            "style12_floor_lobby",
+            "style13_floor_lobby",
+            "style14_floor_lobby",
+            "style06_wall_decoration_01",
+            "style06_wall_decoration_02",
+            "style07_wall_decoration_01",
+            "style07_wall_decoration_02",
+            "style06_hall_decoration_01",
+            "style06_hall_decoration_02",
+            "style06_hall_decoration_03",
+            "style06_hall_decoration_04",
+            "style07_hall_decoration_01",
+            "style07_hall_decoration_02",
+            "style07_hall_decoration_03",
+            "style07_hall_decoration_04",
+            "style09_serving_counter",
+            "style08_serving_counter",
+            "style06_learning_place",
+            "style07_learning_place"
+          ]
+        }
+      ],
+      "hire_buff_id": 100009,
+      "hire_price_bp": 10000,
+      "unlock_image_path": "ui/level-up-ask/texture/T_DishUp_Icon"
+    },
+    {
+      "star": 5,
+      "required_rest_level": 50,
+      "required_decor_level": 13,
+      "upgrade_cost_coin": "5000000",
+      "hud_icons": [
+        {
+          "kind": "star",
+          "count": 5
+        }
+      ],
+      "hire_price": "3000",
+      "effects": [
+        {
+          "text": "星级提升",
+          "params": [
+            4,
+            5
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        },
+        {
+          "text": "学徒",
+          "params": [
+            0,
+            0
+          ],
+          "icon_path": "ui/dish-menu/texture/companion-slot-dish-empty",
+          "type": "effect"
+        },
+        {
+          "text": "好友雇佣价格系数提升",
+          "params": [
+            8000,
+            10000
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        },
+        {
+          "type": "decoration",
+          "ids": [
+            "style08_seat",
+            "style09_seat",
+            "style08_stove",
+            "style09_stove",
+            "style16_floor_lobby",
+            "style17_floor_lobby",
+            "style18_floor_lobby",
+            "style08_wall_decoration_01",
+            "style08_wall_decoration_02",
+            "style09_wall_decoration_01",
+            "style09_wall_decoration_02",
+            "style08_hall_decoration_01",
+            "style08_hall_decoration_02",
+            "style08_hall_decoration_03",
+            "style08_hall_decoration_04",
+            "style09_hall_decoration_01",
+            "style09_hall_decoration_02",
+            "style09_hall_decoration_03",
+            "style09_hall_decoration_04",
+            "style10_serving_counter",
+            "style11_serving_counter",
+            "style08_learning_place",
+            "style09_learning_place"
+          ]
+        }
+      ],
+      "hire_buff_id": 100010,
+      "hire_price_bp": 10000,
+      "unlock_image_path": "ui/level-up-ask/texture/T_DishTheme_Icon"
+    }
+  ]
+}

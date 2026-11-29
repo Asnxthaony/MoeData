@@ -1,0 +1,265 @@
+{
+  "name": "ResPlayerGuide",
+  "group": "business",
+  "header": {
+    "contentHash": "e1faf3dc659e1b24dd527cd2917cd6b9",
+    "rowCount": 25,
+    "bodyLength": 5911
+  },
+  "rows": [
+    {
+      "guide_id": 9001,
+      "comment": "学菜、备菜与任务",
+      "trigger_level": 1,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"own-hall\"}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"dish-stocked\",\"params\":{\"dishId\":{\"context\":\"selectedDishId\"}}}",
+      "b_enabled": true,
+      "context_params": "{\"initialStockCount\":5,\"firstDishIdByFamily\":{\"1\":101001,\"2\":102001,\"3\":103001,\"4\":104001,\"5\":105001,\"6\":106001,\"7\":107001,\"8\":108001}}"
+    },
+    {
+      "guide_id": 9002,
+      "comment": "任务领奖提醒",
+      "trigger_level": 1,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"task-claimable\"}",
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"task-reward\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":60,\"maxShows\":3,\"maxLevel\":999}"
+    },
+    {
+      "guide_id": 9003,
+      "comment": "首次快捷补菜",
+      "trigger_level": 1,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"dish-empty-affordable\"}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"dish-restocked\"}",
+      "b_enabled": true
+    },
+    {
+      "guide_id": 9004,
+      "comment": "售空补菜提醒",
+      "trigger_level": 1,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"dish-empty-affordable\"}",
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"dish-restock\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":60,\"maxShows\":3,\"maxLevel\":999}"
+    },
+    {
+      "guide_id": 9005,
+      "comment": "首次升级",
+      "trigger_level": 1,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"restaurant-upgrade-ready\"}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"restaurant-level-at-least\",\"params\":{\"targetLevel\":2}}",
+      "b_enabled": true,
+      "context_params": "{\"skipBeforeStart\":{\"check\":\"restaurant-level-at-least\",\"params\":{\"targetLevel\":2}}}"
+    },
+    {
+      "guide_id": 9006,
+      "comment": "餐厅升级提醒",
+      "trigger_level": 1,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"restaurant-upgrade-ready\"}",
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"restaurant-upgrade\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":60,\"maxShows\":3,\"maxLevel\":999}"
+    },
+    {
+      "guide_id": 9007,
+      "comment": "首次学习并替换新菜",
+      "trigger_level": 2,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"dish-replace-ready\"}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"dish-stocked\",\"params\":{\"dishId\":{\"context\":\"selectedDishId\"}}}",
+      "b_enabled": true
+    },
+    {
+      "guide_id": 9008,
+      "comment": "学习新菜提醒",
+      "trigger_level": 2,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"dish-replace-ready\"}",
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"dish-replace\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":60,\"maxShows\":3,\"maxLevel\":999}"
+    },
+    {
+      "guide_id": 9009,
+      "comment": "首次摆桌并保存",
+      "trigger_level": 2,
+      "guide_mode": 1,
+      "start_conditions": "{\"all\":[{\"check\":\"own-hall\"},{\"check\":\"feature-unlocked\",\"params\":{\"featureId\":1}}]}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"decor-placed-above-initial\",\"params\":{\"furnitureId\":{\"context\":\"furnitureId\"},\"roomId\":{\"context\":\"roomId\"},\"count\":{\"context\":\"additionalFurnitureCount\"}}}",
+      "b_enabled": true,
+      "context_params": "{\"furnitureId\":1010001,\"roomId\":\"hall\",\"gridX\":2,\"gridY\":2,\"rotation\":2,\"additionalFurnitureCount\":1}"
+    },
+    {
+      "guide_id": 9010,
+      "comment": "雇佣、查看同一员工并续约",
+      "trigger_level": 3,
+      "guide_mode": 1,
+      "start_conditions": "{\"all\":[{\"check\":\"own-hall\"},{\"check\":\"feature-unlocked\",\"params\":{\"featureId\":4}}]}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"staff-hired\",\"params\":{\"staffTemplateId\":{\"context\":\"staffTemplateId\"},\"role\":\"waiter\"}}",
+      "b_enabled": true,
+      "context_params": "{\"role\":\"waiter\",\"contractHours\":24,\"staffTemplateId\":3,\"blockedOneKeyActions\":[\"hire\"],\"skipBeforeStart\":{\"any\":[{\"check\":\"staff-already-hired\"},{\"check\":\"staff-capacity-full\"}]}}"
+    },
+    {
+      "guide_id": 9011,
+      "comment": "员工续约或空缺提醒",
+      "trigger_level": 3,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"staff-attention\"}",
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"staff-attention\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":60,\"maxShows\":3,\"maxLevel\":999}"
+    },
+    {
+      "guide_id": 9012,
+      "comment": "小助手蹭饭和邀请宠物",
+      "trigger_level": 4,
+      "guide_mode": 1,
+      "start_conditions": "{\"all\":[{\"check\":\"own-hall\"},{\"check\":\"feature-unlocked\",\"params\":{\"featureId\":9}},{\"check\":\"assistant-mooch-ready\"}]}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"window-ready\",\"params\":{\"windowName\":\"share-invite\"}}",
+      "b_enabled": true,
+      "context_params": "{\"inviteCount\":3,\"petId\":3}"
+    },
+    {
+      "guide_id": 9013,
+      "comment": "宠物低粮提醒",
+      "trigger_level": 4,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"pet-food-low\",\"params\":{\"foodThresholdPermille\":{\"context\":\"foodThresholdPermille\"}}}",
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"pet-feed\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":60,\"maxShows\":3,\"maxLevel\":999,\"params\":{\"foodThresholdPermille\":200}}",
+      "context_params": "{\"foodThresholdPermille\":200}"
+    },
+    {
+      "guide_id": 9014,
+      "comment": "一键蹭饭提醒",
+      "trigger_level": 4,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"one-key-mooch-ready\"}",
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"one-key-mooch\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":60,\"maxShows\":3,\"maxLevel\":999}"
+    },
+    {
+      "guide_id": 9015,
+      "comment": "首次扩建并统一保存",
+      "trigger_level": 5,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"expansion-ready\"}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"expansion-saved\"}",
+      "b_enabled": true,
+      "context_params": "{\"skipBeforeStart\":{\"check\":\"expansion-already-purchased\"}}"
+    },
+    {
+      "guide_id": 9016,
+      "comment": "首次高级吃货召唤",
+      "trigger_level": 6,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"advanced-foodie-ready\",\"params\":{\"ticketItemId\":{\"context\":\"ticketItemId\"}}}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"advanced-foodie-used\",\"params\":{\"ticketItemId\":{\"context\":\"ticketItemId\"}}}",
+      "b_enabled": true,
+      "context_params": "{\"ticketItemId\":990103}"
+    },
+    {
+      "guide_id": 9017,
+      "comment": "装修档次说明",
+      "trigger_level": 7,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"decor-grade-ready\"}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-level\"}}",
+      "b_enabled": true
+    },
+    {
+      "guide_id": 9018,
+      "comment": "场景小吃货提醒",
+      "trigger_level": 7,
+      "guide_mode": 1,
+      "start_conditions": "{\"all\":[{\"check\":\"small-foodie-available\"},{\"check\":\"small-foodie-stock-sufficient\"}]}",
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"small-foodie\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":60,\"maxShows\":3,\"maxLevel\":999}"
+    },
+    {
+      "guide_id": 9019,
+      "comment": "首次餐厅升星",
+      "trigger_level": 10,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"restaurant-star-ready\"}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"restaurant-star-at-least\",\"params\":{\"targetStar\":1}}",
+      "b_enabled": true,
+      "context_params": "{\"targetStar\":1}"
+    },
+    {
+      "guide_id": 9020,
+      "comment": "空菜槽清空后自动添加",
+      "trigger_level": 1,
+      "guide_mode": 1,
+      "start_conditions": "{\"check\":\"dish-slot-empty\"}",
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"dish-slot\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":60,\"maxShows\":3,\"maxLevel\":999}"
+    },
+    {
+      "guide_id": 9021,
+      "comment": "好友推荐（新表60–62行；TAPD 140319966）：陌生人推荐解锁后，排在 9017 之后",
+      "trigger_level": 7,
+      "guide_mode": 1,
+      "start_conditions": "{\"all\":[{\"check\":\"own-hall\"},{\"check\":\"feature-unlocked\",\"params\":{\"featureId\":12}}]}",
+      "complete_guide_conditions": "{\"check\":\"window-ready\",\"params\":{\"windowName\":\"friend-add\"}}",
+      "b_enabled": true
+    },
+    {
+      "guide_id": 9022,
+      "comment": "一键进QQ群（新表63–65行；TAPD 140319966）：加群频道解锁后；微信、原生无群聊入口时客户端自动跳过",
+      "trigger_level": 8,
+      "guide_mode": 1,
+      "start_conditions": "{\"all\":[{\"check\":\"own-hall\"},{\"check\":\"feature-unlocked\",\"params\":{\"featureId\":23}}]}",
+      "complete_guide_conditions": "{\"check\":\"window-ready\",\"params\":{\"windowName\":\"join-chat\"}}",
+      "b_enabled": true
+    },
+    {
+      "guide_id": 9101,
+      "comment": "跳转光圈｜任务「前往」今日菜单后点亮菜谱按钮",
+      "trigger_level": 1,
+      "guide_mode": 1,
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"ui-jump\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":1,\"maxShows\":1,\"priority\":100,\"params\":{\"guideId\":9101,\"window\":\"dish-prep\"}}"
+    },
+    {
+      "guide_id": 9102,
+      "comment": "跳转光圈｜任务「前往」装修间后点亮扩建按钮",
+      "trigger_level": 1,
+      "guide_mode": 1,
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"ui-jump\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":1,\"maxShows\":1,\"priority\":100,\"params\":{\"guideId\":9102,\"window\":\"decoration-room\"}}"
+    },
+    {
+      "guide_id": 9103,
+      "comment": "跳转光圈｜任务「前往」回主界面后点亮高级吃货入口",
+      "trigger_level": 1,
+      "guide_mode": 1,
+      "b_enabled": true,
+      "trigger_policy": 1,
+      "repeat_params": "{\"episodeResolver\":\"ui-jump\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":1,\"maxShows\":1,\"priority\":100,\"params\":{\"guideId\":9103,\"window\":\"high-foodie\"}}"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "ResAvatarClientConf",
+  "group": "business",
+  "header": {
+    "contentHash": "c206f5a52bd9ed110351574bdcf41af8",
+    "rowCount": 1,
+    "bodyLength": 205
+  },
+  "rows": [
+    {
+      "id": 1,
+      "body_hit": {
+        "hit_width_px": 64,
+        "hit_height_px": 110,
+        "hit_offset_y_px": 55
+      },
+      "scenes": [
+        {
+          "family_id": 1,
+          "layout_id": "layout-default-8x7",
+          "door_fixture_slot_id": 1,
+          "exit_cell_dx": -2,
+          "exit_cell_dy": 3,
+          "expose_facing": "down",
+          "evict_facing": "down",
+          "mooch_anchors": [
+            {
+              "menu_slot_id": 1,
+              "outlet_key": "outlet-1",
+              "scene_slot_key": "slot-1",
+              "facing": "down"
+            },
+            {
+              "menu_slot_id": 2,
+              "outlet_key": "outlet-2",
+              "scene_slot_key": "slot-1",
+              "facing": "down"
+            },
+            {
+              "menu_slot_id": 3,
+              "outlet_key": "outlet-3",
+              "scene_slot_key": "slot-1",
+              "facing": "down"
+            }
+          ],
+          "outdoor_area": {
+            "depth_cells": 2,
+            "wall_clearance_px": 30,
+            "min_length_cells": 1
+          }
+        }
+      ],
+      "idle_min_ms": 5000,
+      "idle_max_ms": 15000,
+      "door_move_speed_grid_per_sec": 1.25,
+      "visitor_fade_in_ms": 200,
+      "visitor_fade_out_ms": 200,
+      "leave_move_speed_grid_per_sec": 1.25,
+      "leave_fade_out_ms": 200,
+      "head_avatar": {
+        "size_px": 32,
+        "offset_y_px": 114
+      },
+      "event_anchor_wait_ms": 5000,
+      "event_timeout_ms": 30000
+    }
+  ]
+}
