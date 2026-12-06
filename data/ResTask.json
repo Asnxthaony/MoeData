@@ -2,7 +2,7 @@
   "name": "ResTask",
   "group": "business",
   "header": {
-    "contentHash": "87ed44e37f623092ae9075618d1cc1e6",
+    "contentHash": "9e2a560b7b7adb1ca5e14157c3673d28",
     "rowCount": 181,
     "bodyLength": 16882
   },
@@ -2821,7 +2821,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "5400"
+          "count": "5300"
         },
         {
           "kind": 3,
@@ -2855,7 +2855,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "5400"
+          "count": "5300"
         },
         {
           "kind": 3,
@@ -2881,14 +2881,14 @@
       "task_id": 1083,
       "group": 2,
       "cond_type": 4,
-      "target": "68000",
+      "target": "67000",
       "prev_task": 1082,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "5400"
+          "count": "5300"
         },
         {
           "kind": 3,
@@ -3019,7 +3019,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "7500"
+          "count": "7600"
         },
         {
           "kind": 3,
@@ -3052,7 +3052,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "7500"
+          "count": "7600"
         },
         {
           "kind": 3,
@@ -3085,7 +3085,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "7500"
+          "count": "7600"
         },
         {
           "kind": 3,
@@ -3111,14 +3111,14 @@
       "task_id": 1090,
       "group": 2,
       "cond_type": 4,
-      "target": "94000",
+      "target": "96000",
       "prev_task": 1089,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "7500"
+          "count": "7600"
         },
         {
           "kind": 3,
@@ -3150,7 +3150,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "8700"
+          "count": "9000"
         },
         {
           "kind": 3,
@@ -3184,7 +3184,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "8700"
+          "count": "9000"
         },
         {
           "kind": 3,
@@ -3217,7 +3217,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "8700"
+          "count": "9000"
         },
         {
           "kind": 3,
@@ -3348,7 +3348,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "11000"
+          "count": "12000"
         },
         {
           "kind": 3,
@@ -3382,7 +3382,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "11000"
+          "count": "12000"
         },
         {
           "kind": 3,
@@ -3408,14 +3408,14 @@
       "task_id": 1099,
       "group": 2,
       "cond_type": 4,
-      "target": "140000",
+      "target": "150000",
       "prev_task": 1098,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "11000"
+          "count": "12000"
         },
         {
           "kind": 3,
@@ -3447,7 +3447,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "13000"
+          "count": "14000"
         },
         {
           "kind": 3,
@@ -3481,7 +3481,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "13000"
+          "count": "14000"
         },
         {
           "kind": 3,
@@ -3514,7 +3514,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "13000"
+          "count": "14000"
         },
         {
           "kind": 3,
@@ -3546,7 +3546,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "15000"
+          "count": "16000"
         },
         {
           "kind": 3,
@@ -3580,7 +3580,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "15000"
+          "count": "16000"
         },
         {
           "kind": 3,
@@ -3606,14 +3606,14 @@
       "task_id": 1105,
       "group": 2,
       "cond_type": 4,
-      "target": "200000",
+      "target": "210000",
       "prev_task": 1104,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "15000"
+          "count": "16000"
         },
         {
           "kind": 3,
@@ -3705,7 +3705,7 @@
       "task_id": 1108,
       "group": 2,
       "cond_type": 4,
-      "target": "230000",
+      "target": "240000",
       "prev_task": 1107,
       "since_visible": 1,
       "rewards": [
@@ -3744,7 +3744,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "21000"
+          "count": "22000"
         },
         {
           "kind": 3,
@@ -3778,7 +3778,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "21000"
+          "count": "22000"
         },
         {
           "kind": 3,
@@ -3804,14 +3804,14 @@
       "task_id": 1111,
       "group": 2,
       "cond_type": 4,
-      "target": "270000",
+      "target": "280000",
       "prev_task": 1110,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "21000"
+          "count": "22000"
         },
         {
           "kind": 3,
@@ -3843,7 +3843,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "23000"
+          "count": "24000"
         },
         {
           "kind": 3,
@@ -3877,7 +3877,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "23000"
+          "count": "24000"
         },
         {
           "kind": 3,
@@ -3903,14 +3903,14 @@
       "task_id": 1114,
       "group": 2,
       "cond_type": 4,
-      "target": "300000",
+      "target": "310000",
       "prev_task": 1113,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "23000"
+          "count": "24000"
         },
         {
           "kind": 3,
@@ -3942,7 +3942,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "25000"
+          "count": "27000"
         },
         {
           "kind": 3,
@@ -3976,7 +3976,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "25000"
+          "count": "27000"
         },
         {
           "kind": 3,
@@ -4002,14 +4002,14 @@
       "task_id": 1117,
       "group": 2,
       "cond_type": 4,
-      "target": "320000",
+      "target": "340000",
       "prev_task": 1116,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "25000"
+          "count": "27000"
         },
         {
           "kind": 3,
@@ -4041,7 +4041,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "29000"
+          "count": "31000"
         },
         {
           "kind": 3,
@@ -4075,7 +4075,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "29000"
+          "count": "31000"
         },
         {
           "kind": 3,
@@ -4101,14 +4101,14 @@
       "task_id": 1120,
       "group": 2,
       "cond_type": 4,
-      "target": "370000",
+      "target": "390000",
       "prev_task": 1119,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "29000"
+          "count": "31000"
         },
         {
           "kind": 3,
@@ -4140,7 +4140,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "32000"
+          "count": "34000"
         },
         {
           "kind": 3,
@@ -4174,7 +4174,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "32000"
+          "count": "34000"
         },
         {
           "kind": 3,
@@ -4200,14 +4200,14 @@
       "task_id": 1123,
       "group": 2,
       "cond_type": 4,
-      "target": "420000",
+      "target": "440000",
       "prev_task": 1122,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "32000"
+          "count": "34000"
         },
         {
           "kind": 3,
@@ -4239,7 +4239,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "35000"
+          "count": "36000"
         },
         {
           "kind": 3,
@@ -4273,7 +4273,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "35000"
+          "count": "36000"
         },
         {
           "kind": 3,
@@ -4299,14 +4299,14 @@
       "task_id": 1126,
       "group": 2,
       "cond_type": 4,
-      "target": "450000",
+      "target": "460000",
       "prev_task": 1125,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "35000"
+          "count": "36000"
         },
         {
           "kind": 3,
@@ -4338,7 +4338,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "39000"
+          "count": "41000"
         },
         {
           "kind": 3,
@@ -4372,7 +4372,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "39000"
+          "count": "41000"
         },
         {
           "kind": 3,
@@ -4398,14 +4398,14 @@
       "task_id": 1129,
       "group": 2,
       "cond_type": 4,
-      "target": "500000",
+      "target": "520000",
       "prev_task": 1128,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "39000"
+          "count": "41000"
         },
         {
           "kind": 3,
@@ -4437,7 +4437,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "43000"
+          "count": "45000"
         },
         {
           "kind": 3,
@@ -4471,7 +4471,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "43000"
+          "count": "45000"
         },
         {
           "kind": 3,
@@ -4497,14 +4497,14 @@
       "task_id": 1132,
       "group": 2,
       "cond_type": 4,
-      "target": "550000",
+      "target": "570000",
       "prev_task": 1131,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "43000"
+          "count": "45000"
         },
         {
           "kind": 3,
@@ -4536,7 +4536,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "50000"
+          "count": "52000"
         },
         {
           "kind": 3,
@@ -4570,7 +4570,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "50000"
+          "count": "52000"
         },
         {
           "kind": 3,
@@ -4596,14 +4596,14 @@
       "task_id": 1135,
       "group": 2,
       "cond_type": 4,
-      "target": "650000",
+      "target": "680000",
       "prev_task": 1134,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "50000"
+          "count": "52000"
         },
         {
           "kind": 3,
@@ -4635,7 +4635,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "55000"
+          "count": "57000"
         },
         {
           "kind": 3,
@@ -4669,7 +4669,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "55000"
+          "count": "57000"
         },
         {
           "kind": 3,
@@ -4695,14 +4695,14 @@
       "task_id": 1138,
       "group": 2,
       "cond_type": 4,
-      "target": "700000",
+      "target": "730000",
       "prev_task": 1137,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "55000"
+          "count": "57000"
         },
         {
           "kind": 3,
@@ -4734,7 +4734,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "60000"
+          "count": "63000"
         },
         {
           "kind": 3,
@@ -4768,7 +4768,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "60000"
+          "count": "63000"
         },
         {
           "kind": 3,
@@ -4794,14 +4794,14 @@
       "task_id": 1141,
       "group": 2,
       "cond_type": 4,
-      "target": "770000",
+      "target": "800000",
       "prev_task": 1140,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "60000"
+          "count": "63000"
         },
         {
           "kind": 3,
@@ -4833,7 +4833,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "63000"
+          "count": "67000"
         },
         {
           "kind": 3,
@@ -4867,7 +4867,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "63000"
+          "count": "67000"
         },
         {
           "kind": 3,
@@ -4893,14 +4893,14 @@
       "task_id": 1144,
       "group": 2,
       "cond_type": 4,
-      "target": "830000",
+      "target": "870000",
       "prev_task": 1143,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "63000"
+          "count": "67000"
         },
         {
           "kind": 3,
@@ -4932,7 +4932,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "70000"
+          "count": "73000"
         },
         {
           "kind": 3,
@@ -4966,7 +4966,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "70000"
+          "count": "73000"
         },
         {
           "kind": 3,
@@ -4992,14 +4992,14 @@
       "task_id": 1147,
       "group": 2,
       "cond_type": 4,
-      "target": "900000",
+      "target": "930000",
       "prev_task": 1146,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "70000"
+          "count": "73000"
         },
         {
           "kind": 3,
@@ -5031,7 +5031,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "76000"
+          "count": "79000"
         },
         {
           "kind": 3,
@@ -5065,7 +5065,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "76000"
+          "count": "79000"
         },
         {
           "kind": 3,
@@ -5091,14 +5091,14 @@
       "task_id": 1150,
       "group": 2,
       "cond_type": 4,
-      "target": "980000",
+      "target": "1000000",
       "prev_task": 1149,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "76000"
+          "count": "79000"
         },
         {
           "kind": 3,
@@ -5130,7 +5130,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "80000"
+          "count": "83000"
         },
         {
           "kind": 3,
@@ -5164,7 +5164,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "80000"
+          "count": "83000"
         },
         {
           "kind": 3,
@@ -5197,7 +5197,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "80000"
+          "count": "83000"
         },
         {
           "kind": 3,
@@ -5229,7 +5229,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "86000"
+          "count": "89000"
         },
         {
           "kind": 3,
@@ -5263,7 +5263,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "86000"
+          "count": "89000"
         },
         {
           "kind": 3,
@@ -5296,7 +5296,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "86000"
+          "count": "89000"
         },
         {
           "kind": 3,
@@ -5328,7 +5328,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "93000"
+          "count": "98000"
         },
         {
           "kind": 3,
@@ -5362,7 +5362,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "93000"
+          "count": "98000"
         },
         {
           "kind": 3,
@@ -5388,14 +5388,14 @@
       "task_id": 1159,
       "group": 2,
       "cond_type": 4,
-      "target": "1200000",
+      "target": "1300000",
       "prev_task": 1158,
       "since_visible": 1,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "93000"
+          "count": "98000"
         },
         {
           "kind": 3,
@@ -5427,7 +5427,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "97000"
+          "count": "100000"
         },
         {
           "kind": 3,
@@ -5461,7 +5461,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "97000"
+          "count": "100000"
         },
         {
           "kind": 3,
@@ -5494,7 +5494,7 @@
         {
           "kind": 1,
           "asset_id": 1,
-          "count": "97000"
+          "count": "100000"
         },
         {
           "kind": 3,
@@ -5586,7 +5586,7 @@
       "task_id": 1165,
       "group": 2,
       "cond_type": 4,
-      "target": "1500000",
+      "target": "1600000",
       "prev_task": 1164,
       "since_visible": 1,
       "rewards": [

@@ -2,15 +2,15 @@
   "name": "ResFoodieOrdinaryLine",
   "group": "business",
   "header": {
-    "contentHash": "4d51df8addf20db106100cd6958d3b85",
+    "contentHash": "80e1ee9830ed38482334a376c2d6b096",
     "rowCount": 41,
-    "bodyLength": 1978
+    "bodyLength": 1951
   },
   "rows": [
     {
       "id": 1,
       "state": "intro",
-      "text": "我是饭团星的米多多，专程来研究贵餐厅的装修！",
+      "text": "我是饭团星的米多多，来研究贵餐厅的装修！",
       "weight": 1,
       "enabled": true
     },
@@ -94,7 +94,7 @@
     {
       "id": 13,
       "state": "arrive",
-      "text": "好漂亮的装修，老板太会了",
+      "text": "这装修，老板太会了",
       "weight": 1,
       "enabled": true
     },
@@ -143,7 +143,7 @@
     {
       "id": 20,
       "state": "arrive",
-      "text": "这种装修风格我得研究一下",
+      "text": "这风格，我得研究研究",
       "weight": 1,
       "enabled": true
     },
@@ -241,7 +241,7 @@
     {
       "id": 34,
       "state": "continue",
-      "text": "扶我起来，我还要吃一顿！",
+      "text": "扶我起来，我再吃一顿",
       "weight": 1,
       "enabled": true
     },

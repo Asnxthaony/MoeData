@@ -2,7 +2,7 @@
   "name": "ResRestInit",
   "group": "bootstrap",
   "header": {
-    "contentHash": "f1d537c84df048c3501cbce6874dca8c",
+    "contentHash": "71b06437572b60cdfd882002371fcda7",
     "rowCount": 13,
     "bodyLength": 482
   },
@@ -50,7 +50,7 @@
       "client_room_id": "hall",
       "client_y": 1,
       "client_walk_y": 1,
-      "client_south_offset": 3
+      "client_south_offset": 2
     },
     {
       "seq": 8,

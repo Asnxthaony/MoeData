@@ -2,7 +2,7 @@
   "name": "ResRestDecorLevel",
   "group": "business",
   "header": {
-    "contentHash": "f6444002b8a8b3127d50970e7763f79f",
+    "contentHash": "f1f43684bcf0737debca1f941f51662e",
     "rowCount": 14,
     "bodyLength": 1277
   },
@@ -132,7 +132,7 @@
     },
     {
       "level": 8,
-      "required_decoration_value": "4800000",
+      "required_decoration_value": "4900000",
       "meal_capacity": 800,
       "effects": [
         {
@@ -149,7 +149,7 @@
     },
     {
       "level": 9,
-      "required_decoration_value": "7400000",
+      "required_decoration_value": "7700000",
       "meal_capacity": 900,
       "effects": [
         {
@@ -166,7 +166,7 @@
     },
     {
       "level": 10,
-      "required_decoration_value": "12000000",
+      "required_decoration_value": "13000000",
       "meal_capacity": 1000,
       "effects": [
         {
@@ -183,7 +183,7 @@
     },
     {
       "level": 11,
-      "required_decoration_value": "18000000",
+      "required_decoration_value": "19000000",
       "meal_capacity": 1050,
       "effects": [
         {
@@ -200,7 +200,7 @@
     },
     {
       "level": 12,
-      "required_decoration_value": "25000000",
+      "required_decoration_value": "26000000",
       "meal_capacity": 1100,
       "effects": [
         {
@@ -217,7 +217,7 @@
     },
     {
       "level": 13,
-      "required_decoration_value": "38000000",
+      "required_decoration_value": "40000000",
       "meal_capacity": 1150,
       "effects": [
         {

@@ -2,9 +2,9 @@
   "name": "ResClientLoginServer",
   "group": "bootstrap",
   "header": {
-    "contentHash": "e129859734e3d370d4970e1faec85dfc",
-    "rowCount": 16,
-    "bodyLength": 1009
+    "contentHash": "0732606f98be2292b624450931b718a7",
+    "rowCount": 17,
+    "bodyLength": 1067
   },
   "rows": [
     {
@@ -81,6 +81,11 @@
       "id": "ct-stablepre",
       "label": "体验预发布环境",
       "host": "wss://test.moe.qq.com:18817"
+    },
+    {
+      "id": "ct-review",
+      "label": "审核环境",
+      "host": "wss://test.moe.qq.com:18818"
     },
     {
       "id": "local",

@@ -2,9 +2,9 @@
   "name": "ResPlayerGuideStep",
   "group": "business",
   "header": {
-    "contentHash": "25706276665c5c43497279f29b679309",
-    "rowCount": 75,
-    "bodyLength": 29457
+    "contentHash": "e3af8a8702b7fa68a80f0ba258a7b841",
+    "rowCount": 94,
+    "bodyLength": 35506
   },
   "rows": [
     {
@@ -19,7 +19,8 @@
       "ui_text": [
         "newbie.restaurant.r3"
       ],
-      "b_any_where_next": true
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
     },
     {
       "step_id": 900102,
@@ -322,7 +323,7 @@
         3
       ],
       "ui_offset": [
-        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":false,\"hole\":{\"shape\":\"ellipse\",\"width\":193.5,\"height\":193.5},\"effect\":{\"radius\":71.68,\"offset\":{\"X\":0,\"Y\":3.75}},\"tipsOffset\":{\"X\":0,\"Y\":2.75}}}"
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":false,\"hole\":{\"shape\":\"ellipse\",\"width\":193.5,\"height\":193.5},\"effect\":{\"radius\":140,\"offset\":{\"X\":0,\"Y\":3.75}},\"tipsOffset\":{\"X\":0,\"Y\":2.75}}}"
       ]
     },
     {
@@ -389,7 +390,7 @@
         "newbie.restaurant.r20"
       ],
       "b_any_where_next": true,
-      "expression_key": "ui://guide/texture/T_Guide_Chef02"
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
     },
     {
       "step_id": 900801,
@@ -440,7 +441,8 @@
       "ui_text": [
         "newbie.restaurant.r23"
       ],
-      "b_any_where_next": true
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
     },
     {
       "step_id": 900903,
@@ -529,7 +531,8 @@
       "ui_text": [
         "newbie.restaurant.r27"
       ],
-      "b_any_where_next": true
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef02"
     },
     {
       "step_id": 901001,
@@ -563,7 +566,8 @@
       "ui_text": [
         "newbie.restaurant.r28"
       ],
-      "b_any_where_next": true
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
     },
     {
       "step_id": 901003,
@@ -666,7 +670,7 @@
         "newbie.restaurant.r32"
       ],
       "b_any_where_next": true,
-      "expression_key": "ui://guide/texture/T_Guide_Chef03",
+      "expression_key": "ui://guide/texture/T_Guide_Chef02",
       "presentation_params": "{\"textParams\":[\"staffName\"]}"
     },
     {
@@ -961,6 +965,7 @@
         "newbie.restaurant.r49"
       ],
       "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03",
       "presentation_params": "{\"maskOpacity\":100}"
     },
     {
@@ -1045,7 +1050,8 @@
       "ui_text": [
         "newbie.restaurant.r53"
       ],
-      "b_any_where_next": true
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
     },
     {
       "step_id": 901603,
@@ -1105,7 +1111,7 @@
         3
       ],
       "ui_offset": [
-        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":-320},\"arrowAngleOffset\":180,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
       ]
     },
     {
@@ -1140,7 +1146,7 @@
         "newbie.restaurant.r57"
       ],
       "b_any_where_next": true,
-      "expression_key": "ui://guide/texture/T_Guide_Chef03"
+      "expression_key": "ui://guide/texture/T_Guide_Chef01"
     },
     {
       "step_id": 901801,
@@ -1174,7 +1180,7 @@
         3
       ],
       "ui_offset": [
-        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":-300},\"arrowAngleOffset\":180,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
       ]
     },
     {
@@ -1192,7 +1198,7 @@
         "newbie.restaurant.r60"
       ],
       "b_any_where_next": true,
-      "expression_key": "ui://guide/texture/T_Guide_Chef02"
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
     },
     {
       "step_id": 901903,
@@ -1225,7 +1231,7 @@
         "newbie.restaurant.r62"
       ],
       "b_any_where_next": true,
-      "expression_key": "ui://guide/texture/T_Guide_Chef03"
+      "expression_key": "ui://guide/texture/T_Guide_Chef02"
     },
     {
       "step_id": 901905,
@@ -1302,7 +1308,8 @@
       "ui_text": [
         "newbie.restaurant.friend.intro"
       ],
-      "b_any_where_next": true
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef02"
     },
     {
       "step_id": 902102,
@@ -1354,7 +1361,8 @@
       "ui_text": [
         "newbie.restaurant.group.intro"
       ],
-      "b_any_where_next": true
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
     },
     {
       "step_id": 902202,
@@ -1473,6 +1481,376 @@
       ],
       "ui_text": [
         "newbie.restaurant.mooch.rules"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 902301,
+      "guide_id": 9023,
+      "comment": "金币不够用了？卖掉闲置家具，也能赚些金币哦～",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "portrait-hud",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.sell.intro"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef02"
+    },
+    {
+      "step_id": 902302,
+      "guide_id": 9023,
+      "comment": "点击【装修】",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-room\"}},\"skipConditions\":{\"any\":[{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-room\"}},{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-catalog\"}},{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-batch-sell\"}}]}}",
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "portrait-hud",
+      "widget_name": "decoration",
+      "button_name": "decoration",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.sell.decoration"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"showArrow\":true,\"hole\":{\"shape\":\"circle\",\"radius\":64.5}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 902303,
+      "guide_id": 9023,
+      "comment": "点击打开家具商店",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-catalog\"}},\"skipConditions\":{\"any\":[{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-catalog\"}},{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-batch-sell\"}}]},\"resumeStepId\":902302}",
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "decoration-room",
+      "widget_name": "open-catalog",
+      "button_name": "open-catalog",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.sell.catalog"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 902304,
+      "guide_id": 9023,
+      "comment": "点击【批量出售】",
+      "sub_step": 4,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-batch-sell\"}},\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-batch-sell\"}},\"resumeStepId\":902303}",
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "decoration-catalog",
+      "widget_name": "batch-sell",
+      "button_name": "batch-sell",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.sell.batch"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 902305,
+      "guide_id": 9023,
+      "comment": "选择想出售的闲置家具，可以按原价的{0}折卖出哦～",
+      "sub_step": 5,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":902304}",
+      "window_name": "decoration-batch-sell",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.sell.price"
+      ],
+      "b_any_where_next": true,
+      "presentation_params": "{\"textParams\":[\"decorationSellDiscount\"]}"
+    },
+    {
+      "step_id": 902401,
+      "guide_id": 9024,
+      "comment": "拜访可可的餐厅",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"any\":[{\"check\":\"visiting-system-friend\"},{\"check\":\"steal-ever-started\"}]},\"skipConditions\":{\"any\":[{\"check\":\"visiting-system-friend\"},{\"check\":\"steal-ever-started\"}]}}",
+      "window_name": "portrait-hud",
+      "widget_name": "assistant-steal-bubble",
+      "button_name": "assistant-steal-bubble",
+      "button_mode": "clicked",
+      "ui_style": [
+        3
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4}}}"
+      ]
+    },
+    {
+      "step_id": 902402,
+      "guide_id": 9024,
+      "comment": "来好友餐厅【偷师学艺】，可以学会其他菜系的菜肴哦～",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":902401,\"skipConditions\":{\"check\":\"steal-ever-started\"}}",
+      "window_name": "portrait-hud",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.steal.intro"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 902403,
+      "guide_id": 9024,
+      "comment": "点击【一键偷师】，开始学习吧！",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"steal-ever-started\"},\"skipConditions\":{\"check\":\"steal-ever-started\"},\"resumeStepId\":902401}",
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "portrait-hud",
+      "widget_name": "steal",
+      "button_name": "steal",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.steal.start"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"showArrow\":true,\"hole\":{\"shape\":\"circle\",\"radius\":80}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 902404,
+      "guide_id": 9024,
+      "comment": "学习已经开始！每次最多学24小时，一道菜学满后，还会自动学下一道能学的菜～",
+      "sub_step": 4,
+      "step_type": 1,
+      "type_params": "{\"skipConditions\":{\"check\":\"own-hall\"}}",
+      "window_name": "portrait-hud",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.steal.learning"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef03"
+    },
+    {
+      "step_id": 902405,
+      "guide_id": 9024,
+      "comment": "点击【回家】返回自己餐厅",
+      "sub_step": 5,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"own-hall\"},\"skipConditions\":{\"check\":\"own-hall\"}}",
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "portrait-hud",
+      "widget_name": "back-home",
+      "button_name": "back-home",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.steal.home"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 902501,
+      "guide_id": 9025,
+      "comment": "去【菜谱】看看偷师的学习进度吧！",
+      "sub_step": 1,
+      "step_type": 1,
+      "window_name": "portrait-hud",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.steal.progress"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 902502,
+      "guide_id": 9025,
+      "comment": "点击【菜单】",
+      "sub_step": 2,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"dish-prep\"}},\"skipConditions\":{\"any\":[{\"check\":\"window-ready\",\"params\":{\"windowName\":\"dish-prep\"}},{\"check\":\"window-ready\",\"params\":{\"windowName\":\"dish-menu\"}}]}}",
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "portrait-hud",
+      "widget_name": "menu",
+      "button_name": "menu",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.steal.menu"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 902503,
+      "guide_id": 9025,
+      "comment": "点击【菜谱】，查看学习进度",
+      "sub_step": 3,
+      "step_type": 1,
+      "type_params": "{\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"dish-menu\"}},\"skipConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"dish-menu\"}},\"resumeStepId\":902502}",
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "dish-prep",
+      "widget_name": "menu",
+      "button_name": "menu",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.steal.recipes"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 902504,
+      "guide_id": 9025,
+      "comment": "学满的菜要【召回】后才能上架售卖。",
+      "sub_step": 4,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":902503}",
+      "window_name": "dish-menu",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.steal.recall"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef02"
+    },
+    {
+      "step_id": 902505,
+      "guide_id": 9025,
+      "comment": "【召回】结算后还能点亮图鉴、积累图鉴分哦～",
+      "sub_step": 5,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":902503}",
+      "window_name": "dish-menu",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.steal.dex"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef02"
+    },
+    {
+      "step_id": 902506,
+      "guide_id": 9025,
+      "comment": "被赶走会损失部分学习进度，记得及时【召回】，把学习成果带回家哦～",
+      "sub_step": 6,
+      "step_type": 1,
+      "type_params": "{\"resumeStepId\":902503}",
+      "window_name": "dish-menu",
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.steal.reminder"
+      ],
+      "b_any_where_next": true,
+      "expression_key": "ui://guide/texture/T_Guide_Chef02"
+    },
+    {
+      "step_id": 902601,
+      "guide_id": 9026,
+      "comment": "有好友来偷师啦！",
+      "sub_step": 1,
+      "step_type": 1,
+      "type_params": "{}",
+      "is_force_guide": true,
+      "b_mask": true,
+      "window_name": "scene-steal",
+      "widget_name": "visitor",
+      "button_name": "visitor",
+      "button_mode": "clicked",
+      "ui_style": [
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.evict.visitor"
+      ],
+      "ui_offset": [
+        "{\"tipsLayout\":{\"showArrow\":true,\"hole\":{\"source\":\"target\",\"shape\":\"rect\",\"cornerRadius\":12,\"padding\":4}}}"
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
+    },
+    {
+      "step_id": 902602,
+      "guide_id": 9026,
+      "comment": "来偷师的好友过了12小时保护期，就能点击【赶走TA】，获得金币哦～",
+      "sub_step": 2,
+      "step_type": 1,
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.evict.protection"
+      ],
+      "b_any_where_next": true
+    },
+    {
+      "step_id": 902603,
+      "guide_id": 9026,
+      "comment": "发现好友家有人偷师，还能帮忙【揭发】，赚取金币哦～",
+      "sub_step": 3,
+      "step_type": 1,
+      "ui_style": [
+        1
+      ],
+      "ui_text": [
+        "newbie.restaurant.evict.expose"
       ],
       "b_any_where_next": true
     }

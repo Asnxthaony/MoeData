@@ -2,9 +2,9 @@
   "name": "ResShopItem",
   "group": "business",
   "header": {
-    "contentHash": "41b7558f62f99f2930f5ba72feafa039",
+    "contentHash": "67e6b462e2c82ecacc1797a311c81ab8",
     "rowCount": 13,
-    "bodyLength": 647
+    "bodyLength": 642
   },
   "rows": [
     {
@@ -183,9 +183,7 @@
         }
       ],
       "name": "萌新大胃王",
-      "end_time": {
-        "seconds": "1767196800"
-      }
+      "required_restaurant_level": 6
     },
     {
       "shop_item_id": 3005,

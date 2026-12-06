@@ -2,9 +2,9 @@
   "name": "ResPetAnim",
   "group": "business",
   "header": {
-    "contentHash": "29b8fbf91139542a5caa14199593669a",
+    "contentHash": "918257b5bbc1c52ae28822f7729460af",
     "rowCount": 24,
-    "bodyLength": 1305
+    "bodyLength": 1296
   },
   "rows": [
     {
@@ -149,10 +149,10 @@
       "id": 3007,
       "pet_id": 3,
       "state": "ui_lie",
-      "path": "1/anim/ui_normal/ui_normal",
+      "path": "1/anim/ui_lie/ui_lie",
       "loop": true,
       "anim_type": "PET_ANIM_TYPE_SPINE",
-      "animation_name": "ui_normal",
+      "animation_name": "ui_lie",
       "time_scale": 1,
       "weight": 1
     },

@@ -2,7 +2,7 @@
   "name": "ResRestStar",
   "group": "business",
   "header": {
-    "contentHash": "d5f858b41028e4f52112b686fdcb9d25",
+    "contentHash": "03f6963d3303329af4382baaa55f59c4",
     "rowCount": 6,
     "bodyLength": 4327
   },
@@ -146,7 +146,7 @@
       "star": 3,
       "required_rest_level": 30,
       "required_decor_level": 7,
-      "upgrade_cost_coin": "660000",
+      "upgrade_cost_coin": "690000",
       "hud_icons": [
         {
           "kind": "star",
@@ -225,7 +225,7 @@
       "star": 4,
       "required_rest_level": 40,
       "required_decor_level": 10,
-      "upgrade_cost_coin": "2200000",
+      "upgrade_cost_coin": "2300000",
       "hud_icons": [
         {
           "kind": "star",
@@ -295,7 +295,7 @@
       "star": 5,
       "required_rest_level": 50,
       "required_decor_level": 13,
-      "upgrade_cost_coin": "5000000",
+      "upgrade_cost_coin": "5300000",
       "hud_icons": [
         {
           "kind": "star",

@@ -2,7 +2,7 @@
   "name": "ResMisc",
   "group": "business",
   "header": {
-    "contentHash": "c28db6dc3bb46e8d2dd9f93c79077095",
+    "contentHash": "cedb7d92162ec61c9793ad0edef3dee0",
     "rowCount": 69,
     "bodyLength": 3015
   },
@@ -35,7 +35,7 @@
     {
       "key": "staff_max_employers",
       "type": "int",
-      "value": "3"
+      "value": "7"
     },
     {
       "key": "staff_friend_hire_hours",

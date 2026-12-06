@@ -2,9 +2,9 @@
   "name": "ResClientCameraFeel",
   "group": "bootstrap",
   "header": {
-    "contentHash": "0388f59ee118e71b06767889229e8497",
+    "contentHash": "b9ceb0de01e9763926cb6e54a102163b",
     "rowCount": 1,
-    "bodyLength": 245
+    "bodyLength": 255
   },
   "rows": [
     {
@@ -23,9 +23,10 @@
       "zoom_bounce_wheel_delay_ms": 120,
       "inertia_strength": 1,
       "inertia_decay": 1,
-      "initial_region_left": -352,
-      "initial_region_right": 256,
-      "initial_region_bottom": -304,
+      "initial_region_left": -221,
+      "initial_region_right": 177,
+      "initial_region_bottom": -141,
+      "initial_region_top": 163,
       "touch_ripple_enabled": true,
       "touch_ripple_scene": true,
       "touch_ripple_furniture": true,

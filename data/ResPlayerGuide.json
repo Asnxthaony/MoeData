@@ -2,9 +2,9 @@
   "name": "ResPlayerGuide",
   "group": "business",
   "header": {
-    "contentHash": "e1faf3dc659e1b24dd527cd2917cd6b9",
-    "rowCount": 25,
-    "bodyLength": 5911
+    "contentHash": "16f0630a88043ccc097f92200839f82c",
+    "rowCount": 29,
+    "bodyLength": 6936
   },
   "rows": [
     {
@@ -260,6 +260,44 @@
       "b_enabled": true,
       "trigger_policy": 1,
       "repeat_params": "{\"episodeResolver\":\"ui-jump\",\"entryDisplaySeconds\":8,\"cooldownSeconds\":1,\"maxShows\":1,\"priority\":100,\"params\":{\"guideId\":9103,\"window\":\"high-foodie\"}}"
+    },
+    {
+      "guide_id": 9023,
+      "comment": "首次家具出售",
+      "trigger_level": 20,
+      "guide_mode": 1,
+      "start_conditions": "{\"all\":[{\"check\":\"own-hall\"},{\"check\":\"feature-unlocked\",\"params\":{\"featureId\":1}}]}",
+      "b_enabled": true,
+      "context_params": "{\"skipBeforeStart\":{\"check\":\"furniture-sold\"},\"skipWhileActive\":{\"check\":\"furniture-sold\"},\"serverProgressOnly\":true}"
+    },
+    {
+      "guide_id": 9024,
+      "comment": "首次偷师：拜访可可并派驻",
+      "trigger_level": 20,
+      "guide_mode": 1,
+      "start_conditions": "{\"all\":[{\"check\":\"own-hall\"},{\"check\":\"feature-unlocked\",\"params\":{\"featureId\":11}},{\"check\":\"assistant-steal-ready\"}]}",
+      "finish_event": "newbie-guide-business-changed",
+      "complete_guide_conditions": "{\"check\":\"own-hall\"}",
+      "b_enabled": true,
+      "context_params": "{\"assistantInteraction\":\"steal\",\"skipBeforeStart\":{\"check\":\"steal-ever-started\"},\"serverProgressOnly\":true}"
+    },
+    {
+      "guide_id": 9025,
+      "comment": "首次偷师：回家查看菜谱",
+      "trigger_level": 20,
+      "guide_mode": 1,
+      "start_conditions": "{\"all\":[{\"check\":\"own-hall\"},{\"check\":\"feature-unlocked\",\"params\":{\"featureId\":11}}]}",
+      "b_enabled": true,
+      "context_params": "{\"requiresGuideDone\":9024,\"serverProgressOnly\":true}"
+    },
+    {
+      "guide_id": 9026,
+      "comment": "驱逐教学：点击自家来偷师的访客，了解赶走和揭发",
+      "trigger_level": 20,
+      "guide_mode": 1,
+      "start_conditions": "{\"all\":[{\"check\":\"own-hall\"},{\"check\":\"window-ready\",\"params\":{\"windowName\":\"scene-steal\"}}]}",
+      "b_enabled": true,
+      "context_params": "{\"requiresGuideDone\":9025,\"completeOnRelogFromSubStep\":2,\"serverProgressOnly\":true}"
     }
   ]
 }

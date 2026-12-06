@@ -2,1110 +2,6314 @@
   "name": "ResDexReward",
   "group": "business",
   "header": {
-    "contentHash": "1570a9ddedf1a72a65b2bb0b28854fe3",
-    "rowCount": 100,
-    "bodyLength": 2040
+    "contentHash": "785b55d154f31b90977936ac754e91dc",
+    "rowCount": 536,
+    "bodyLength": 10112
   },
   "rows": [
     {
       "stage": 1,
-      "need_points": 100,
+      "need_points": 5,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "20"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 2,
-      "need_points": 250,
+      "need_points": 20,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "40"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 3,
-      "need_points": 450,
+      "need_points": 35,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 4,
-      "need_points": 700,
+      "need_points": 50,
       "rewards": [
         {
-          "kind": 1,
-          "asset_id": 3,
-          "count": "300"
+          "kind": 4,
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 5,
-      "need_points": 1000,
+      "need_points": 65,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 6,
-      "need_points": 1350,
+      "need_points": 80,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 7,
-      "need_points": 1750,
+      "need_points": 95,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 8,
-      "need_points": 2200,
+      "need_points": 110,
       "rewards": [
         {
-          "kind": 1,
-          "asset_id": 3,
-          "count": "300"
+          "kind": 4,
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 9,
-      "need_points": 2700,
+      "need_points": 125,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 10,
-      "need_points": 3250,
+      "need_points": 140,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 11,
-      "need_points": 3850,
+      "need_points": 155,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 12,
-      "need_points": 4500,
+      "need_points": 170,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 13,
-      "need_points": 5200,
+      "need_points": 185,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 14,
-      "need_points": 5950,
+      "need_points": 200,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 15,
-      "need_points": 6750,
+      "need_points": 215,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 16,
-      "need_points": 7600,
+      "need_points": 230,
       "rewards": [
         {
-          "kind": 1,
-          "asset_id": 3,
-          "count": "300"
+          "kind": 4,
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 17,
-      "need_points": 8500,
+      "need_points": 245,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 18,
-      "need_points": 9450,
+      "need_points": 260,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 19,
-      "need_points": 10450,
+      "need_points": 275,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 20,
-      "need_points": 11500,
+      "need_points": 290,
       "rewards": [
         {
-          "kind": 1,
-          "asset_id": 3,
-          "count": "300"
+          "kind": 4,
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 21,
-      "need_points": 12600,
+      "need_points": 305,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 22,
-      "need_points": 13750,
+      "need_points": 320,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 23,
-      "need_points": 14950,
+      "need_points": 335,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 24,
-      "need_points": 16200,
+      "need_points": 350,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 25,
-      "need_points": 17500,
+      "need_points": 365,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 26,
-      "need_points": 18850,
+      "need_points": 380,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 27,
-      "need_points": 20250,
+      "need_points": 395,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 28,
-      "need_points": 21700,
+      "need_points": 410,
       "rewards": [
         {
-          "kind": 1,
-          "asset_id": 3,
-          "count": "300"
+          "kind": 4,
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 29,
-      "need_points": 23200,
+      "need_points": 425,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 30,
-      "need_points": 24750,
+      "need_points": 440,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 31,
-      "need_points": 26350,
+      "need_points": 455,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 32,
-      "need_points": 28000,
+      "need_points": 470,
       "rewards": [
         {
-          "kind": 1,
-          "asset_id": 3,
-          "count": "300"
+          "kind": 4,
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 33,
-      "need_points": 29700,
+      "need_points": 485,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 34,
-      "need_points": 31450,
+      "need_points": 500,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 35,
-      "need_points": 33250,
+      "need_points": 515,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 36,
-      "need_points": 35100,
+      "need_points": 530,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 37,
-      "need_points": 37000,
+      "need_points": 545,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 38,
-      "need_points": 38950,
+      "need_points": 560,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 39,
-      "need_points": 40950,
+      "need_points": 575,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 40,
-      "need_points": 43000,
+      "need_points": 590,
       "rewards": [
         {
-          "kind": 1,
-          "asset_id": 3,
-          "count": "300"
+          "kind": 4,
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 41,
-      "need_points": 45100,
+      "need_points": 605,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 42,
-      "need_points": 47250,
+      "need_points": 620,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 43,
-      "need_points": 49450,
+      "need_points": 635,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 44,
-      "need_points": 51700,
+      "need_points": 650,
       "rewards": [
         {
-          "kind": 1,
-          "asset_id": 3,
-          "count": "300"
+          "kind": 4,
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 45,
-      "need_points": 54000,
+      "need_points": 665,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 46,
-      "need_points": 56350,
+      "need_points": 680,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 47,
-      "need_points": 58750,
+      "need_points": 695,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 48,
-      "need_points": 61200,
+      "need_points": 710,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 49,
-      "need_points": 63700,
+      "need_points": 725,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 50,
-      "need_points": 66250,
+      "need_points": 740,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 51,
-      "need_points": 68850,
+      "need_points": 755,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 52,
-      "need_points": 71500,
+      "need_points": 770,
       "rewards": [
         {
-          "kind": 1,
-          "asset_id": 3,
-          "count": "300"
+          "kind": 4,
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 53,
-      "need_points": 74200,
+      "need_points": 785,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 54,
-      "need_points": 76950,
+      "need_points": 800,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 55,
-      "need_points": 79750,
+      "need_points": 815,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 56,
-      "need_points": 82600,
+      "need_points": 830,
       "rewards": [
         {
-          "kind": 1,
-          "asset_id": 3,
-          "count": "300"
+          "kind": 4,
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 57,
-      "need_points": 85500,
+      "need_points": 845,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 58,
-      "need_points": 88450,
+      "need_points": 860,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 59,
-      "need_points": 91450,
+      "need_points": 875,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 60,
-      "need_points": 94500,
+      "need_points": 890,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 61,
-      "need_points": 97600,
+      "need_points": 905,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 62,
-      "need_points": 100750,
+      "need_points": 920,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 63,
-      "need_points": 103950,
+      "need_points": 935,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 64,
-      "need_points": 107200,
+      "need_points": 950,
       "rewards": [
         {
-          "kind": 1,
-          "asset_id": 3,
-          "count": "300"
+          "kind": 4,
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 65,
-      "need_points": 110500,
+      "need_points": 965,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 66,
-      "need_points": 113850,
+      "need_points": 980,
       "rewards": [
         {
-          "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
       "stage": 67,
-      "need_points": 117250,
+      "need_points": 995,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 1
     },
     {
-      "stage": 68,
-      "need_points": 120700,
+      "stage": 1,
+      "need_points": 5,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "20"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 69,
-      "need_points": 124200,
+      "stage": 2,
+      "need_points": 20,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "40"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 3,
+      "need_points": 35,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 4,
+      "need_points": 50,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 70,
-      "need_points": 127750,
+      "stage": 5,
+      "need_points": 65,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 71,
-      "need_points": 131350,
+      "stage": 6,
+      "need_points": 80,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 72,
-      "need_points": 135000,
+      "stage": 7,
+      "need_points": 95,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 8,
+      "need_points": 110,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 73,
-      "need_points": 138700,
+      "stage": 9,
+      "need_points": 125,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 74,
-      "need_points": 142450,
+      "stage": 10,
+      "need_points": 140,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 75,
-      "need_points": 146250,
+      "stage": 11,
+      "need_points": 155,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 12,
+      "need_points": 170,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 76,
-      "need_points": 150100,
+      "stage": 13,
+      "need_points": 185,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 77,
-      "need_points": 154000,
+      "stage": 14,
+      "need_points": 200,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 78,
-      "need_points": 157950,
+      "stage": 15,
+      "need_points": 215,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 16,
+      "need_points": 230,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 79,
-      "need_points": 161950,
+      "stage": 17,
+      "need_points": 245,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 80,
-      "need_points": 166000,
+      "stage": 18,
+      "need_points": 260,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 81,
-      "need_points": 170100,
+      "stage": 19,
+      "need_points": 275,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 20,
+      "need_points": 290,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 82,
-      "need_points": 174250,
+      "stage": 21,
+      "need_points": 305,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 83,
-      "need_points": 178450,
+      "stage": 22,
+      "need_points": 320,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 84,
-      "need_points": 182700,
+      "stage": 23,
+      "need_points": 335,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 24,
+      "need_points": 350,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 85,
-      "need_points": 187000,
+      "stage": 25,
+      "need_points": 365,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 86,
-      "need_points": 191350,
+      "stage": 26,
+      "need_points": 380,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 87,
-      "need_points": 195750,
+      "stage": 27,
+      "need_points": 395,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 28,
+      "need_points": 410,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 88,
-      "need_points": 200200,
+      "stage": 29,
+      "need_points": 425,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 89,
-      "need_points": 204700,
+      "stage": 30,
+      "need_points": 440,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 90,
-      "need_points": 209250,
+      "stage": 31,
+      "need_points": 455,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 32,
+      "need_points": 470,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 91,
-      "need_points": 213850,
+      "stage": 33,
+      "need_points": 485,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 92,
-      "need_points": 218500,
+      "stage": 34,
+      "need_points": 500,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 93,
-      "need_points": 223200,
+      "stage": 35,
+      "need_points": 515,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 36,
+      "need_points": 530,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 94,
-      "need_points": 227950,
+      "stage": 37,
+      "need_points": 545,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 95,
-      "need_points": 232750,
+      "stage": 38,
+      "need_points": 560,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 96,
-      "need_points": 237600,
+      "stage": 39,
+      "need_points": 575,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 40,
+      "need_points": 590,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 97,
-      "need_points": 242500,
+      "stage": 41,
+      "need_points": 605,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 98,
-      "need_points": 247450,
+      "stage": 42,
+      "need_points": 620,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 99,
-      "need_points": 252450,
+      "stage": 43,
+      "need_points": 635,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 44,
+      "need_points": 650,
       "rewards": [
         {
           "kind": 4,
-          "asset_id": 120003,
-          "count": "3153600000"
+          "asset_id": 120003
         }
-      ]
+      ],
+      "family_id": 2
     },
     {
-      "stage": 100,
-      "need_points": 257500,
+      "stage": 45,
+      "need_points": 665,
       "rewards": [
         {
           "kind": 1,
           "asset_id": 3,
-          "count": "300"
+          "count": "60"
         }
-      ]
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 46,
+      "need_points": 680,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 47,
+      "need_points": 695,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 48,
+      "need_points": 710,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 49,
+      "need_points": 725,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 50,
+      "need_points": 740,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 51,
+      "need_points": 755,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 52,
+      "need_points": 770,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 53,
+      "need_points": 785,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 54,
+      "need_points": 800,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 55,
+      "need_points": 815,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 56,
+      "need_points": 830,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 57,
+      "need_points": 845,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 58,
+      "need_points": 860,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 59,
+      "need_points": 875,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 60,
+      "need_points": 890,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 61,
+      "need_points": 905,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 62,
+      "need_points": 920,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 63,
+      "need_points": 935,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 64,
+      "need_points": 950,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 65,
+      "need_points": 965,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 66,
+      "need_points": 980,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 67,
+      "need_points": 995,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 2
+    },
+    {
+      "stage": 1,
+      "need_points": 5,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 2,
+      "need_points": 20,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "40"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 3,
+      "need_points": 35,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 4,
+      "need_points": 50,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 5,
+      "need_points": 65,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 6,
+      "need_points": 80,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 7,
+      "need_points": 95,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 8,
+      "need_points": 110,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 9,
+      "need_points": 125,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 10,
+      "need_points": 140,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 11,
+      "need_points": 155,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 12,
+      "need_points": 170,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 13,
+      "need_points": 185,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 14,
+      "need_points": 200,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 15,
+      "need_points": 215,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 16,
+      "need_points": 230,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 17,
+      "need_points": 245,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 18,
+      "need_points": 260,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 19,
+      "need_points": 275,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 20,
+      "need_points": 290,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 21,
+      "need_points": 305,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 22,
+      "need_points": 320,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 23,
+      "need_points": 335,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 24,
+      "need_points": 350,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 25,
+      "need_points": 365,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 26,
+      "need_points": 380,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 27,
+      "need_points": 395,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 28,
+      "need_points": 410,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 29,
+      "need_points": 425,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 30,
+      "need_points": 440,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 31,
+      "need_points": 455,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 32,
+      "need_points": 470,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 33,
+      "need_points": 485,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 34,
+      "need_points": 500,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 35,
+      "need_points": 515,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 36,
+      "need_points": 530,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 37,
+      "need_points": 545,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 38,
+      "need_points": 560,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 39,
+      "need_points": 575,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 40,
+      "need_points": 590,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 41,
+      "need_points": 605,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 42,
+      "need_points": 620,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 43,
+      "need_points": 635,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 44,
+      "need_points": 650,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 45,
+      "need_points": 665,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 46,
+      "need_points": 680,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 47,
+      "need_points": 695,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 48,
+      "need_points": 710,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 49,
+      "need_points": 725,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 50,
+      "need_points": 740,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 51,
+      "need_points": 755,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 52,
+      "need_points": 770,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 53,
+      "need_points": 785,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 54,
+      "need_points": 800,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 55,
+      "need_points": 815,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 56,
+      "need_points": 830,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 57,
+      "need_points": 845,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 58,
+      "need_points": 860,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 59,
+      "need_points": 875,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 60,
+      "need_points": 890,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 61,
+      "need_points": 905,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 62,
+      "need_points": 920,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 63,
+      "need_points": 935,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 64,
+      "need_points": 950,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 65,
+      "need_points": 965,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 66,
+      "need_points": 980,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 67,
+      "need_points": 995,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 3
+    },
+    {
+      "stage": 1,
+      "need_points": 5,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 2,
+      "need_points": 20,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "40"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 3,
+      "need_points": 35,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 4,
+      "need_points": 50,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 5,
+      "need_points": 65,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 6,
+      "need_points": 80,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 7,
+      "need_points": 95,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 8,
+      "need_points": 110,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 9,
+      "need_points": 125,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 10,
+      "need_points": 140,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 11,
+      "need_points": 155,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 12,
+      "need_points": 170,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 13,
+      "need_points": 185,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 14,
+      "need_points": 200,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 15,
+      "need_points": 215,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 16,
+      "need_points": 230,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 17,
+      "need_points": 245,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 18,
+      "need_points": 260,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 19,
+      "need_points": 275,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 20,
+      "need_points": 290,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 21,
+      "need_points": 305,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 22,
+      "need_points": 320,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 23,
+      "need_points": 335,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 24,
+      "need_points": 350,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 25,
+      "need_points": 365,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 26,
+      "need_points": 380,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 27,
+      "need_points": 395,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 28,
+      "need_points": 410,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 29,
+      "need_points": 425,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 30,
+      "need_points": 440,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 31,
+      "need_points": 455,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 32,
+      "need_points": 470,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 33,
+      "need_points": 485,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 34,
+      "need_points": 500,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 35,
+      "need_points": 515,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 36,
+      "need_points": 530,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 37,
+      "need_points": 545,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 38,
+      "need_points": 560,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 39,
+      "need_points": 575,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 40,
+      "need_points": 590,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 41,
+      "need_points": 605,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 42,
+      "need_points": 620,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 43,
+      "need_points": 635,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 44,
+      "need_points": 650,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 45,
+      "need_points": 665,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 46,
+      "need_points": 680,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 47,
+      "need_points": 695,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 48,
+      "need_points": 710,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 49,
+      "need_points": 725,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 50,
+      "need_points": 740,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 51,
+      "need_points": 755,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 52,
+      "need_points": 770,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 53,
+      "need_points": 785,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 54,
+      "need_points": 800,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 55,
+      "need_points": 815,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 56,
+      "need_points": 830,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 57,
+      "need_points": 845,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 58,
+      "need_points": 860,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 59,
+      "need_points": 875,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 60,
+      "need_points": 890,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 61,
+      "need_points": 905,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 62,
+      "need_points": 920,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 63,
+      "need_points": 935,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 64,
+      "need_points": 950,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 65,
+      "need_points": 965,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 66,
+      "need_points": 980,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 67,
+      "need_points": 995,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 4
+    },
+    {
+      "stage": 1,
+      "need_points": 5,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 2,
+      "need_points": 20,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "40"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 3,
+      "need_points": 35,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 4,
+      "need_points": 50,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 5,
+      "need_points": 65,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 6,
+      "need_points": 80,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 7,
+      "need_points": 95,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 8,
+      "need_points": 110,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 9,
+      "need_points": 125,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 10,
+      "need_points": 140,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 11,
+      "need_points": 155,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 12,
+      "need_points": 170,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 13,
+      "need_points": 185,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 14,
+      "need_points": 200,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 15,
+      "need_points": 215,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 16,
+      "need_points": 230,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 17,
+      "need_points": 245,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 18,
+      "need_points": 260,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 19,
+      "need_points": 275,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 20,
+      "need_points": 290,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 21,
+      "need_points": 305,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 22,
+      "need_points": 320,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 23,
+      "need_points": 335,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 24,
+      "need_points": 350,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 25,
+      "need_points": 365,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 26,
+      "need_points": 380,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 27,
+      "need_points": 395,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 28,
+      "need_points": 410,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 29,
+      "need_points": 425,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 30,
+      "need_points": 440,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 31,
+      "need_points": 455,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 32,
+      "need_points": 470,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 33,
+      "need_points": 485,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 34,
+      "need_points": 500,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 35,
+      "need_points": 515,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 36,
+      "need_points": 530,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 37,
+      "need_points": 545,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 38,
+      "need_points": 560,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 39,
+      "need_points": 575,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 40,
+      "need_points": 590,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 41,
+      "need_points": 605,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 42,
+      "need_points": 620,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 43,
+      "need_points": 635,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 44,
+      "need_points": 650,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 45,
+      "need_points": 665,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 46,
+      "need_points": 680,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 47,
+      "need_points": 695,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 48,
+      "need_points": 710,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 49,
+      "need_points": 725,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 50,
+      "need_points": 740,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 51,
+      "need_points": 755,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 52,
+      "need_points": 770,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 53,
+      "need_points": 785,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 54,
+      "need_points": 800,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 55,
+      "need_points": 815,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 56,
+      "need_points": 830,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 57,
+      "need_points": 845,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 58,
+      "need_points": 860,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 59,
+      "need_points": 875,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 60,
+      "need_points": 890,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 61,
+      "need_points": 905,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 62,
+      "need_points": 920,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 63,
+      "need_points": 935,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 64,
+      "need_points": 950,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 65,
+      "need_points": 965,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 66,
+      "need_points": 980,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 67,
+      "need_points": 995,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 5
+    },
+    {
+      "stage": 1,
+      "need_points": 5,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 2,
+      "need_points": 20,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "40"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 3,
+      "need_points": 35,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 4,
+      "need_points": 50,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 5,
+      "need_points": 65,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 6,
+      "need_points": 80,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 7,
+      "need_points": 95,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 8,
+      "need_points": 110,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 9,
+      "need_points": 125,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 10,
+      "need_points": 140,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 11,
+      "need_points": 155,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 12,
+      "need_points": 170,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 13,
+      "need_points": 185,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 14,
+      "need_points": 200,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 15,
+      "need_points": 215,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 16,
+      "need_points": 230,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 17,
+      "need_points": 245,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 18,
+      "need_points": 260,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 19,
+      "need_points": 275,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 20,
+      "need_points": 290,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 21,
+      "need_points": 305,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 22,
+      "need_points": 320,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 23,
+      "need_points": 335,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 24,
+      "need_points": 350,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 25,
+      "need_points": 365,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 26,
+      "need_points": 380,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 27,
+      "need_points": 395,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 28,
+      "need_points": 410,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 29,
+      "need_points": 425,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 30,
+      "need_points": 440,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 31,
+      "need_points": 455,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 32,
+      "need_points": 470,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 33,
+      "need_points": 485,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 34,
+      "need_points": 500,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 35,
+      "need_points": 515,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 36,
+      "need_points": 530,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 37,
+      "need_points": 545,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 38,
+      "need_points": 560,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 39,
+      "need_points": 575,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 40,
+      "need_points": 590,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 41,
+      "need_points": 605,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 42,
+      "need_points": 620,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 43,
+      "need_points": 635,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 44,
+      "need_points": 650,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 45,
+      "need_points": 665,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 46,
+      "need_points": 680,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 47,
+      "need_points": 695,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 48,
+      "need_points": 710,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 49,
+      "need_points": 725,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 50,
+      "need_points": 740,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 51,
+      "need_points": 755,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 52,
+      "need_points": 770,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 53,
+      "need_points": 785,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 54,
+      "need_points": 800,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 55,
+      "need_points": 815,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 56,
+      "need_points": 830,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 57,
+      "need_points": 845,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 58,
+      "need_points": 860,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 59,
+      "need_points": 875,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 60,
+      "need_points": 890,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 61,
+      "need_points": 905,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 62,
+      "need_points": 920,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 63,
+      "need_points": 935,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 64,
+      "need_points": 950,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 65,
+      "need_points": 965,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 66,
+      "need_points": 980,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 67,
+      "need_points": 995,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 6
+    },
+    {
+      "stage": 1,
+      "need_points": 5,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 2,
+      "need_points": 20,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "40"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 3,
+      "need_points": 35,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 4,
+      "need_points": 50,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 5,
+      "need_points": 65,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 6,
+      "need_points": 80,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 7,
+      "need_points": 95,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 8,
+      "need_points": 110,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 9,
+      "need_points": 125,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 10,
+      "need_points": 140,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 11,
+      "need_points": 155,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 12,
+      "need_points": 170,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 13,
+      "need_points": 185,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 14,
+      "need_points": 200,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 15,
+      "need_points": 215,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 16,
+      "need_points": 230,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 17,
+      "need_points": 245,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 18,
+      "need_points": 260,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 19,
+      "need_points": 275,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 20,
+      "need_points": 290,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 21,
+      "need_points": 305,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 22,
+      "need_points": 320,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 23,
+      "need_points": 335,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 24,
+      "need_points": 350,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 25,
+      "need_points": 365,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 26,
+      "need_points": 380,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 27,
+      "need_points": 395,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 28,
+      "need_points": 410,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 29,
+      "need_points": 425,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 30,
+      "need_points": 440,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 31,
+      "need_points": 455,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 32,
+      "need_points": 470,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 33,
+      "need_points": 485,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 34,
+      "need_points": 500,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 35,
+      "need_points": 515,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 36,
+      "need_points": 530,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 37,
+      "need_points": 545,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 38,
+      "need_points": 560,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 39,
+      "need_points": 575,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 40,
+      "need_points": 590,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 41,
+      "need_points": 605,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 42,
+      "need_points": 620,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 43,
+      "need_points": 635,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 44,
+      "need_points": 650,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 45,
+      "need_points": 665,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 46,
+      "need_points": 680,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 47,
+      "need_points": 695,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 48,
+      "need_points": 710,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 49,
+      "need_points": 725,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 50,
+      "need_points": 740,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 51,
+      "need_points": 755,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 52,
+      "need_points": 770,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 53,
+      "need_points": 785,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 54,
+      "need_points": 800,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 55,
+      "need_points": 815,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 56,
+      "need_points": 830,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 57,
+      "need_points": 845,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 58,
+      "need_points": 860,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 59,
+      "need_points": 875,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 60,
+      "need_points": 890,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 61,
+      "need_points": 905,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 62,
+      "need_points": 920,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 63,
+      "need_points": 935,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 64,
+      "need_points": 950,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 65,
+      "need_points": 965,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 66,
+      "need_points": 980,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 67,
+      "need_points": 995,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 7
+    },
+    {
+      "stage": 1,
+      "need_points": 5,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 2,
+      "need_points": 20,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "40"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 3,
+      "need_points": 35,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 4,
+      "need_points": 50,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 5,
+      "need_points": 65,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 6,
+      "need_points": 80,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 7,
+      "need_points": 95,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 8,
+      "need_points": 110,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 9,
+      "need_points": 125,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 10,
+      "need_points": 140,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 11,
+      "need_points": 155,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 12,
+      "need_points": 170,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 13,
+      "need_points": 185,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 14,
+      "need_points": 200,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 15,
+      "need_points": 215,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 16,
+      "need_points": 230,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 17,
+      "need_points": 245,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 18,
+      "need_points": 260,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 19,
+      "need_points": 275,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 20,
+      "need_points": 290,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 21,
+      "need_points": 305,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 22,
+      "need_points": 320,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 23,
+      "need_points": 335,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 24,
+      "need_points": 350,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 25,
+      "need_points": 365,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 26,
+      "need_points": 380,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 27,
+      "need_points": 395,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 28,
+      "need_points": 410,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 29,
+      "need_points": 425,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 30,
+      "need_points": 440,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 31,
+      "need_points": 455,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 32,
+      "need_points": 470,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 33,
+      "need_points": 485,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 34,
+      "need_points": 500,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 35,
+      "need_points": 515,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 36,
+      "need_points": 530,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 37,
+      "need_points": 545,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 38,
+      "need_points": 560,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 39,
+      "need_points": 575,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 40,
+      "need_points": 590,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 41,
+      "need_points": 605,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 42,
+      "need_points": 620,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 43,
+      "need_points": 635,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 44,
+      "need_points": 650,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 45,
+      "need_points": 665,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 46,
+      "need_points": 680,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 47,
+      "need_points": 695,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 48,
+      "need_points": 710,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 49,
+      "need_points": 725,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 50,
+      "need_points": 740,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 51,
+      "need_points": 755,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 52,
+      "need_points": 770,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 53,
+      "need_points": 785,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 54,
+      "need_points": 800,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 55,
+      "need_points": 815,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 56,
+      "need_points": 830,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 57,
+      "need_points": 845,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 58,
+      "need_points": 860,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 59,
+      "need_points": 875,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 60,
+      "need_points": 890,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 61,
+      "need_points": 905,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 62,
+      "need_points": 920,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 63,
+      "need_points": 935,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 64,
+      "need_points": 950,
+      "rewards": [
+        {
+          "kind": 4,
+          "asset_id": 120003
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 65,
+      "need_points": 965,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 66,
+      "need_points": 980,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
+    },
+    {
+      "stage": 67,
+      "need_points": 995,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "60"
+        }
+      ],
+      "family_id": 8
     }
   ]
 }

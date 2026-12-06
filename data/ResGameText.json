@@ -2,9 +2,9 @@
   "name": "ResGameText",
   "group": "bootstrap",
   "header": {
-    "contentHash": "49cb1d6903e777dbd40baaea59d0ebc1",
-    "rowCount": 1014,
-    "bodyLength": 150313
+    "contentHash": "ac2c6b33bec7a9cbb29885a61f9a1e51",
+    "rowCount": 1086,
+    "bodyLength": 156329
   },
   "rows": [
     {
@@ -2130,7 +2130,7 @@
     {
       "text_key": "decorationPathfindDoorBlocked",
       "section": "decoration",
-      "text": "门口被挡住了，顾客进不来"
+      "text": "门口被挡住了，进不来"
     },
     {
       "text_key": "decorationPathfindEntranceSealed",
@@ -2710,7 +2710,7 @@
     {
       "text_key": "staffHelpContent",
       "section": "staffServer",
-      "text": "1. 开局自带 1 名厨师和 1 名服务员，永久在岗、不占雇员位，也不能解雇。<br/>2. 餐厅每升 5 级多一个雇员位，最多 10 个。<br/>3. 到人才市场可雇系统雇员或好友：系统雇员没有加成，好友雇员按他的餐厅星级提供金币加成。<br/>4. 合同为 24 小时，到期后员工会留下但不再干活、仍占雇员位，记得续约或解雇。<br/>5. 解雇会按未用完的时间退还金币。<br/>6. 厨师和服务员可随时免费换岗，支持一键雇佣与一键续约。<br/>7. 同一好友最多同时被 3 家雇佣，到期未续约的可能被别人雇走。"
+      "text": "1. 开局自带 1 名厨师和 1 名服务员，永久在岗、不占雇员位，也不能解雇。<br/>2. 餐厅每升 5 级多一个雇员位，最多 9 个。<br/>3. 到人才市场可雇系统雇员或好友：系统雇员没有加成，好友雇员按他的餐厅星级提供金币加成。<br/>4. 合同为 24 小时，到期后员工会留下但不再干活、仍占雇员位，记得续约或解雇。<br/>5. 解雇会按未用完的时间退还金币。<br/>6. 厨师和服务员可随时免费换岗，支持一键雇佣与一键续约。<br/>7. 同一好友最多同时被 7 家雇佣，到期未续约的可能被别人雇走。"
     },
     {
       "text_key": "staffHelpOk",
@@ -3985,12 +3985,12 @@
     {
       "text_key": "patRestockSubmitted",
       "section": "pat",
-      "text": "补菜提醒请求已提交"
+      "text": "您的补菜提醒已送达"
     },
     {
       "text_key": "patStaffSubmitted",
       "section": "pat",
-      "text": "续约提醒请求已提交"
+      "text": "您的续约提醒已送达"
     },
     {
       "text_key": "patSendFailed",
@@ -4025,7 +4025,7 @@
     {
       "text_key": "petHungryTip",
       "section": "pet",
-      "text": "饥饿状态下的宠物不会守护，\n可花费金币喂饱宠物"
+      "text": "饥饿状态下的宠物不会守护，可花费金币喂饱宠物"
     },
     {
       "text_key": "authDeniedQq",
@@ -4065,7 +4065,7 @@
     {
       "text_key": "staffRoomCount",
       "section": "staffServer",
-      "text": "共{0}/{1}人"
+      "text": "{0}/{1}人"
     },
     {
       "text_key": "staffSortEmployment",
@@ -4670,7 +4670,7 @@
     {
       "text_key": "newbie.restaurant.r54",
       "section": "newbieGuide",
-      "text": "召唤<color=#ff6600>【{0}】</color>，卖出大量美食"
+      "text": "召唤<color=#ff6600>【{0}】</color>，<br/>卖出大量美食"
     },
     {
       "text_key": "newbie.restaurant.r56",
@@ -4910,7 +4910,7 @@
     {
       "text_key": "newbie.restaurant.group.intro",
       "section": "newbieGuide",
-      "text": "加入QQ群或QQ频道，可以领取奖励哦~"
+      "text": "加入QQ群或QQ频道，可以领取奖励哦"
     },
     {
       "text_key": "hot_update_force_title",
@@ -5076,6 +5076,366 @@
       "text_key": "petHomeAdoptionTips",
       "section": "pet",
       "text": "快去获得小橘猫吧~"
+    },
+    {
+      "text_key": "boot_update_downloading",
+      "section": "boot",
+      "text": "正在下载新版本，请稍候"
+    },
+    {
+      "text_key": "boot_update_download_wait",
+      "section": "boot",
+      "text": "请稍候"
+    },
+    {
+      "text_key": "boot_update_download_ready",
+      "section": "boot",
+      "text": "新版本已下载完成，请点击重启进入最新版本"
+    },
+    {
+      "text_key": "boot_update_download_slow",
+      "section": "boot",
+      "text": "新版本下载较慢，请点击重试"
+    },
+    {
+      "text_key": "boot_update_download_failed",
+      "section": "boot",
+      "text": "新版本下载失败，请检查网络后重试"
+    },
+    {
+      "text_key": "boot_update_download_retry",
+      "section": "boot",
+      "text": "重试"
+    },
+    {
+      "text_key": "hot_update_latest_content",
+      "section": "boot",
+      "text": "发现新版本，退出游戏后重新进入即可更新到最新版本。"
+    },
+    {
+      "text_key": "hot_update_exit_confirm",
+      "section": "boot",
+      "text": "退出游戏"
+    },
+    {
+      "text_key": "learningBenchStarUnlockNotice",
+      "section": "featureUnlock",
+      "text": "餐厅达到{0}星解锁{1}"
+    },
+    {
+      "text_key": "visitDecorChangedLater",
+      "section": "friend",
+      "text": "稍后"
+    },
+    {
+      "text_key": "visitDecorChangedRefresh",
+      "section": "friend",
+      "text": "立即刷新"
+    },
+    {
+      "text_key": "visitDecorOutdated",
+      "section": "friend",
+      "text": "对方餐厅数据不是最新版本，部分装饰暂未显示"
+    },
+    {
+      "text_key": "visitVersionIncompatible",
+      "section": "friend",
+      "text": "版本号不匹配"
+    },
+    {
+      "text_key": "settingsCommunityUnsupported",
+      "section": "settings",
+      "text": "当前平台暂不支持该功能"
+    },
+    {
+      "text_key": "settingsCommunityComingSoon",
+      "section": "settings",
+      "text": "敬请期待"
+    },
+    {
+      "text_key": "settingsFeedbackComingSoon",
+      "section": "settings",
+      "text": "敬请期待"
+    },
+    {
+      "text_key": "decorationCoinInsufficientHint",
+      "section": "decoration",
+      "text": "当前金币不足"
+    },
+    {
+      "text_key": "quickChangeReplaced",
+      "section": "dish",
+      "text": "已用【{0}】替换【{1}】"
+    },
+    {
+      "text_key": "dishPrepReplaceFreeDish",
+      "section": "dish",
+      "text": "替换免费菜"
+    },
+    {
+      "text_key": "commerceEmailHours",
+      "section": "commerce",
+      "text": "剩余{0}小时"
+    },
+    {
+      "text_key": "commerceEmailMinutes",
+      "section": "commerce",
+      "text": "剩余{0}分钟"
+    },
+    {
+      "text_key": "commerceRewardTitle",
+      "section": "commerce",
+      "text": "恭喜获得"
+    },
+    {
+      "text_key": "commerceVoucherPrice",
+      "section": "commerce",
+      "text": "{0}点券"
+    },
+    {
+      "text_key": "commerceDeadlineHint",
+      "section": "commerce",
+      "text": "{0}月{1}日前"
+    },
+    {
+      "text_key": "commerceEmpty",
+      "section": "commerce",
+      "text": "暂无商品"
+    },
+    {
+      "text_key": "moochSuccessTitle",
+      "section": "mooch",
+      "text": "蹭饭成功"
+    },
+    {
+      "text_key": "qqReauthTitle",
+      "section": "platformProfile",
+      "text": "开启好友授权"
+    },
+    {
+      "text_key": "qqReauthContent",
+      "section": "platformProfile",
+      "text": "你已关闭好友信息授权，分享和好友功能暂时无法使用。开启后即可邀请好友、查看好友餐厅。"
+    },
+    {
+      "text_key": "qqReauthConfirm",
+      "section": "platformProfile",
+      "text": "开启"
+    },
+    {
+      "text_key": "qqReauthLater",
+      "section": "platformProfile",
+      "text": "暂不"
+    },
+    {
+      "text_key": "qqAuthFailedTitle",
+      "section": "platformProfile",
+      "text": "授权失败"
+    },
+    {
+      "text_key": "qqAuthFailedContent",
+      "section": "platformProfile",
+      "text": "网络开小差了，授权没有成功，请重试。"
+    },
+    {
+      "text_key": "qqAuthRetry",
+      "section": "platformProfile",
+      "text": "重试"
+    },
+    {
+      "text_key": "qqAuthCancel",
+      "section": "platformProfile",
+      "text": "取消"
+    },
+    {
+      "text_key": "reportRequireType",
+      "section": "report",
+      "text": "需至少勾选一项举报类型"
+    },
+    {
+      "text_key": "reportRequireViolation",
+      "section": "report",
+      "text": "需至少勾选一项违规类型"
+    },
+    {
+      "text_key": "reportTypeCheat",
+      "section": "report",
+      "text": "举报外挂"
+    },
+    {
+      "text_key": "reportTypeRestaurant",
+      "section": "report",
+      "text": "餐厅内容"
+    },
+    {
+      "text_key": "reportViolationCheating",
+      "section": "report",
+      "text": "使用作弊工具、脚本、第三方外挂"
+    },
+    {
+      "text_key": "reportCombinationUnavailable",
+      "section": "report",
+      "text": "该举报类型暂不可提交。"
+    },
+    {
+      "text_key": "reportEvidenceTooLong",
+      "section": "report",
+      "text": "补充证据过长，本次最多可输入{0}个字。"
+    },
+    {
+      "text_key": "settingsFriendEmployeeAvatarLabel",
+      "section": "settings",
+      "text": "好友雇员头像"
+    },
+    {
+      "text_key": "stealTip",
+      "section": "steal",
+      "text": "当前菜学完会自动学习下一道菜，学满24h会自动召回，期间被赶走会扣除一半学习进度。"
+    },
+    {
+      "text_key": "dishMenuStudyHost",
+      "section": "steal",
+      "text": "在<color=#ff7200>{0}</color>餐厅学习"
+    },
+    {
+      "text_key": "dishMenuStudyHostFallback",
+      "section": "steal",
+      "text": "好友"
+    },
+    {
+      "text_key": "dishMenuStudyRecallTime",
+      "section": "steal",
+      "text": "<color=#ff7200>{0}</color>后自动召回"
+    },
+    {
+      "text_key": "dishMenuStudyWaitingSettlement",
+      "section": "steal",
+      "text": "学习已结束，等待服务器结算"
+    },
+    {
+      "text_key": "dishMenuStudyProtection",
+      "section": "steal",
+      "text": "保护时间:<color=#ff7200>{0}</color>"
+    },
+    {
+      "text_key": "dishMenuStudyReportCount",
+      "section": "steal",
+      "text": "已被<color=#ff7200>{0}/{1}</color>人揭发"
+    },
+    {
+      "text_key": "dishMenuStudyDuration",
+      "section": "steal",
+      "text": "{0}时{1}分"
+    },
+    {
+      "text_key": "dishMenuStudyIdle",
+      "section": "steal",
+      "text": "空闲中，快去好友家偷师吧~"
+    },
+    {
+      "text_key": "stealStartSuccess",
+      "section": "steal",
+      "text": "正在努力学习中~"
+    },
+    {
+      "text_key": "newbie.restaurant.sell.intro",
+      "section": "newbieGuide",
+      "text": "金币不够用了？<color=#ff6600>卖掉</color>闲置<color=#ff6600>家具</color>，也能赚些金币哦～"
+    },
+    {
+      "text_key": "newbie.restaurant.sell.decoration",
+      "section": "newbieGuide",
+      "text": "点击<color=#ff6600>【装修】</color>"
+    },
+    {
+      "text_key": "newbie.restaurant.sell.catalog",
+      "section": "newbieGuide",
+      "text": "点击打开家具商店"
+    },
+    {
+      "text_key": "newbie.restaurant.sell.batch",
+      "section": "newbieGuide",
+      "text": "点击<color=#ff6600>【批量出售】</color>"
+    },
+    {
+      "text_key": "newbie.restaurant.sell.price",
+      "section": "newbieGuide",
+      "text": "<color=#ff6600>选择</color>想出售的闲置<color=#ff6600>家具</color>，可以按原价的<color=#ff6600>{0}折卖出</color>哦～"
+    },
+    {
+      "text_key": "newbie.restaurant.steal.intro",
+      "section": "newbieGuide",
+      "text": "来好友餐厅<color=#ff6600>【偷师学艺】</color>，可以学会其他菜系的菜肴哦～"
+    },
+    {
+      "text_key": "newbie.restaurant.steal.start",
+      "section": "newbieGuide",
+      "text": "点击<color=#ff6600>【一键偷师】</color>，开始学习吧！"
+    },
+    {
+      "text_key": "newbie.restaurant.steal.learning",
+      "section": "newbieGuide",
+      "text": "学习已经开始！每次最多学24小时，一道菜学满后，还会<color=#ff6600>自动学下一道</color>能学的菜～"
+    },
+    {
+      "text_key": "newbie.restaurant.steal.home",
+      "section": "newbieGuide",
+      "text": "点击<color=#ff6600>【回家】</color>返回自己餐厅"
+    },
+    {
+      "text_key": "newbie.restaurant.steal.progress",
+      "section": "newbieGuide",
+      "text": "第一道菜已经学完了，让我们来看看吧"
+    },
+    {
+      "text_key": "newbie.restaurant.steal.menu",
+      "section": "newbieGuide",
+      "text": "点击<color=#ff6600>【菜单】</color>"
+    },
+    {
+      "text_key": "newbie.restaurant.steal.recipes",
+      "section": "newbieGuide",
+      "text": "点击<color=#ff6600>【菜谱】</color>，查看学习进度"
+    },
+    {
+      "text_key": "newbie.restaurant.steal.recall",
+      "section": "newbieGuide",
+      "text": "学满的菜要<color=#ff6600>【召回】</color>后才能上架售卖。"
+    },
+    {
+      "text_key": "newbie.restaurant.steal.dex",
+      "section": "newbieGuide",
+      "text": "<color=#ff6600>【召回】结算</color>后还能<color=#ff6600>点亮图鉴</color>、<color=#ff6600>积累图鉴分</color>哦～"
+    },
+    {
+      "text_key": "newbie.restaurant.steal.reminder",
+      "section": "newbieGuide",
+      "text": "<color=#ff6600>被赶走</color>会损失部分<color=#ff6600>学习进度</color>，记得及时<color=#ff6600>【召回】</color>，把学习成果带回家哦～"
+    },
+    {
+      "text_key": "newbie.restaurant.evict.visitor",
+      "section": "newbieGuide",
+      "text": "有好友来偷师啦！"
+    },
+    {
+      "text_key": "newbie.restaurant.evict.protection",
+      "section": "newbieGuide",
+      "text": "<color=#ff6600>12小时</color>偷师保护期结束后，点<color=#ff6600>【赶走TA】</color>，就能获得金币哦～"
+    },
+    {
+      "text_key": "newbie.restaurant.evict.expose",
+      "section": "newbieGuide",
+      "text": "发现好友家有人偷师，帮忙<color=#ff6600>【揭发】</color>能赚取金币哦～"
+    },
+    {
+      "text_key": "dishMenuStudyDurationMinuteSecond",
+      "section": "steal",
+      "text": "{0}分{1}秒"
+    },
+    {
+      "text_key": "dishMenuStudyCardWaitingSettlement",
+      "section": "steal",
+      "text": "等待召回结算"
     }
   ]
 }

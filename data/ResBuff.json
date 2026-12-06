@@ -2,9 +2,9 @@
   "name": "ResBuff",
   "group": "business",
   "header": {
-    "contentHash": "47804b570ebc09df12390d5fa9c0af93",
+    "contentHash": "7f090adb12341412d460e0a5e043e060",
     "rowCount": 14,
-    "bodyLength": 819
+    "bodyLength": 814
   },
   "rows": [
     {
@@ -142,11 +142,11 @@
     },
     {
       "buff_id": 120003,
-      "name": "图鉴收集奖励",
+      "name": "金币加成1%",
       "effects": [
         {
           "effect_id": 1,
-          "value": "300"
+          "value": "100"
         }
       ]
     }

@@ -2,9 +2,9 @@
   "name": "ResLevel",
   "group": "business",
   "header": {
-    "contentHash": "f26ddd3f90b15fea049e6ef101c93788",
+    "contentHash": "26b399278c57e9c57ecc46d5e0ede864",
     "rowCount": 50,
-    "bodyLength": 24182
+    "bodyLength": 24181
   },
   "rows": [
     {
@@ -1123,7 +1123,7 @@
       "upgrade_cost_coin": "52000",
       "hire_capacity": 4,
       "shelf_portion_max": 1500,
-      "steal_reward_bp": 114,
+      "steal_reward_bp": 113,
       "foodie_portions": 77,
       "spawn_interval_ms": 5900,
       "waiter_move_ms_per_cell": 830,
@@ -1180,7 +1180,7 @@
       "upgrade_cost_coin": "66000",
       "hire_capacity": 4,
       "shelf_portion_max": 2000,
-      "steal_reward_bp": 128,
+      "steal_reward_bp": 127,
       "foodie_portions": 80,
       "spawn_interval_ms": 5700,
       "waiter_move_ms_per_cell": 820,
@@ -1234,10 +1234,10 @@
     {
       "level": 23,
       "required_experience": "190000",
-      "upgrade_cost_coin": "81000",
+      "upgrade_cost_coin": "80000",
       "hire_capacity": 4,
       "shelf_portion_max": 2000,
-      "steal_reward_bp": 130,
+      "steal_reward_bp": 128,
       "foodie_portions": 82,
       "spawn_interval_ms": 5600,
       "waiter_move_ms_per_cell": 810,
@@ -1275,7 +1275,7 @@
           ]
         }
       ],
-      "hire_price_base": "8300",
+      "hire_price_base": "8100",
       "foodie_portions_list": [
         107,
         642,
@@ -1351,7 +1351,7 @@
       "upgrade_cost_coin": "110000",
       "hire_capacity": 5,
       "shelf_portion_max": 2500,
-      "steal_reward_bp": 140,
+      "steal_reward_bp": 143,
       "foodie_portions": 87,
       "spawn_interval_ms": 5300,
       "waiter_move_ms_per_cell": 790,
@@ -1405,10 +1405,10 @@
     {
       "level": 26,
       "required_experience": "300000",
-      "upgrade_cost_coin": "130000",
+      "upgrade_cost_coin": "140000",
       "hire_capacity": 5,
       "shelf_portion_max": 2500,
-      "steal_reward_bp": 142,
+      "steal_reward_bp": 148,
       "foodie_portions": 90,
       "spawn_interval_ms": 5200,
       "waiter_move_ms_per_cell": 780,
@@ -1462,10 +1462,10 @@
     {
       "level": 27,
       "required_experience": "340000",
-      "upgrade_cost_coin": "150000",
+      "upgrade_cost_coin": "160000",
       "hire_capacity": 5,
       "shelf_portion_max": 3000,
-      "steal_reward_bp": 144,
+      "steal_reward_bp": 152,
       "foodie_portions": 92,
       "spawn_interval_ms": 5100,
       "waiter_move_ms_per_cell": 770,
@@ -1519,10 +1519,10 @@
     {
       "level": 28,
       "required_experience": "390000",
-      "upgrade_cost_coin": "170000",
+      "upgrade_cost_coin": "180000",
       "hire_capacity": 5,
       "shelf_portion_max": 3000,
-      "steal_reward_bp": 153,
+      "steal_reward_bp": 162,
       "foodie_portions": 95,
       "spawn_interval_ms": 5000,
       "waiter_move_ms_per_cell": 760,
@@ -1560,7 +1560,7 @@
           ]
         }
       ],
-      "hire_price_base": "18000",
+      "hire_price_base": "19000",
       "foodie_portions_list": [
         120,
         720,
@@ -1576,10 +1576,10 @@
     {
       "level": 29,
       "required_experience": "440000",
-      "upgrade_cost_coin": "200000",
+      "upgrade_cost_coin": "210000",
       "hire_capacity": 5,
       "shelf_portion_max": 3500,
-      "steal_reward_bp": 155,
+      "steal_reward_bp": 163,
       "foodie_portions": 97,
       "spawn_interval_ms": 4900,
       "waiter_move_ms_per_cell": 750,
@@ -1617,7 +1617,7 @@
           ]
         }
       ],
-      "hire_price_base": "20000",
+      "hire_price_base": "21000",
       "foodie_portions_list": [
         122,
         732,
@@ -1633,10 +1633,10 @@
     {
       "level": 30,
       "required_experience": "500000",
-      "upgrade_cost_coin": "240000",
+      "upgrade_cost_coin": "250000",
       "hire_capacity": 6,
       "shelf_portion_max": 3500,
-      "steal_reward_bp": 164,
+      "steal_reward_bp": 170,
       "foodie_portions": 100,
       "spawn_interval_ms": 4800,
       "waiter_move_ms_per_cell": 740,
@@ -1674,7 +1674,7 @@
           ]
         }
       ],
-      "hire_price_base": "23000",
+      "hire_price_base": "25000",
       "foodie_portions_list": [
         125,
         750,
@@ -1690,10 +1690,10 @@
     {
       "level": 31,
       "required_experience": "550000",
-      "upgrade_cost_coin": "280000",
+      "upgrade_cost_coin": "290000",
       "hire_capacity": 6,
       "shelf_portion_max": 3500,
-      "steal_reward_bp": 189,
+      "steal_reward_bp": 197,
       "foodie_portions": 102,
       "spawn_interval_ms": 4700,
       "waiter_move_ms_per_cell": 730,
@@ -1747,10 +1747,10 @@
     {
       "level": 32,
       "required_experience": "650000",
-      "upgrade_cost_coin": "320000",
+      "upgrade_cost_coin": "330000",
       "hire_capacity": 6,
       "shelf_portion_max": 4000,
-      "steal_reward_bp": 192,
+      "steal_reward_bp": 200,
       "foodie_portions": 105,
       "spawn_interval_ms": 4600,
       "waiter_move_ms_per_cell": 720,
@@ -1804,10 +1804,10 @@
     {
       "level": 33,
       "required_experience": "700000",
-      "upgrade_cost_coin": "360000",
+      "upgrade_cost_coin": "380000",
       "hire_capacity": 6,
       "shelf_portion_max": 4000,
-      "steal_reward_bp": 196,
+      "steal_reward_bp": 204,
       "foodie_portions": 107,
       "spawn_interval_ms": 4500,
       "waiter_move_ms_per_cell": 710,
@@ -1845,7 +1845,7 @@
           ]
         }
       ],
-      "hire_price_base": "37000",
+      "hire_price_base": "39000",
       "foodie_portions_list": [
         132,
         792,
@@ -1861,10 +1861,10 @@
     {
       "level": 34,
       "required_experience": "750000",
-      "upgrade_cost_coin": "390000",
+      "upgrade_cost_coin": "410000",
       "hire_capacity": 6,
       "shelf_portion_max": 4500,
-      "steal_reward_bp": 200,
+      "steal_reward_bp": 213,
       "foodie_portions": 110,
       "spawn_interval_ms": 4400,
       "waiter_move_ms_per_cell": 700,
@@ -1902,7 +1902,7 @@
           ]
         }
       ],
-      "hire_price_base": "42000",
+      "hire_price_base": "44000",
       "foodie_portions_list": [
         135,
         810,
@@ -1918,10 +1918,10 @@
     {
       "level": 35,
       "required_experience": "870000",
-      "upgrade_cost_coin": "440000",
+      "upgrade_cost_coin": "470000",
       "hire_capacity": 7,
       "shelf_portion_max": 4500,
-      "steal_reward_bp": 210,
+      "steal_reward_bp": 224,
       "foodie_portions": 112,
       "spawn_interval_ms": 4400,
       "waiter_move_ms_per_cell": 690,
@@ -1959,7 +1959,7 @@
           ]
         }
       ],
-      "hire_price_base": "45000",
+      "hire_price_base": "48000",
       "foodie_portions_list": [
         137,
         822,
@@ -1975,10 +1975,10 @@
     {
       "level": 36,
       "required_experience": "930000",
-      "upgrade_cost_coin": "500000",
+      "upgrade_cost_coin": "530000",
       "hire_capacity": 7,
       "shelf_portion_max": 4500,
-      "steal_reward_bp": 214,
+      "steal_reward_bp": 228,
       "foodie_portions": 115,
       "spawn_interval_ms": 4300,
       "waiter_move_ms_per_cell": 680,
@@ -2016,7 +2016,7 @@
           ]
         }
       ],
-      "hire_price_base": "51000",
+      "hire_price_base": "54000",
       "foodie_portions_list": [
         140,
         840,
@@ -2032,10 +2032,10 @@
     {
       "level": 37,
       "required_experience": "990000",
-      "upgrade_cost_coin": "540000",
+      "upgrade_cost_coin": "560000",
       "hire_capacity": 7,
       "shelf_portion_max": 5000,
-      "steal_reward_bp": 225,
+      "steal_reward_bp": 232,
       "foodie_portions": 117,
       "spawn_interval_ms": 4200,
       "waiter_move_ms_per_cell": 670,
@@ -2073,7 +2073,7 @@
           ]
         }
       ],
-      "hire_price_base": "58000",
+      "hire_price_base": "61000",
       "foodie_portions_list": [
         142,
         852,
@@ -2089,10 +2089,10 @@
     {
       "level": 38,
       "required_experience": "1130000",
-      "upgrade_cost_coin": "600000",
+      "upgrade_cost_coin": "620000",
       "hire_capacity": 7,
       "shelf_portion_max": 5000,
-      "steal_reward_bp": 229,
+      "steal_reward_bp": 241,
       "foodie_portions": 120,
       "spawn_interval_ms": 4100,
       "waiter_move_ms_per_cell": 660,
@@ -2130,7 +2130,7 @@
           ]
         }
       ],
-      "hire_price_base": "62000",
+      "hire_price_base": "64000",
       "foodie_portions_list": [
         145,
         870,
@@ -2146,10 +2146,10 @@
     {
       "level": 39,
       "required_experience": "1200000",
-      "upgrade_cost_coin": "660000",
+      "upgrade_cost_coin": "690000",
       "hire_capacity": 7,
       "shelf_portion_max": 5500,
-      "steal_reward_bp": 233,
+      "steal_reward_bp": 245,
       "foodie_portions": 122,
       "spawn_interval_ms": 4100,
       "waiter_move_ms_per_cell": 660,
@@ -2187,7 +2187,7 @@
           ]
         }
       ],
-      "hire_price_base": "68000",
+      "hire_price_base": "71000",
       "foodie_portions_list": [
         147,
         882,
@@ -2203,10 +2203,10 @@
     {
       "level": 40,
       "required_experience": "1270000",
-      "upgrade_cost_coin": "780000",
+      "upgrade_cost_coin": "820000",
       "hire_capacity": 8,
       "shelf_portion_max": 5500,
-      "steal_reward_bp": 265,
+      "steal_reward_bp": 277,
       "foodie_portions": 125,
       "spawn_interval_ms": 4000,
       "waiter_move_ms_per_cell": 650,
@@ -2244,7 +2244,7 @@
           ]
         }
       ],
-      "hire_price_base": "77000",
+      "hire_price_base": "79000",
       "foodie_portions_list": [
         150,
         900,
@@ -2260,10 +2260,10 @@
     {
       "level": 41,
       "required_experience": "1440000",
-      "upgrade_cost_coin": "840000",
+      "upgrade_cost_coin": "870000",
       "hire_capacity": 8,
       "shelf_portion_max": 5500,
-      "steal_reward_bp": 269,
+      "steal_reward_bp": 282,
       "foodie_portions": 127,
       "spawn_interval_ms": 3900,
       "waiter_move_ms_per_cell": 640,
@@ -2301,7 +2301,7 @@
           ]
         }
       ],
-      "hire_price_base": "91000",
+      "hire_price_base": "95000",
       "foodie_portions_list": [
         152,
         912,
@@ -2317,10 +2317,10 @@
     {
       "level": 42,
       "required_experience": "1520000",
-      "upgrade_cost_coin": "920000",
+      "upgrade_cost_coin": "960000",
       "hire_capacity": 8,
       "shelf_portion_max": 6000,
-      "steal_reward_bp": 273,
+      "steal_reward_bp": 286,
       "foodie_portions": 130,
       "spawn_interval_ms": 3900,
       "waiter_move_ms_per_cell": 630,
@@ -2358,7 +2358,7 @@
           ]
         }
       ],
-      "hire_price_base": "97000",
+      "hire_price_base": "100000",
       "foodie_portions_list": [
         155,
         930,
@@ -2374,10 +2374,10 @@
     {
       "level": 43,
       "required_experience": "1600000",
-      "upgrade_cost_coin": "990000",
+      "upgrade_cost_coin": "1000000",
       "hire_capacity": 8,
       "shelf_portion_max": 6000,
-      "steal_reward_bp": 278,
+      "steal_reward_bp": 296,
       "foodie_portions": 132,
       "spawn_interval_ms": 3800,
       "waiter_move_ms_per_cell": 630,
@@ -2434,7 +2434,7 @@
       "upgrade_cost_coin": "1100000",
       "hire_capacity": 8,
       "shelf_portion_max": 6500,
-      "steal_reward_bp": 290,
+      "steal_reward_bp": 301,
       "foodie_portions": 135,
       "spawn_interval_ms": 3800,
       "waiter_move_ms_per_cell": 620,
@@ -2472,7 +2472,7 @@
           ]
         }
       ],
-      "hire_price_base": "110000",
+      "hire_price_base": "120000",
       "foodie_portions_list": [
         160,
         960,
@@ -2491,7 +2491,7 @@
       "upgrade_cost_coin": "1200000",
       "hire_capacity": 8,
       "shelf_portion_max": 6500,
-      "steal_reward_bp": 295,
+      "steal_reward_bp": 306,
       "foodie_portions": 137,
       "spawn_interval_ms": 3700,
       "waiter_move_ms_per_cell": 610,
@@ -2529,7 +2529,7 @@
           ]
         }
       ],
-      "hire_price_base": "120000",
+      "hire_price_base": "130000",
       "foodie_portions_list": [
         162,
         972,
@@ -2548,7 +2548,7 @@
       "upgrade_cost_coin": "1300000",
       "hire_capacity": 8,
       "shelf_portion_max": 7000,
-      "steal_reward_bp": 299,
+      "steal_reward_bp": 311,
       "foodie_portions": 140,
       "spawn_interval_ms": 3600,
       "waiter_move_ms_per_cell": 610,
@@ -2586,7 +2586,7 @@
           ]
         }
       ],
-      "hire_price_base": "130000",
+      "hire_price_base": "140000",
       "foodie_portions_list": [
         165,
         990,
@@ -2602,10 +2602,10 @@
     {
       "level": 47,
       "required_experience": "2190000",
-      "upgrade_cost_coin": "1300000",
+      "upgrade_cost_coin": "1400000",
       "hire_capacity": 8,
       "shelf_portion_max": 7000,
-      "steal_reward_bp": 304,
+      "steal_reward_bp": 316,
       "foodie_portions": 142,
       "spawn_interval_ms": 3600,
       "waiter_move_ms_per_cell": 600,
@@ -2643,7 +2643,7 @@
           ]
         }
       ],
-      "hire_price_base": "140000",
+      "hire_price_base": "150000",
       "foodie_portions_list": [
         167,
         1002,
@@ -2659,10 +2659,10 @@
     {
       "level": 48,
       "required_experience": "2290000",
-      "upgrade_cost_coin": "1400000",
+      "upgrade_cost_coin": "1500000",
       "hire_capacity": 8,
       "shelf_portion_max": 7500,
-      "steal_reward_bp": 308,
+      "steal_reward_bp": 325,
       "foodie_portions": 145,
       "spawn_interval_ms": 3500,
       "waiter_move_ms_per_cell": 590,
@@ -2716,10 +2716,10 @@
     {
       "level": 49,
       "required_experience": "2390000",
-      "upgrade_cost_coin": "1500000",
+      "upgrade_cost_coin": "1600000",
       "hire_capacity": 8,
       "shelf_portion_max": 7500,
-      "steal_reward_bp": 313,
+      "steal_reward_bp": 331,
       "foodie_portions": 147,
       "spawn_interval_ms": 3500,
       "waiter_move_ms_per_cell": 590,
@@ -2773,10 +2773,10 @@
     {
       "level": 50,
       "required_experience": "2650000",
-      "upgrade_cost_coin": "1800000",
+      "upgrade_cost_coin": "1900000",
       "hire_capacity": 9,
       "shelf_portion_max": 7500,
-      "steal_reward_bp": 355,
+      "steal_reward_bp": 374,
       "foodie_portions": 150,
       "spawn_interval_ms": 3400,
       "waiter_move_ms_per_cell": 580,
@@ -2814,7 +2814,7 @@
           ]
         }
       ],
-      "hire_price_base": "150000",
+      "hire_price_base": "160000",
       "foodie_portions_list": [
         175,
         1050,

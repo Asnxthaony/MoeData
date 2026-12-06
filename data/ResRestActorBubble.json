@@ -2,7 +2,7 @@
   "name": "ResRestActorBubble",
   "group": "business",
   "header": {
-    "contentHash": "66c9809b6e1befde35d232680b01f2b1",
+    "contentHash": "52cb48de5d020edb548bf12c95bfe9cc",
     "rowCount": 261,
     "bodyLength": 46373
   },
@@ -4409,7 +4409,7 @@
       "weight": 1,
       "trigger_probability": 0.5,
       "display_mode": "timed",
-      "duration": 2,
+      "duration": 4,
       "priority": 2,
       "enabled": true
     },
@@ -4425,7 +4425,7 @@
       "weight": 1,
       "trigger_probability": 0.5,
       "display_mode": "timed",
-      "duration": 2,
+      "duration": 4,
       "priority": 2,
       "enabled": true
     },
@@ -4441,7 +4441,7 @@
       "weight": 1,
       "trigger_probability": 0.5,
       "display_mode": "timed",
-      "duration": 2,
+      "duration": 4,
       "priority": 2,
       "enabled": true
     },
@@ -4457,7 +4457,7 @@
       "weight": 1,
       "trigger_probability": 0.5,
       "display_mode": "timed",
-      "duration": 2,
+      "duration": 4,
       "priority": 2,
       "enabled": true
     },
@@ -4473,7 +4473,7 @@
       "weight": 1,
       "trigger_probability": 0.5,
       "display_mode": "timed",
-      "duration": 2,
+      "duration": 4,
       "priority": 2,
       "enabled": true
     },
@@ -4489,7 +4489,7 @@
       "weight": 1,
       "trigger_probability": 0.5,
       "display_mode": "timed",
-      "duration": 2,
+      "duration": 4,
       "priority": 2,
       "enabled": true
     },
@@ -4505,7 +4505,7 @@
       "weight": 1,
       "trigger_probability": 0.5,
       "display_mode": "timed",
-      "duration": 2,
+      "duration": 4,
       "priority": 2,
       "enabled": true
     },

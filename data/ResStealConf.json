@@ -2,14 +2,14 @@
   "name": "ResStealConf",
   "group": "business",
   "header": {
-    "contentHash": "67b1be4784b3c7913d348843dc3f634a",
+    "contentHash": "e47a8ec521e8a7d3f216cbf2134fb139",
     "rowCount": 1,
-    "bodyLength": 26
+    "bodyLength": 25
   },
   "rows": [
     {
       "id": 1,
-      "recall_protect_sec": 600,
+      "recall_protect_sec": 1,
       "evict_protect_sec": 43200,
       "stay_limit_sec": 86400,
       "seats": 3,
