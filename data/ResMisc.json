@@ -2,7 +2,7 @@
   "name": "ResMisc",
   "group": "business",
   "header": {
-    "contentHash": "cedb7d92162ec61c9793ad0edef3dee0",
+    "contentHash": "b5f4f41d14376cef8921dd84d0097014",
     "rowCount": 69,
     "bodyLength": 3015
   },
@@ -140,7 +140,7 @@
     {
       "key": "steal.daily_expose_limit",
       "type": "int",
-      "value": "20"
+      "value": "10"
     },
     {
       "key": "settings_business_preview_countdown_minutes",
@@ -350,7 +350,7 @@
     {
       "key": "restaurantMaxLevel",
       "type": "int",
-      "value": "50"
+      "value": "80"
     }
   ]
 }

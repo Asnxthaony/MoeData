@@ -2,9 +2,9 @@
   "name": "ResItem",
   "group": "business",
   "header": {
-    "contentHash": "111dc7ecf5852656409f2b879d9efdab",
+    "contentHash": "e386411e824a970c96d52004b972fc27",
     "rowCount": 272,
-    "bodyLength": 22719
+    "bodyLength": 22768
   },
   "rows": [
     {
@@ -702,7 +702,7 @@
       ],
       "icon": "common/texture/ct-item-foodie-normal",
       "quality": 3,
-      "desc": "新菜都想尝一口，是个好奇宝宝。"
+      "desc": "一次吃下大量菜品，为餐厅赚取金币和经验。"
     },
     {
       "item_id": 1060001,
@@ -769,7 +769,7 @@
       ],
       "icon": "common/texture/ct-item-foodie-rare",
       "quality": 4,
-      "desc": "懂吃又会吃，招牌菜一个不落。"
+      "desc": "一次吃下巨量菜品，为餐厅赚取金币和经验。"
     },
     {
       "item_id": 990105,
@@ -780,7 +780,7 @@
       ],
       "icon": "common/texture/ct-item-foodie-treasure",
       "quality": 5,
-      "desc": "店里好菜全都不放过，吃遍全场。"
+      "desc": "一次吃下海量菜品，为餐厅赚取金币和经验。"
     },
     {
       "item_id": 1060003,
@@ -1785,7 +1785,7 @@
     },
     {
       "item_id": 1070019,
-      "max_count": "1",
+      "max_count": "9999",
       "name": "布丁出餐台",
       "quality": 1,
       "desc": "布丁色的出餐台，可爱又实用。"

@@ -2,9 +2,9 @@
   "name": "ResRestDecorLevel",
   "group": "business",
   "header": {
-    "contentHash": "f1f43684bcf0737debca1f941f51662e",
-    "rowCount": 14,
-    "bodyLength": 1277
+    "contentHash": "b9eb6a6b2347f3916567d6ec7e9bcd66",
+    "rowCount": 23,
+    "bodyLength": 2161
   },
   "rows": [
     {
@@ -225,6 +225,159 @@
           "params": [
             1100,
             1150
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        }
+      ],
+      "direct_upgrade_coin_factor": 1
+    },
+    {
+      "level": 14,
+      "required_decoration_value": "55000000",
+      "meal_capacity": 1200,
+      "effects": [
+        {
+          "text": "吃货饭量",
+          "params": [
+            1150,
+            1200
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        }
+      ],
+      "direct_upgrade_coin_factor": 1
+    },
+    {
+      "level": 15,
+      "required_decoration_value": "71000000",
+      "meal_capacity": 1250,
+      "effects": [
+        {
+          "text": "吃货饭量",
+          "params": [
+            1200,
+            1250
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        }
+      ],
+      "direct_upgrade_coin_factor": 1
+    },
+    {
+      "level": 16,
+      "required_decoration_value": "98000000",
+      "meal_capacity": 1300,
+      "effects": [
+        {
+          "text": "吃货饭量",
+          "params": [
+            1250,
+            1300
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        }
+      ],
+      "direct_upgrade_coin_factor": 1
+    },
+    {
+      "level": 17,
+      "required_decoration_value": "130000000",
+      "meal_capacity": 1350,
+      "effects": [
+        {
+          "text": "吃货饭量",
+          "params": [
+            1300,
+            1350
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        }
+      ],
+      "direct_upgrade_coin_factor": 1
+    },
+    {
+      "level": 18,
+      "required_decoration_value": "150000000",
+      "meal_capacity": 1400,
+      "effects": [
+        {
+          "text": "吃货饭量",
+          "params": [
+            1350,
+            1400
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        }
+      ],
+      "direct_upgrade_coin_factor": 1
+    },
+    {
+      "level": 19,
+      "required_decoration_value": "200000000",
+      "meal_capacity": 1450,
+      "effects": [
+        {
+          "text": "吃货饭量",
+          "params": [
+            1400,
+            1450
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        }
+      ],
+      "direct_upgrade_coin_factor": 1
+    },
+    {
+      "level": 20,
+      "required_decoration_value": "240000000",
+      "meal_capacity": 1500,
+      "effects": [
+        {
+          "text": "吃货饭量",
+          "params": [
+            1450,
+            1500
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        }
+      ],
+      "direct_upgrade_coin_factor": 1
+    },
+    {
+      "level": 21,
+      "required_decoration_value": "280000000",
+      "meal_capacity": 1530,
+      "effects": [
+        {
+          "text": "吃货饭量",
+          "params": [
+            1500,
+            1530
+          ],
+          "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
+          "type": "effect"
+        }
+      ],
+      "direct_upgrade_coin_factor": 1
+    },
+    {
+      "level": 22,
+      "required_decoration_value": "340000000",
+      "meal_capacity": 1560,
+      "effects": [
+        {
+          "text": "吃货饭量",
+          "params": [
+            1530,
+            1560
           ],
           "icon_path": "ui/talent-market/texture/tm-avatar-beginner",
           "type": "effect"

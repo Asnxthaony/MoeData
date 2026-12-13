@@ -2,9 +2,9 @@
   "name": "ResAvatarClientConf",
   "group": "business",
   "header": {
-    "contentHash": "c206f5a52bd9ed110351574bdcf41af8",
+    "contentHash": "d73632fad20287d85e769de4c258120b",
     "rowCount": 1,
-    "bodyLength": 205
+    "bodyLength": 207
   },
   "rows": [
     {
@@ -45,6 +45,7 @@
           ],
           "outdoor_area": {
             "depth_cells": 2,
+            "door_clearance_cells": 1,
             "wall_clearance_px": 30,
             "min_length_cells": 1
           }

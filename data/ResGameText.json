@@ -2,9 +2,9 @@
   "name": "ResGameText",
   "group": "bootstrap",
   "header": {
-    "contentHash": "ac2c6b33bec7a9cbb29885a61f9a1e51",
-    "rowCount": 1086,
-    "bodyLength": 156329
+    "contentHash": "33600891ea1598cef537fb7d7deaaed7",
+    "rowCount": 1104,
+    "bodyLength": 157752
   },
   "rows": [
     {
@@ -2710,7 +2710,7 @@
     {
       "text_key": "staffHelpContent",
       "section": "staffServer",
-      "text": "1. 开局自带 1 名厨师和 1 名服务员，永久在岗、不占雇员位，也不能解雇。<br/>2. 餐厅每升 5 级多一个雇员位，最多 9 个。<br/>3. 到人才市场可雇系统雇员或好友：系统雇员没有加成，好友雇员按他的餐厅星级提供金币加成。<br/>4. 合同为 24 小时，到期后员工会留下但不再干活、仍占雇员位，记得续约或解雇。<br/>5. 解雇会按未用完的时间退还金币。<br/>6. 厨师和服务员可随时免费换岗，支持一键雇佣与一键续约。<br/>7. 同一好友最多同时被 7 家雇佣，到期未续约的可能被别人雇走。"
+      "text": "1. 开局自带 1 名厨师和 1 名服务员，永久在岗、不占雇员位，也不能解雇。<br/>2. 提升餐厅等级可逐步解锁雇员位，最多 10 个。<br/>3. 到人才市场可雇系统雇员或好友：系统雇员没有加成，好友雇员按他的餐厅星级提供金币加成。<br/>4. 合同为 24 小时，到期后员工会留下但不再干活、仍占雇员位，记得续约或解雇。<br/>5. 解雇会按未用完的时间退还金币。<br/>6. 厨师和服务员可随时免费换岗，支持一键雇佣与一键续约。<br/>7. 同一好友最多同时被 7 家雇佣，到期未续约的可能被别人雇走。"
     },
     {
       "text_key": "staffHelpOk",
@@ -3525,7 +3525,7 @@
     {
       "text_key": "decorationValueHelp",
       "section": "decoration",
-      "text": "装修价值是累计值，会随餐厅装修布局而变化，升级不会消耗已有的装修价值"
+      "text": "放置的家具价格+扩建投入=装修价值"
     },
     {
       "text_key": "loadingTitle",
@@ -3636,6 +3636,11 @@
       "text_key": "ordinaryFoodieTotalStockShort",
       "section": "foodie",
       "text": "目前的菜不够吃哦，请先提升餐厅等级，增加最大备菜量"
+    },
+    {
+      "text_key": "ordinaryFoodieDecorUpgradeConfirm",
+      "section": "foodie",
+      "text": "装修档次升级后，吃货饭量变大，<br/>建议先升级装修档次"
     },
     {
       "text_key": "timeDurationHourMinute",
@@ -4555,7 +4560,7 @@
     {
       "text_key": "newbie.restaurant.r23",
       "section": "newbieGuide",
-      "text": "现在，把餐厅<color=#ff6600>装修</color>一下吧！"
+      "text": "客人越来越多啦~给餐厅<color=#ff6600>加张桌子</color>吧！"
     },
     {
       "text_key": "newbie.restaurant.r24",
@@ -5436,6 +5441,91 @@
       "text_key": "dishMenuStudyCardWaitingSettlement",
       "section": "steal",
       "text": "等待召回结算"
+    },
+    {
+      "text_key": "stealDishLearnedToast",
+      "section": "steal",
+      "text": "{0}已学完，可召回结算或继续偷师"
+    },
+    {
+      "text_key": "StealHelp_Unable",
+      "section": "steal",
+      "text": "只能偷学好友的主营菜，且不能越级学习，不能连续在同一个好友家学习。"
+    },
+    {
+      "text_key": "StealHelp_Host",
+      "section": "steal",
+      "text": "当前菜学完会自动学习下一道菜，学满24h会自动召回，期间被赶走会扣除一半学习时间对应的进度。"
+    },
+    {
+      "text_key": "StealHelp_Guest",
+      "section": "steal",
+      "text": "对方学满12小时可驱赶或揭发，揭发满5人即赶走，揭发或驱赶能获得金币"
+    },
+    {
+      "text_key": "bootErrorCategoryNetwork",
+      "section": "boot",
+      "text": "网络异常，请重试"
+    },
+    {
+      "text_key": "bootErrorCategoryServerBusy",
+      "section": "boot",
+      "text": "服务器繁忙，请稍后再试"
+    },
+    {
+      "text_key": "bootErrorCategoryVersion",
+      "section": "boot",
+      "text": "版本过低，请重启游戏更新"
+    },
+    {
+      "text_key": "bootErrorCategoryGeneric",
+      "section": "boot",
+      "text": "加载失败，请重试"
+    },
+    {
+      "text_key": "bootErrorSourceServer",
+      "section": "boot",
+      "text": "服务器"
+    },
+    {
+      "text_key": "bootErrorSourceNetwork",
+      "section": "boot",
+      "text": "网络"
+    },
+    {
+      "text_key": "bootErrorSourceCdn",
+      "section": "boot",
+      "text": "CDN"
+    },
+    {
+      "text_key": "bootErrorSourceConfig",
+      "section": "boot",
+      "text": "客户端·配置"
+    },
+    {
+      "text_key": "bootErrorSourceResource",
+      "section": "boot",
+      "text": "客户端·资源"
+    },
+    {
+      "text_key": "bootErrorSourceCode",
+      "section": "boot",
+      "text": "客户端·代码"
+    },
+    {
+      "text_key": "decorationLevelDirectUpgradeConfirm",
+      "section": "decoration",
+      "text": "确认是否消耗{0}，将装修档次从{1}级提升到{2}级。"
+    },
+    {
+      "text_key": "newbie.restaurant.r22",
+      "section": "newbieGuide",
+      "text": "把餐厅<color=#ff6600>装修</color>一下吧！"
+    },
+    {
+      "text_key": "recordMoochInterceptedAction",
+      "section": "friend",
+      "text": "来过，蹭饭被{0}拦下"
     }
   ]
 }

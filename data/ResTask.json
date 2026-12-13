@@ -2,9 +2,9 @@
   "name": "ResTask",
   "group": "business",
   "header": {
-    "contentHash": "9e2a560b7b7adb1ca5e14157c3673d28",
-    "rowCount": 181,
-    "bodyLength": 16882
+    "contentHash": "d6810c4663b562f6ceefa51c616d0b7a",
+    "rowCount": 271,
+    "bodyLength": 25788
   },
   "rows": [
     {
@@ -1558,7 +1558,7 @@
       "desc": "餐厅星级达到1星",
       "sort": 242,
       "share_multiplier": 3,
-      "jump_id": 16
+      "jump_id": 21
     },
     {
       "task_id": 1043,
@@ -2611,7 +2611,7 @@
       "desc": "餐厅星级达到2星",
       "sort": 274,
       "share_multiplier": 3,
-      "jump_id": 16
+      "jump_id": 21
     },
     {
       "task_id": 1075,
@@ -5613,6 +5613,2976 @@
       "name": "赚取金币",
       "desc": "赚取金币",
       "sort": 365,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1166,
+      "group": 2,
+      "cond_type": 1,
+      "target": "51",
+      "prev_task": 1165,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "130000"
+        },
+        {
+          "kind": 3,
+          "count": "18000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到51级",
+      "desc": "餐厅达到51级",
+      "sort": 366,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1167,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 51,
+      "target": "1",
+      "prev_task": 1166,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "130000"
+        },
+        {
+          "kind": 3,
+          "count": "18000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖51级菜肴",
+      "desc": "售卖51级菜肴",
+      "sort": 367,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1168,
+      "group": 2,
+      "cond_type": 4,
+      "target": "1700000",
+      "prev_task": 1167,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "130000"
+        },
+        {
+          "kind": 3,
+          "count": "18000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 368,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1169,
+      "group": 2,
+      "cond_type": 1,
+      "target": "52",
+      "prev_task": 1168,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "140000"
+        },
+        {
+          "kind": 3,
+          "count": "20000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到52级",
+      "desc": "餐厅达到52级",
+      "sort": 369,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1170,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 52,
+      "target": "1",
+      "prev_task": 1169,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "140000"
+        },
+        {
+          "kind": 3,
+          "count": "20000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖52级菜肴",
+      "desc": "售卖52级菜肴",
+      "sort": 370,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1171,
+      "group": 2,
+      "cond_type": 4,
+      "target": "1700000",
+      "prev_task": 1170,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "140000"
+        },
+        {
+          "kind": 3,
+          "count": "20000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 371,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1172,
+      "group": 2,
+      "cond_type": 1,
+      "target": "53",
+      "prev_task": 1171,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "150000"
+        },
+        {
+          "kind": 3,
+          "count": "21000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到53级",
+      "desc": "餐厅达到53级",
+      "sort": 372,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1173,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 53,
+      "target": "1",
+      "prev_task": 1172,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "150000"
+        },
+        {
+          "kind": 3,
+          "count": "21000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖53级菜肴",
+      "desc": "售卖53级菜肴",
+      "sort": 373,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1174,
+      "group": 2,
+      "cond_type": 4,
+      "target": "1900000",
+      "prev_task": 1173,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "150000"
+        },
+        {
+          "kind": 3,
+          "count": "21000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 374,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1175,
+      "group": 2,
+      "cond_type": 1,
+      "target": "54",
+      "prev_task": 1174,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "160000"
+        },
+        {
+          "kind": 3,
+          "count": "22000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到54级",
+      "desc": "餐厅达到54级",
+      "sort": 375,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1176,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 54,
+      "target": "1",
+      "prev_task": 1175,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "160000"
+        },
+        {
+          "kind": 3,
+          "count": "22000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖54级菜肴",
+      "desc": "售卖54级菜肴",
+      "sort": 376,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1177,
+      "group": 2,
+      "cond_type": 4,
+      "target": "2000000",
+      "prev_task": 1176,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "160000"
+        },
+        {
+          "kind": 3,
+          "count": "22000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 377,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1178,
+      "group": 2,
+      "cond_type": 1,
+      "target": "55",
+      "prev_task": 1177,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "160000"
+        },
+        {
+          "kind": 3,
+          "count": "24000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到55级",
+      "desc": "餐厅达到55级",
+      "sort": 378,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1179,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 55,
+      "target": "1",
+      "prev_task": 1178,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "160000"
+        },
+        {
+          "kind": 3,
+          "count": "24000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖55级菜肴",
+      "desc": "售卖55级菜肴",
+      "sort": 379,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1180,
+      "group": 2,
+      "cond_type": 4,
+      "target": "2100000",
+      "prev_task": 1179,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "160000"
+        },
+        {
+          "kind": 3,
+          "count": "24000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 380,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1181,
+      "group": 2,
+      "cond_type": 1,
+      "target": "56",
+      "prev_task": 1180,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "180000"
+        },
+        {
+          "kind": 3,
+          "count": "25000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到56级",
+      "desc": "餐厅达到56级",
+      "sort": 381,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1182,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 56,
+      "target": "1",
+      "prev_task": 1181,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "180000"
+        },
+        {
+          "kind": 3,
+          "count": "25000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖56级菜肴",
+      "desc": "售卖56级菜肴",
+      "sort": 382,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1183,
+      "group": 2,
+      "cond_type": 4,
+      "target": "2300000",
+      "prev_task": 1182,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "180000"
+        },
+        {
+          "kind": 3,
+          "count": "25000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 383,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1184,
+      "group": 2,
+      "cond_type": 1,
+      "target": "57",
+      "prev_task": 1183,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "190000"
+        },
+        {
+          "kind": 3,
+          "count": "26000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到57级",
+      "desc": "餐厅达到57级",
+      "sort": 384,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1185,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 57,
+      "target": "1",
+      "prev_task": 1184,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "190000"
+        },
+        {
+          "kind": 3,
+          "count": "26000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖57级菜肴",
+      "desc": "售卖57级菜肴",
+      "sort": 385,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1186,
+      "group": 2,
+      "cond_type": 4,
+      "target": "2400000",
+      "prev_task": 1185,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "190000"
+        },
+        {
+          "kind": 3,
+          "count": "26000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 386,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1187,
+      "group": 2,
+      "cond_type": 1,
+      "target": "58",
+      "prev_task": 1186,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "200000"
+        },
+        {
+          "kind": 3,
+          "count": "28000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到58级",
+      "desc": "餐厅达到58级",
+      "sort": 387,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1188,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 58,
+      "target": "1",
+      "prev_task": 1187,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "200000"
+        },
+        {
+          "kind": 3,
+          "count": "28000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖58级菜肴",
+      "desc": "售卖58级菜肴",
+      "sort": 388,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1189,
+      "group": 2,
+      "cond_type": 4,
+      "target": "2500000",
+      "prev_task": 1188,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "200000"
+        },
+        {
+          "kind": 3,
+          "count": "28000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 389,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1190,
+      "group": 2,
+      "cond_type": 1,
+      "target": "59",
+      "prev_task": 1189,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "210000"
+        },
+        {
+          "kind": 3,
+          "count": "29000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到59级",
+      "desc": "餐厅达到59级",
+      "sort": 390,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1191,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 59,
+      "target": "1",
+      "prev_task": 1190,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "210000"
+        },
+        {
+          "kind": 3,
+          "count": "29000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖59级菜肴",
+      "desc": "售卖59级菜肴",
+      "sort": 391,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1192,
+      "group": 2,
+      "cond_type": 4,
+      "target": "2700000",
+      "prev_task": 1191,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "210000"
+        },
+        {
+          "kind": 3,
+          "count": "29000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 392,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1193,
+      "group": 2,
+      "cond_type": 1,
+      "target": "60",
+      "prev_task": 1192,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "230000"
+        },
+        {
+          "kind": 3,
+          "count": "30000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到60级",
+      "desc": "餐厅达到60级",
+      "sort": 393,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1194,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 60,
+      "target": "1",
+      "prev_task": 1193,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "230000"
+        },
+        {
+          "kind": 3,
+          "count": "30000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖60级菜肴",
+      "desc": "售卖60级菜肴",
+      "sort": 394,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1195,
+      "group": 2,
+      "cond_type": 4,
+      "target": "3000000",
+      "prev_task": 1194,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "230000"
+        },
+        {
+          "kind": 3,
+          "count": "30000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 395,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1196,
+      "group": 2,
+      "cond_type": 1,
+      "target": "61",
+      "prev_task": 1195,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "230000"
+        },
+        {
+          "kind": 3,
+          "count": "32000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到61级",
+      "desc": "餐厅达到61级",
+      "sort": 396,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1197,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 61,
+      "target": "1",
+      "prev_task": 1196,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "230000"
+        },
+        {
+          "kind": 3,
+          "count": "32000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖61级菜肴",
+      "desc": "售卖61级菜肴",
+      "sort": 397,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1198,
+      "group": 2,
+      "cond_type": 4,
+      "target": "3000000",
+      "prev_task": 1197,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "230000"
+        },
+        {
+          "kind": 3,
+          "count": "32000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 398,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1199,
+      "group": 2,
+      "cond_type": 1,
+      "target": "62",
+      "prev_task": 1198,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "250000"
+        },
+        {
+          "kind": 3,
+          "count": "33000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到62级",
+      "desc": "餐厅达到62级",
+      "sort": 399,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1200,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 62,
+      "target": "1",
+      "prev_task": 1199,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "250000"
+        },
+        {
+          "kind": 3,
+          "count": "33000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖62级菜肴",
+      "desc": "售卖62级菜肴",
+      "sort": 400,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1201,
+      "group": 2,
+      "cond_type": 4,
+      "target": "3200000",
+      "prev_task": 1200,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "250000"
+        },
+        {
+          "kind": 3,
+          "count": "33000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 401,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1202,
+      "group": 2,
+      "cond_type": 1,
+      "target": "63",
+      "prev_task": 1201,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "260000"
+        },
+        {
+          "kind": 3,
+          "count": "33000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到63级",
+      "desc": "餐厅达到63级",
+      "sort": 402,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1203,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 63,
+      "target": "1",
+      "prev_task": 1202,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "260000"
+        },
+        {
+          "kind": 3,
+          "count": "33000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖63级菜肴",
+      "desc": "售卖63级菜肴",
+      "sort": 403,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1204,
+      "group": 2,
+      "cond_type": 4,
+      "target": "3400000",
+      "prev_task": 1203,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "260000"
+        },
+        {
+          "kind": 3,
+          "count": "33000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 404,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1205,
+      "group": 2,
+      "cond_type": 1,
+      "target": "64",
+      "prev_task": 1204,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "260000"
+        },
+        {
+          "kind": 3,
+          "count": "35000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到64级",
+      "desc": "餐厅达到64级",
+      "sort": 405,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1206,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 64,
+      "target": "1",
+      "prev_task": 1205,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "260000"
+        },
+        {
+          "kind": 3,
+          "count": "35000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖64级菜肴",
+      "desc": "售卖64级菜肴",
+      "sort": 406,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1207,
+      "group": 2,
+      "cond_type": 4,
+      "target": "3400000",
+      "prev_task": 1206,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "260000"
+        },
+        {
+          "kind": 3,
+          "count": "35000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 407,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1208,
+      "group": 2,
+      "cond_type": 1,
+      "target": "65",
+      "prev_task": 1207,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "280000"
+        },
+        {
+          "kind": 3,
+          "count": "36000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到65级",
+      "desc": "餐厅达到65级",
+      "sort": 408,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1209,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 65,
+      "target": "1",
+      "prev_task": 1208,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "280000"
+        },
+        {
+          "kind": 3,
+          "count": "36000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖65级菜肴",
+      "desc": "售卖65级菜肴",
+      "sort": 409,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1210,
+      "group": 2,
+      "cond_type": 4,
+      "target": "3600000",
+      "prev_task": 1209,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "280000"
+        },
+        {
+          "kind": 3,
+          "count": "36000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 410,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1211,
+      "group": 2,
+      "cond_type": 1,
+      "target": "66",
+      "prev_task": 1210,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "290000"
+        },
+        {
+          "kind": 3,
+          "count": "37000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到66级",
+      "desc": "餐厅达到66级",
+      "sort": 411,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1212,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 66,
+      "target": "1",
+      "prev_task": 1211,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "290000"
+        },
+        {
+          "kind": 3,
+          "count": "37000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖66级菜肴",
+      "desc": "售卖66级菜肴",
+      "sort": 412,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1213,
+      "group": 2,
+      "cond_type": 4,
+      "target": "3800000",
+      "prev_task": 1212,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "290000"
+        },
+        {
+          "kind": 3,
+          "count": "37000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 413,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1214,
+      "group": 2,
+      "cond_type": 1,
+      "target": "67",
+      "prev_task": 1213,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "300000"
+        },
+        {
+          "kind": 3,
+          "count": "39000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到67级",
+      "desc": "餐厅达到67级",
+      "sort": 414,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1215,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 67,
+      "target": "1",
+      "prev_task": 1214,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "300000"
+        },
+        {
+          "kind": 3,
+          "count": "39000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖67级菜肴",
+      "desc": "售卖67级菜肴",
+      "sort": 415,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1216,
+      "group": 2,
+      "cond_type": 4,
+      "target": "3900000",
+      "prev_task": 1215,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "300000"
+        },
+        {
+          "kind": 3,
+          "count": "39000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 416,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1217,
+      "group": 2,
+      "cond_type": 1,
+      "target": "68",
+      "prev_task": 1216,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "310000"
+        },
+        {
+          "kind": 3,
+          "count": "40000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到68级",
+      "desc": "餐厅达到68级",
+      "sort": 417,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1218,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 68,
+      "target": "1",
+      "prev_task": 1217,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "310000"
+        },
+        {
+          "kind": 3,
+          "count": "40000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖68级菜肴",
+      "desc": "售卖68级菜肴",
+      "sort": 418,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1219,
+      "group": 2,
+      "cond_type": 4,
+      "target": "4000000",
+      "prev_task": 1218,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "310000"
+        },
+        {
+          "kind": 3,
+          "count": "40000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 419,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1220,
+      "group": 2,
+      "cond_type": 1,
+      "target": "69",
+      "prev_task": 1219,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "320000"
+        },
+        {
+          "kind": 3,
+          "count": "41000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到69级",
+      "desc": "餐厅达到69级",
+      "sort": 420,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1221,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 69,
+      "target": "1",
+      "prev_task": 1220,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "320000"
+        },
+        {
+          "kind": 3,
+          "count": "41000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖69级菜肴",
+      "desc": "售卖69级菜肴",
+      "sort": 421,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1222,
+      "group": 2,
+      "cond_type": 4,
+      "target": "4200000",
+      "prev_task": 1221,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "320000"
+        },
+        {
+          "kind": 3,
+          "count": "41000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 422,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1223,
+      "group": 2,
+      "cond_type": 1,
+      "target": "70",
+      "prev_task": 1222,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "330000"
+        },
+        {
+          "kind": 3,
+          "count": "43000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到70级",
+      "desc": "餐厅达到70级",
+      "sort": 423,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1224,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 70,
+      "target": "1",
+      "prev_task": 1223,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "330000"
+        },
+        {
+          "kind": 3,
+          "count": "43000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖70级菜肴",
+      "desc": "售卖70级菜肴",
+      "sort": 424,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1225,
+      "group": 2,
+      "cond_type": 4,
+      "target": "4400000",
+      "prev_task": 1224,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "330000"
+        },
+        {
+          "kind": 3,
+          "count": "43000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 425,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1226,
+      "group": 2,
+      "cond_type": 1,
+      "target": "71",
+      "prev_task": 1225,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "340000"
+        },
+        {
+          "kind": 3,
+          "count": "44000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到71级",
+      "desc": "餐厅达到71级",
+      "sort": 426,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1227,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 71,
+      "target": "1",
+      "prev_task": 1226,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "340000"
+        },
+        {
+          "kind": 3,
+          "count": "44000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖71级菜肴",
+      "desc": "售卖71级菜肴",
+      "sort": 427,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1228,
+      "group": 2,
+      "cond_type": 4,
+      "target": "4500000",
+      "prev_task": 1227,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "340000"
+        },
+        {
+          "kind": 3,
+          "count": "44000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 428,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1229,
+      "group": 2,
+      "cond_type": 1,
+      "target": "72",
+      "prev_task": 1228,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "360000"
+        },
+        {
+          "kind": 3,
+          "count": "45000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到72级",
+      "desc": "餐厅达到72级",
+      "sort": 429,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1230,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 72,
+      "target": "1",
+      "prev_task": 1229,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "360000"
+        },
+        {
+          "kind": 3,
+          "count": "45000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖72级菜肴",
+      "desc": "售卖72级菜肴",
+      "sort": 430,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1231,
+      "group": 2,
+      "cond_type": 4,
+      "target": "4700000",
+      "prev_task": 1230,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "360000"
+        },
+        {
+          "kind": 3,
+          "count": "45000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 431,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1232,
+      "group": 2,
+      "cond_type": 1,
+      "target": "73",
+      "prev_task": 1231,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "370000"
+        },
+        {
+          "kind": 3,
+          "count": "47000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到73级",
+      "desc": "餐厅达到73级",
+      "sort": 432,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1233,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 73,
+      "target": "1",
+      "prev_task": 1232,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "370000"
+        },
+        {
+          "kind": 3,
+          "count": "47000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖73级菜肴",
+      "desc": "售卖73级菜肴",
+      "sort": 433,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1234,
+      "group": 2,
+      "cond_type": 4,
+      "target": "5000000",
+      "prev_task": 1233,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "370000"
+        },
+        {
+          "kind": 3,
+          "count": "47000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 434,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1235,
+      "group": 2,
+      "cond_type": 1,
+      "target": "74",
+      "prev_task": 1234,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "380000"
+        },
+        {
+          "kind": 3,
+          "count": "48000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到74级",
+      "desc": "餐厅达到74级",
+      "sort": 435,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1236,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 74,
+      "target": "1",
+      "prev_task": 1235,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "380000"
+        },
+        {
+          "kind": 3,
+          "count": "48000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖74级菜肴",
+      "desc": "售卖74级菜肴",
+      "sort": 436,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1237,
+      "group": 2,
+      "cond_type": 4,
+      "target": "5100000",
+      "prev_task": 1236,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "380000"
+        },
+        {
+          "kind": 3,
+          "count": "48000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 437,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1238,
+      "group": 2,
+      "cond_type": 1,
+      "target": "75",
+      "prev_task": 1237,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "390000"
+        },
+        {
+          "kind": 3,
+          "count": "49000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到75级",
+      "desc": "餐厅达到75级",
+      "sort": 438,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1239,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 75,
+      "target": "1",
+      "prev_task": 1238,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "390000"
+        },
+        {
+          "kind": 3,
+          "count": "49000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖75级菜肴",
+      "desc": "售卖75级菜肴",
+      "sort": 439,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1240,
+      "group": 2,
+      "cond_type": 4,
+      "target": "5300000",
+      "prev_task": 1239,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "390000"
+        },
+        {
+          "kind": 3,
+          "count": "49000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 440,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1241,
+      "group": 2,
+      "cond_type": 1,
+      "target": "76",
+      "prev_task": 1240,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "400000"
+        },
+        {
+          "kind": 3,
+          "count": "51000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到76级",
+      "desc": "餐厅达到76级",
+      "sort": 441,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1242,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 76,
+      "target": "1",
+      "prev_task": 1241,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "400000"
+        },
+        {
+          "kind": 3,
+          "count": "51000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖76级菜肴",
+      "desc": "售卖76级菜肴",
+      "sort": 442,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1243,
+      "group": 2,
+      "cond_type": 4,
+      "target": "5500000",
+      "prev_task": 1242,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "400000"
+        },
+        {
+          "kind": 3,
+          "count": "51000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 443,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1244,
+      "group": 2,
+      "cond_type": 1,
+      "target": "77",
+      "prev_task": 1243,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "420000"
+        },
+        {
+          "kind": 3,
+          "count": "52000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到77级",
+      "desc": "餐厅达到77级",
+      "sort": 444,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1245,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 77,
+      "target": "1",
+      "prev_task": 1244,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "420000"
+        },
+        {
+          "kind": 3,
+          "count": "52000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖77级菜肴",
+      "desc": "售卖77级菜肴",
+      "sort": 445,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1246,
+      "group": 2,
+      "cond_type": 4,
+      "target": "5600000",
+      "prev_task": 1245,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "420000"
+        },
+        {
+          "kind": 3,
+          "count": "52000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 446,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1247,
+      "group": 2,
+      "cond_type": 1,
+      "target": "78",
+      "prev_task": 1246,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "430000"
+        },
+        {
+          "kind": 3,
+          "count": "53000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到78级",
+      "desc": "餐厅达到78级",
+      "sort": 447,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1248,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 78,
+      "target": "1",
+      "prev_task": 1247,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "430000"
+        },
+        {
+          "kind": 3,
+          "count": "53000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖78级菜肴",
+      "desc": "售卖78级菜肴",
+      "sort": 448,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1249,
+      "group": 2,
+      "cond_type": 4,
+      "target": "5800000",
+      "prev_task": 1248,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "430000"
+        },
+        {
+          "kind": 3,
+          "count": "53000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 449,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1250,
+      "group": 2,
+      "cond_type": 1,
+      "target": "79",
+      "prev_task": 1249,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "440000"
+        },
+        {
+          "kind": 3,
+          "count": "56000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到79级",
+      "desc": "餐厅达到79级",
+      "sort": 450,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1251,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 79,
+      "target": "1",
+      "prev_task": 1250,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "440000"
+        },
+        {
+          "kind": 3,
+          "count": "56000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖79级菜肴",
+      "desc": "售卖79级菜肴",
+      "sort": 451,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1252,
+      "group": 2,
+      "cond_type": 4,
+      "target": "5900000",
+      "prev_task": 1251,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "440000"
+        },
+        {
+          "kind": 3,
+          "count": "56000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 452,
+      "jump_id": 5
+    },
+    {
+      "task_id": 1253,
+      "group": 2,
+      "cond_type": 1,
+      "target": "80",
+      "prev_task": 1252,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "460000"
+        },
+        {
+          "kind": 3,
+          "count": "57000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "餐厅达到80级",
+      "desc": "餐厅达到80级",
+      "sort": 453,
+      "share_multiplier": 3,
+      "jump_id": 16
+    },
+    {
+      "task_id": 1254,
+      "group": 2,
+      "cond_type": 9,
+      "cond_param": 80,
+      "target": "1",
+      "prev_task": 1253,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "460000"
+        },
+        {
+          "kind": 3,
+          "count": "57000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "售卖80级菜肴",
+      "desc": "售卖80级菜肴",
+      "sort": 454,
+      "jump_id": 18
+    },
+    {
+      "task_id": 1255,
+      "group": 2,
+      "cond_type": 4,
+      "target": "6300000",
+      "prev_task": 1254,
+      "since_visible": 1,
+      "rewards": [
+        {
+          "kind": 1,
+          "asset_id": 1,
+          "count": "460000"
+        },
+        {
+          "kind": 3,
+          "count": "57000"
+        },
+        {
+          "kind": 1,
+          "asset_id": 3,
+          "count": "20"
+        },
+        {
+          "kind": 2,
+          "asset_id": 990103,
+          "count": "1"
+        }
+      ],
+      "name": "赚取金币",
+      "desc": "赚取金币",
+      "sort": 455,
       "jump_id": 5
     }
   ]

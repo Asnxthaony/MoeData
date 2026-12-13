@@ -2,9 +2,9 @@
   "name": "ResPlayerGuideStep",
   "group": "business",
   "header": {
-    "contentHash": "e3af8a8702b7fa68a80f0ba258a7b841",
+    "contentHash": "97908096800e9b34bbc25e4ff77cd133",
     "rowCount": 94,
-    "bodyLength": 35506
+    "bodyLength": 35587
   },
   "rows": [
     {
@@ -416,16 +416,22 @@
       "sub_step": 1,
       "step_type": 1,
       "type_params": "{\"skipConditions\":{\"any\":[{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-room\"}},{\"check\":\"decor-placed-above-initial\",\"params\":{\"furnitureId\":{\"context\":\"furnitureId\"},\"roomId\":{\"context\":\"roomId\"},\"count\":{\"context\":\"additionalFurnitureCount\"}}}]},\"completeConditions\":{\"check\":\"window-ready\",\"params\":{\"windowName\":\"decoration-room\"}}}",
+      "is_force_guide": true,
+      "b_mask": true,
       "window_name": "portrait-hud",
       "widget_name": "decoration",
       "button_name": "decoration",
       "button_mode": "clicked",
       "ui_style": [
-        3
+        2
+      ],
+      "ui_text": [
+        "newbie.restaurant.r22"
       ],
       "ui_offset": [
         "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
-      ]
+      ],
+      "presentation_params": "{\"maskOpacity\":100}"
     },
     {
       "step_id": 900902,
@@ -946,8 +952,9 @@
         4
       ],
       "ui_offset": [
-        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":false,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
-      ]
+        "{\"tipsLayout\":{\"bubbleOffset\":{\"X\":0,\"Y\":0},\"arrowOffset\":{\"X\":0,\"Y\":0},\"arrowAngleOffset\":0,\"showArrow\":true,\"hole\":{\"shape\":\"ellipse\",\"width\":129,\"height\":129},\"effect\":{\"radius\":128,\"offset\":{\"X\":0,\"Y\":1}}}}"
+      ],
+      "presentation_params": "{\"components\":{\"arrow\":true}}"
     },
     {
       "step_id": 901503,

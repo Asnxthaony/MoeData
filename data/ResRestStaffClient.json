@@ -2,9 +2,9 @@
   "name": "ResRestStaffClient",
   "group": "business",
   "header": {
-    "contentHash": "0b7c11f8e9e7699388dd90a9f06dc574",
-    "rowCount": 11,
-    "bodyLength": 1185
+    "contentHash": "afdcff5ba07831c797c0e6c309a04503",
+    "rowCount": 12,
+    "bodyLength": 1295
   },
   "rows": [
     {
@@ -202,6 +202,25 @@
       "job": 2,
       "name": "缘分天空",
       "avatar": "tm-avatar-system-7",
+      "chef_character": "chef",
+      "waiter_character": "waiter",
+      "hire_hours": 24,
+      "tag_bg": "tm-player-internship",
+      "ink_r": 48,
+      "ink_g": 168,
+      "ink_b": 88,
+      "tag_name": "员工",
+      "initial_per_role": 1,
+      "capacity_per_level": 1,
+      "hire_price": "300",
+      "hire_price_bp": 10000,
+      "staff_type": "REST_STAFF_TYPE_NORMAL"
+    },
+    {
+      "staff_id": 12,
+      "job": 1,
+      "name": "追风少年",
+      "avatar": "tm-avatar-system-12",
       "chef_character": "chef",
       "waiter_character": "waiter",
       "hire_hours": 24,

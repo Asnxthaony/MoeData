@@ -2,9 +2,9 @@
   "name": "ResShopItem",
   "group": "business",
   "header": {
-    "contentHash": "67e6b462e2c82ecacc1797a311c81ab8",
+    "contentHash": "fec386e3cc0047e39f01deac2eef9f4a",
     "rowCount": 13,
-    "bodyLength": 642
+    "bodyLength": 639
   },
   "rows": [
     {
@@ -182,7 +182,7 @@
           "count": "1"
         }
       ],
-      "name": "萌新大胃王",
+      "name": "每日福利",
       "required_restaurant_level": 6
     },
     {

@@ -2,9 +2,9 @@
   "name": "ResUiJump",
   "group": "business",
   "header": {
-    "contentHash": "41d9e3aabb2b21b6f4be622d1d15056d",
-    "rowCount": 20,
-    "bodyLength": 1076
+    "contentHash": "cf3874ac108eaa92c238e874aa99e87f",
+    "rowCount": 21,
+    "bodyLength": 1136
   },
   "rows": [
     {
@@ -130,6 +130,12 @@
       "type": "hall",
       "desc": "回主界面（点亮高级吃货入口）",
       "guide_id": 9103
+    },
+    {
+      "jump_id": 21,
+      "type": "open",
+      "param": "{\"ui\":\"LevelUpAsk\",\"tab\":\"star\"}",
+      "desc": "餐厅升星"
     }
   ]
 }

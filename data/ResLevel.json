@@ -2,9 +2,9 @@
   "name": "ResLevel",
   "group": "business",
   "header": {
-    "contentHash": "26b399278c57e9c57ecc46d5e0ede864",
-    "rowCount": 50,
-    "bodyLength": 24181
+    "contentHash": "7e0dc0826daf9b35a2e6cd25e4c8ecfc",
+    "rowCount": 80,
+    "bodyLength": 33987
   },
   "rows": [
     {
@@ -308,12 +308,6 @@
       "expansion_step_limit": 1,
       "effects": [
         {
-          "text": "装修档次",
-          "icon_path": "ui/function/texture/T_Function#T_Function_DecorationStandard",
-          "type": "effect",
-          "tip_text": "装修提升档次，增加吃货饭量"
-        },
-        {
           "text": "吃货",
           "icon_path": "ui/function/texture/T_Function#T_Function_BigEatNormal",
           "type": "effect",
@@ -386,6 +380,12 @@
       "dish_slot_count": 1,
       "expansion_step_limit": 1,
       "effects": [
+        {
+          "text": "装修档次",
+          "icon_path": "ui/function/texture/T_Function#T_Function_DecorationStandard",
+          "type": "effect",
+          "tip_text": "装修提升档次，增加吃货饭量"
+        },
         {
           "text": "装修·出餐台",
           "icon_path": "ui/function/texture/T_Function#T_Function_Servingcounter",
@@ -2822,6 +2822,1541 @@
       ],
       "auto_hire_chef_count": 2,
       "auto_hire_waiter_count": 7,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 51,
+      "required_experience": "2760000",
+      "upgrade_cost_coin": "2000000",
+      "hire_capacity": 9,
+      "shelf_portion_max": 7500,
+      "steal_reward_bp": 379,
+      "spawn_interval_ms": 3400,
+      "waiter_move_ms_per_cell": 580,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 20,
+      "effects": [
+        {
+          "text": "扩建次数提升",
+          "params": [
+            19,
+            20
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_ExpandAdd",
+          "type": "effect",
+          "tip_text": "累计可扩建 {before} → {after}"
+        },
+        {
+          "text": "大胃王饭量",
+          "icon_path": "ui/function/texture/T_Function#T_Function_BigEatAdvanceConsumption",
+          "type": "effect",
+          "tip_text": "萌新大胃王饭量 175 → 177\n精英大胃王饭量 1050 → 1062\n王牌大胃王饭量 6300 → 6372"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102051",
+            "101052",
+            "103051",
+            "104051",
+            "105051",
+            "106051",
+            "107051",
+            "108051"
+          ]
+        }
+      ],
+      "hire_price_base": "190000",
+      "foodie_portions_list": [
+        177,
+        1062,
+        6372
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 7,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 52,
+      "required_experience": "2870000",
+      "upgrade_cost_coin": "2100000",
+      "hire_capacity": 9,
+      "shelf_portion_max": 8000,
+      "steal_reward_bp": 385,
+      "spawn_interval_ms": 3300,
+      "waiter_move_ms_per_cell": 570,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 20,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            7500,
+            8000
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "text": "大胃王饭量",
+          "icon_path": "ui/function/texture/T_Function#T_Function_BigEatAdvanceConsumption",
+          "type": "effect",
+          "tip_text": "萌新大胃王饭量 177 → 180\n精英大胃王饭量 1062 → 1080\n王牌大胃王饭量 6372 → 6480"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102052",
+            "101053",
+            "103052",
+            "104052",
+            "105052",
+            "106052",
+            "107052",
+            "108052"
+          ]
+        }
+      ],
+      "hire_price_base": "190000",
+      "foodie_portions_list": [
+        180,
+        1080,
+        6480
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 7,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 53,
+      "required_experience": "3160000",
+      "upgrade_cost_coin": "2300000",
+      "hire_capacity": 9,
+      "shelf_portion_max": 8000,
+      "steal_reward_bp": 396,
+      "spawn_interval_ms": 3300,
+      "waiter_move_ms_per_cell": 560,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 21,
+      "effects": [
+        {
+          "text": "扩建次数提升",
+          "params": [
+            20,
+            21
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_ExpandAdd",
+          "type": "effect",
+          "tip_text": "累计可扩建 {before} → {after}"
+        },
+        {
+          "text": "大胃王饭量",
+          "icon_path": "ui/function/texture/T_Function#T_Function_BigEatAdvanceConsumption",
+          "type": "effect",
+          "tip_text": "萌新大胃王饭量 180 → 182\n精英大胃王饭量 1080 → 1092\n王牌大胃王饭量 6480 → 6552"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102053",
+            "101055",
+            "103053",
+            "104053",
+            "105053",
+            "106053",
+            "107053",
+            "108053"
+          ]
+        }
+      ],
+      "hire_price_base": "200000",
+      "foodie_portions_list": [
+        182,
+        1092,
+        6552
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 7,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 54,
+      "required_experience": "3280000",
+      "upgrade_cost_coin": "2400000",
+      "hire_capacity": 9,
+      "shelf_portion_max": 8500,
+      "steal_reward_bp": 401,
+      "spawn_interval_ms": 3200,
+      "waiter_move_ms_per_cell": 560,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 21,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            8000,
+            8500
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "text": "大胃王饭量",
+          "icon_path": "ui/function/texture/T_Function#T_Function_BigEatAdvanceConsumption",
+          "type": "effect",
+          "tip_text": "萌新大胃王饭量 182 → 185\n精英大胃王饭量 1092 → 1110\n王牌大胃王饭量 6552 → 6660"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102054",
+            "101056",
+            "103054",
+            "104054",
+            "105054",
+            "106054",
+            "107054",
+            "108054"
+          ]
+        }
+      ],
+      "hire_price_base": "210000",
+      "foodie_portions_list": [
+        185,
+        1110,
+        6660
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 7,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 55,
+      "required_experience": "3410000",
+      "upgrade_cost_coin": "2500000",
+      "hire_capacity": 9,
+      "shelf_portion_max": 8500,
+      "steal_reward_bp": 407,
+      "spawn_interval_ms": 3200,
+      "waiter_move_ms_per_cell": 550,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 22,
+      "effects": [
+        {
+          "text": "扩建次数提升",
+          "params": [
+            21,
+            22
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_ExpandAdd",
+          "type": "effect",
+          "tip_text": "累计可扩建 {before} → {after}"
+        },
+        {
+          "text": "大胃王饭量",
+          "icon_path": "ui/function/texture/T_Function#T_Function_BigEatAdvanceConsumption",
+          "type": "effect",
+          "tip_text": "萌新大胃王饭量 185 → 187\n精英大胃王饭量 1110 → 1122\n王牌大胃王饭量 6660 → 6732"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102055",
+            "101057",
+            "103055",
+            "104055",
+            "105055",
+            "106055",
+            "107055",
+            "108055"
+          ]
+        }
+      ],
+      "hire_price_base": "220000",
+      "foodie_portions_list": [
+        187,
+        1122,
+        6732
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 7,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 56,
+      "required_experience": "3730000",
+      "upgrade_cost_coin": "2800000",
+      "hire_capacity": 9,
+      "shelf_portion_max": 9000,
+      "steal_reward_bp": 413,
+      "spawn_interval_ms": 3200,
+      "waiter_move_ms_per_cell": 550,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 22,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            8500,
+            9000
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "text": "大胃王饭量",
+          "icon_path": "ui/function/texture/T_Function#T_Function_BigEatAdvanceConsumption",
+          "type": "effect",
+          "tip_text": "萌新大胃王饭量 187 → 190\n精英大胃王饭量 1122 → 1140\n王牌大胃王饭量 6732 → 6840"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102056",
+            "101058",
+            "103056",
+            "104056",
+            "105056",
+            "106056",
+            "107056",
+            "108056"
+          ]
+        }
+      ],
+      "hire_price_base": "220000",
+      "foodie_portions_list": [
+        190,
+        1140,
+        6840
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 7,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 57,
+      "required_experience": "3870000",
+      "upgrade_cost_coin": "2900000",
+      "hire_capacity": 9,
+      "shelf_portion_max": 9000,
+      "steal_reward_bp": 418,
+      "spawn_interval_ms": 3100,
+      "waiter_move_ms_per_cell": 540,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 23,
+      "effects": [
+        {
+          "text": "扩建次数提升",
+          "params": [
+            22,
+            23
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_ExpandAdd",
+          "type": "effect",
+          "tip_text": "累计可扩建 {before} → {after}"
+        },
+        {
+          "text": "大胃王饭量",
+          "icon_path": "ui/function/texture/T_Function#T_Function_BigEatAdvanceConsumption",
+          "type": "effect",
+          "tip_text": "萌新大胃王饭量 190 → 192\n精英大胃王饭量 1140 → 1152\n王牌大胃王饭量 6840 → 6912"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102057",
+            "101059",
+            "103057",
+            "104057",
+            "105057",
+            "106057",
+            "107057",
+            "108057"
+          ]
+        }
+      ],
+      "hire_price_base": "240000",
+      "foodie_portions_list": [
+        192,
+        1152,
+        6912
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 7,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 58,
+      "required_experience": "4010000",
+      "upgrade_cost_coin": "3000000",
+      "hire_capacity": 9,
+      "shelf_portion_max": 9500,
+      "steal_reward_bp": 430,
+      "spawn_interval_ms": 3100,
+      "waiter_move_ms_per_cell": 540,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 23,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            9000,
+            9500
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "text": "大胃王饭量",
+          "icon_path": "ui/function/texture/T_Function#T_Function_BigEatAdvanceConsumption",
+          "type": "effect",
+          "tip_text": "萌新大胃王饭量 192 → 195\n精英大胃王饭量 1152 → 1170\n王牌大胃王饭量 6912 → 7020"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102081",
+            "101060",
+            "103058",
+            "104058",
+            "105058",
+            "106058",
+            "107058",
+            "108058"
+          ]
+        }
+      ],
+      "hire_price_base": "240000",
+      "foodie_portions_list": [
+        195,
+        1170,
+        7020
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 7,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 59,
+      "required_experience": "4360000",
+      "upgrade_cost_coin": "3200000",
+      "hire_capacity": 9,
+      "shelf_portion_max": 9500,
+      "steal_reward_bp": 436,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 530,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 24,
+      "effects": [
+        {
+          "text": "扩建次数提升",
+          "params": [
+            23,
+            24
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_ExpandAdd",
+          "type": "effect",
+          "tip_text": "累计可扩建 {before} → {after}"
+        },
+        {
+          "text": "大胃王饭量",
+          "icon_path": "ui/function/texture/T_Function#T_Function_BigEatAdvanceConsumption",
+          "type": "effect",
+          "tip_text": "萌新大胃王饭量 195 → 197\n精英大胃王饭量 1170 → 1182\n王牌大胃王饭量 7020 → 7092"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102059",
+            "101062",
+            "103059",
+            "104059",
+            "105060",
+            "106059",
+            "107059",
+            "108059"
+          ]
+        }
+      ],
+      "hire_price_base": "250000",
+      "foodie_portions_list": [
+        197,
+        1182,
+        7092
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 7,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 60,
+      "required_experience": "4520000",
+      "upgrade_cost_coin": "3600000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 9500,
+      "steal_reward_bp": 458,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 530,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 24,
+      "effects": [
+        {
+          "text": "人才名额提升",
+          "params": [
+            9,
+            10
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_TalentMarket",
+          "type": "effect",
+          "tip_text": "可雇佣员工 {before} → {after}"
+        },
+        {
+          "text": "大胃王饭量",
+          "icon_path": "ui/function/texture/T_Function#T_Function_BigEatAdvanceConsumption",
+          "type": "effect",
+          "tip_text": "萌新大胃王饭量 197 → 200\n精英大胃王饭量 1182 → 1200\n王牌大胃王饭量 7092 → 7200"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102060",
+            "101063",
+            "103060",
+            "104060",
+            "105062",
+            "106060",
+            "107060",
+            "108060"
+          ]
+        }
+      ],
+      "hire_price_base": "260000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 61,
+      "required_experience": "4670000",
+      "upgrade_cost_coin": "3600000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 9500,
+      "steal_reward_bp": 459,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 520,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 25,
+      "effects": [
+        {
+          "text": "扩建次数提升",
+          "params": [
+            24,
+            25
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_ExpandAdd",
+          "type": "effect",
+          "tip_text": "累计可扩建 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102061",
+            "101064",
+            "103062",
+            "104061",
+            "105063",
+            "106061",
+            "107061",
+            "108061"
+          ]
+        }
+      ],
+      "hire_price_base": "280000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 62,
+      "required_experience": "5000000",
+      "upgrade_cost_coin": "3800000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 10000,
+      "steal_reward_bp": 465,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 520,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 25,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            9500,
+            10000
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102062",
+            "101066",
+            "103063",
+            "104062",
+            "105064",
+            "106062",
+            "107062",
+            "108062"
+          ]
+        }
+      ],
+      "hire_price_base": "280000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 63,
+      "required_experience": "5110000",
+      "upgrade_cost_coin": "4100000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 10000,
+      "steal_reward_bp": 465,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 510,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 26,
+      "effects": [
+        {
+          "text": "扩建次数提升",
+          "params": [
+            25,
+            26
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_ExpandAdd",
+          "type": "effect",
+          "tip_text": "累计可扩建 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102063",
+            "101067",
+            "103064",
+            "104063",
+            "105065",
+            "106063",
+            "107063",
+            "108063"
+          ]
+        }
+      ],
+      "hire_price_base": "290000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 64,
+      "required_experience": "5210000",
+      "upgrade_cost_coin": "4100000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 10500,
+      "steal_reward_bp": 465,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 510,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 26,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            10000,
+            10500
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102064",
+            "101068",
+            "103066",
+            "104064",
+            "105066",
+            "106064",
+            "107064",
+            "108064"
+          ]
+        }
+      ],
+      "hire_price_base": "300000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 65,
+      "required_experience": "5550000",
+      "upgrade_cost_coin": "4300000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 10500,
+      "steal_reward_bp": 465,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 500,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 27,
+      "effects": [
+        {
+          "text": "扩建次数提升",
+          "params": [
+            26,
+            27
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_ExpandAdd",
+          "type": "effect",
+          "tip_text": "累计可扩建 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102065",
+            "101069",
+            "103067",
+            "104065",
+            "105068",
+            "106065",
+            "107065",
+            "108065"
+          ]
+        }
+      ],
+      "hire_price_base": "300000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 66,
+      "required_experience": "5660000",
+      "upgrade_cost_coin": "4600000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 11000,
+      "steal_reward_bp": 465,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 500,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 27,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            10500,
+            11000
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102066",
+            "101070",
+            "103068",
+            "104066",
+            "105069",
+            "106066",
+            "107066",
+            "108066"
+          ]
+        }
+      ],
+      "hire_price_base": "310000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 67,
+      "required_experience": "5770000",
+      "upgrade_cost_coin": "4600000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 11000,
+      "steal_reward_bp": 472,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 490,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 28,
+      "effects": [
+        {
+          "text": "扩建次数提升",
+          "params": [
+            27,
+            28
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_ExpandAdd",
+          "type": "effect",
+          "tip_text": "累计可扩建 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102067",
+            "101072",
+            "103072",
+            "104067",
+            "105070",
+            "106067",
+            "107067",
+            "108067"
+          ]
+        }
+      ],
+      "hire_price_base": "320000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 68,
+      "required_experience": "6140000",
+      "upgrade_cost_coin": "4800000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 11500,
+      "steal_reward_bp": 472,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 490,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 28,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            11000,
+            11500
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102068",
+            "101073",
+            "103074",
+            "104068",
+            "105071",
+            "106068",
+            "107068",
+            "108068"
+          ]
+        }
+      ],
+      "hire_price_base": "320000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 69,
+      "required_experience": "6250000",
+      "upgrade_cost_coin": "5000000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 11500,
+      "steal_reward_bp": 472,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 29,
+      "effects": [
+        {
+          "text": "扩建次数提升",
+          "params": [
+            28,
+            29
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_ExpandAdd",
+          "type": "effect",
+          "tip_text": "累计可扩建 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102069",
+            "101074",
+            "103075",
+            "104069",
+            "105072",
+            "106069",
+            "107069",
+            "108069"
+          ]
+        }
+      ],
+      "hire_price_base": "330000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 70,
+      "required_experience": "6370000",
+      "upgrade_cost_coin": "5300000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 12000,
+      "steal_reward_bp": 473,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 29,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            11500,
+            12000
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102070",
+            "101075",
+            "103079",
+            "104070",
+            "105075",
+            "106070",
+            "107070",
+            "108070"
+          ]
+        }
+      ],
+      "hire_price_base": "330000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 71,
+      "required_experience": "6750000",
+      "upgrade_cost_coin": "5400000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 12000,
+      "steal_reward_bp": 473,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 30,
+      "effects": [
+        {
+          "text": "扩建次数提升",
+          "params": [
+            29,
+            30
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_ExpandAdd",
+          "type": "effect",
+          "tip_text": "累计可扩建 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102071",
+            "101079",
+            "103080",
+            "104071",
+            "105076",
+            "106071",
+            "107071",
+            "108071"
+          ]
+        }
+      ],
+      "hire_price_base": "340000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 72,
+      "required_experience": "6870000",
+      "upgrade_cost_coin": "5700000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 12500,
+      "steal_reward_bp": 479,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 30,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            12000,
+            12500
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102072",
+            "101080",
+            "103061",
+            "104072",
+            "105077",
+            "106072",
+            "107072",
+            "108072"
+          ]
+        }
+      ],
+      "hire_price_base": "340000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 73,
+      "required_experience": "6990000",
+      "upgrade_cost_coin": "6000000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 13000,
+      "steal_reward_bp": 480,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 30,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            12500,
+            13000
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102073",
+            "101081",
+            "103065",
+            "104074",
+            "105078",
+            "106073",
+            "107073",
+            "108073"
+          ]
+        }
+      ],
+      "hire_price_base": "360000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 74,
+      "required_experience": "7390000",
+      "upgrade_cost_coin": "6100000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 13500,
+      "steal_reward_bp": 480,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 30,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            13000,
+            13500
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102074",
+            "101051",
+            "103069",
+            "104075",
+            "105059",
+            "106074",
+            "107074",
+            "108074"
+          ]
+        }
+      ],
+      "hire_price_base": "370000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 75,
+      "required_experience": "7510000",
+      "upgrade_cost_coin": "6300000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 14000,
+      "steal_reward_bp": 480,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 30,
+      "effects": [
+        {
+          "text": "备菜量提升",
+          "params": [
+            13500,
+            14000
+          ],
+          "icon_path": "ui/function/texture/T_Function#T_Function_PrerpUp",
+          "type": "effect",
+          "tip_text": "每道菜备菜上限 {before} → {after}"
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "102075",
+            "101054",
+            "103070",
+            "104073",
+            "105061",
+            "106075",
+            "107075",
+            "108075"
+          ]
+        }
+      ],
+      "hire_price_base": "370000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 76,
+      "required_experience": "7630000",
+      "upgrade_cost_coin": "6600000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 14000,
+      "steal_reward_bp": 480,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 30,
+      "effects": [
+        {
+          "type": "dish",
+          "ids": [
+            "102076"
+          ]
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "101061",
+            "103071",
+            "104076",
+            "105067",
+            "106076",
+            "107076",
+            "108076"
+          ]
+        }
+      ],
+      "hire_price_base": "380000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 77,
+      "required_experience": "8050000",
+      "upgrade_cost_coin": "6700000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 14000,
+      "steal_reward_bp": 486,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 30,
+      "effects": [
+        {
+          "type": "dish",
+          "ids": [
+            "102077"
+          ]
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "101065",
+            "103073",
+            "104077",
+            "105073",
+            "106077",
+            "107077",
+            "108077"
+          ]
+        }
+      ],
+      "hire_price_base": "390000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 78,
+      "required_experience": "8180000",
+      "upgrade_cost_coin": "7000000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 14000,
+      "steal_reward_bp": 486,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 30,
+      "effects": [
+        {
+          "type": "dish",
+          "ids": [
+            "102078"
+          ]
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "101071",
+            "103076",
+            "104078",
+            "105074",
+            "106078",
+            "107078",
+            "108078"
+          ]
+        }
+      ],
+      "hire_price_base": "390000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 79,
+      "required_experience": "8310000",
+      "upgrade_cost_coin": "7100000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 14000,
+      "steal_reward_bp": 487,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 30,
+      "effects": [
+        {
+          "type": "dish",
+          "ids": [
+            "102079"
+          ]
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "101076",
+            "103077",
+            "104079",
+            "105079",
+            "106079",
+            "107079",
+            "108079"
+          ]
+        }
+      ],
+      "hire_price_base": "390000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
+      "cook_eat_seconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "level": 80,
+      "required_experience": "8750000",
+      "upgrade_cost_coin": "7600000",
+      "hire_capacity": 10,
+      "shelf_portion_max": 14000,
+      "steal_reward_bp": 487,
+      "spawn_interval_ms": 3000,
+      "waiter_move_ms_per_cell": 480,
+      "upgrade_cost_currency": 1,
+      "dish_slot_count": 3,
+      "expansion_step_limit": 30,
+      "effects": [
+        {
+          "type": "dish",
+          "ids": [
+            "102080"
+          ]
+        },
+        {
+          "type": "dish",
+          "ids": [
+            "101077",
+            "103078",
+            "104080",
+            "105080",
+            "106080",
+            "107080",
+            "108080"
+          ]
+        }
+      ],
+      "hire_price_base": "400000",
+      "foodie_portions_list": [
+        200,
+        1200,
+        7200
+      ],
+      "auto_hire_chef_count": 2,
+      "auto_hire_waiter_count": 8,
       "cook_eat_seconds": [
         7,
         15

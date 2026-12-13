@@ -2,9 +2,9 @@
   "name": "ResClientFeatureGates",
   "group": "bootstrap",
   "header": {
-    "contentHash": "8872923e28600e366a35ef33bfce7b9a",
+    "contentHash": "696ac9e3c4a79f1a0ab80a60fb072964",
     "rowCount": 21,
-    "bodyLength": 1379
+    "bodyLength": 1381
   },
   "rows": [
     {
@@ -72,6 +72,7 @@
     },
     {
       "key": "hudPhoto",
+      "enabled": true,
       "description": "拍照入口"
     },
     {

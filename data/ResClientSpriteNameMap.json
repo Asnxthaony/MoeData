@@ -2,9 +2,9 @@
   "name": "ResClientSpriteNameMap",
   "group": "bootstrap",
   "header": {
-    "contentHash": "b17a989363b8757916a5e2c764f3da16",
+    "contentHash": "0e60041e4c1d67f00cc9f6e13edb6353",
     "rowCount": 64,
-    "bodyLength": 5321
+    "bodyLength": 5328
   },
   "rows": [
     {
@@ -322,8 +322,8 @@
     {
       "name": "upgrade_moon",
       "bundle": "ui",
-      "path": "common/texture/T_Common",
-      "frame": "T_Common_Main_Level_Moon"
+      "path": "level-up-ask/texture/T_Dishlevel",
+      "frame": "T_DishLevel_Level_Moon"
     },
     {
       "name": "upgrade_sun",

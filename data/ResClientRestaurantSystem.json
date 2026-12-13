@@ -2,16 +2,15 @@
   "name": "ResClientRestaurantSystem",
   "group": "bootstrap",
   "header": {
-    "contentHash": "f1dc692fcba83ab76dd0775f42ce0113",
+    "contentHash": "22a3ce614972fbf237ad6bf0917dbe10",
     "rowCount": 1,
-    "bodyLength": 124
+    "bodyLength": 115
   },
   "rows": [
     {
       "id": 1,
       "max_present_customers": 7,
       "spawn_base_cooldown_seconds": 10,
-      "spawn_level_reduction_seconds": 0.18,
       "cooking_base_duration_seconds": 8,
       "queue_capacity": 5,
       "street_spawn_interval_ms": 6000,

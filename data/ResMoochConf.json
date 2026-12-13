@@ -2,9 +2,9 @@
   "name": "ResMoochConf",
   "group": "business",
   "header": {
-    "contentHash": "28435472c41fd7d42bb1042374cf4b8c",
+    "contentHash": "4edd36ab413b4ee770103ff05700f267",
     "rowCount": 1,
-    "bodyLength": 32
+    "bodyLength": 33
   },
   "rows": [
     {
@@ -13,7 +13,7 @@
       "personal_cap_min_bp": 300,
       "personal_cap_max_bp": 1000,
       "visitor_day_times": 10,
-      "visitor_day_amount": 14000,
+      "visitor_day_amount": 42000,
       "host_day_times": 10,
       "coin_bp": 10000,
       "record_max": 100,

@@ -2,9 +2,9 @@
   "name": "ResPlayerGuide",
   "group": "business",
   "header": {
-    "contentHash": "16f0630a88043ccc097f92200839f82c",
+    "contentHash": "1b9dc574834802ba65cd9ad88f8f80e1",
     "rowCount": 29,
-    "bodyLength": 6936
+    "bodyLength": 7017
   },
   "rows": [
     {
@@ -178,7 +178,7 @@
     {
       "guide_id": 9017,
       "comment": "装修档次说明",
-      "trigger_level": 7,
+      "trigger_level": 8,
       "guide_mode": 1,
       "start_conditions": "{\"check\":\"decor-grade-ready\"}",
       "finish_event": "newbie-guide-business-changed",
@@ -204,7 +204,7 @@
       "finish_event": "newbie-guide-business-changed",
       "complete_guide_conditions": "{\"check\":\"restaurant-star-at-least\",\"params\":{\"targetStar\":1}}",
       "b_enabled": true,
-      "context_params": "{\"targetStar\":1}"
+      "context_params": "{\"targetStar\":1,\"skipBeforeStart\":{\"check\":\"restaurant-star-at-least\",\"params\":{\"targetStar\":1}}}"
     },
     {
       "guide_id": 9020,

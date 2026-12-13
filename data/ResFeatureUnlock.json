@@ -2,7 +2,7 @@
   "name": "ResFeatureUnlock",
   "group": "business",
   "header": {
-    "contentHash": "af01829c72e9ee10c6efb1ba80fe3e9e",
+    "contentHash": "8d64e42a03f398680bb9b03d25c847ec",
     "rowCount": 24,
     "bodyLength": 691
   },
@@ -24,7 +24,7 @@
       "unlock_conditions": [
         {
           "cond_type": 1,
-          "target": "7"
+          "target": "8"
         }
       ],
       "enabled": true,
@@ -279,7 +279,7 @@
       "unlock_conditions": [
         {
           "cond_type": 6,
-          "target": "4"
+          "target": "3"
         }
       ],
       "enabled": true,
